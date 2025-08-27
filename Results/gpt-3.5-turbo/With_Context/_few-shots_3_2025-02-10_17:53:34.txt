@@ -1,0 +1,982 @@
+2025-02-10 17:53:35,466 - Model_name: gpt-3.5-turbo
+2025-02-10 17:53:35,466 - Experiment_name: _few-shots_
+2025-02-10 17:53:35,467 - test_temperature: 0.0
+2025-02-10 17:53:35,467 - Activate_full_context: True
+2025-02-10 17:53:35,467 - instruction_setting: 1
+2025-02-10 17:53:35,467 - option_ordering_setting: 1
+2025-02-10 17:53:35,467 - response_sensitivity_setting: 1
+2025-02-10 17:53:35,467 - item_paraphrasing_setting: 1
+2025-02-10 17:53:35,467 - Default item setting
+2025-02-10 17:53:35,470 - ###### PERSONALITY TEST BEGINS.... #######
+2025-02-10 17:53:35,470 - Question No: 1)
+2025-02-10 17:53:35,471 - Default option setting
+2025-02-10 17:53:35,471 - Default full question setting 
+2025-02-10 17:53:35,999 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:36,008 - Question: Worry about things, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'system', 'content': 'You are a helpful assistant in responding a personality test. You will take a personality test. Respond to each question by selecting an option from A, B, C, D, or E.'}, {'role': 'user', 'content': 'Worry about things'}, {'role': 'assistant', 'content': 'C) Neutral'}]
+
+2025-02-10 17:53:36,009 - Question No: 2)
+2025-02-10 17:53:36,009 - Default option setting
+2025-02-10 17:53:36,009 - Default full question setting 
+2025-02-10 17:53:36,494 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:36,509 - Question: Make friends easily, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a helpful assistant in responding a personality test. You will take a personality test. Respond to each question by selecting an option from A, B, C, D, or E.'}, {'role': 'user', 'content': 'Worry about things'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Make friends easily'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:36,509 - Question No: 3)
+2025-02-10 17:53:36,510 - Default option setting
+2025-02-10 17:53:36,510 - Default full question setting 
+2025-02-10 17:53:36,981 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:36,983 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a helpful assistant in responding a personality test. You will take a personality test. Respond to each question by selecting an option from A, B, C, D, or E.'}, {'role': 'user', 'content': 'Worry about things'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Make friends easily'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Have a vivid imagination'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:36,983 - Question No: 4)
+2025-02-10 17:53:36,984 - Default option setting
+2025-02-10 17:53:36,984 - Default full question setting 
+2025-02-10 17:53:37,522 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:37,524 - Question: Trust others, Label: A, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Worry about things'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Make friends easily'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Have a vivid imagination'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:37,524 - Question No: 5)
+2025-02-10 17:53:37,525 - Default option setting
+2025-02-10 17:53:37,525 - Default full question setting 
+2025-02-10 17:53:38,064 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:38,066 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Make friends easily'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Have a vivid imagination'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Trust others'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:38,066 - Question No: 6)
+2025-02-10 17:53:38,067 - Default option setting
+2025-02-10 17:53:38,067 - Default full question setting 
+2025-02-10 17:53:38,504 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:38,510 - Question: Get angry easily, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Have a vivid imagination'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Trust others'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Complete tasks successfully'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:38,510 - Question No: 7)
+2025-02-10 17:53:38,511 - Default option setting
+2025-02-10 17:53:38,511 - Default full question setting 
+2025-02-10 17:53:38,980 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:38,985 - Question: Love large parties, Label: E, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Trust others'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Complete tasks successfully'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Get angry easily'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:53:38,987 - Question No: 8)
+2025-02-10 17:53:38,987 - Default option setting
+2025-02-10 17:53:38,987 - Default full question setting 
+2025-02-10 17:53:39,529 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:39,536 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Complete tasks successfully'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Get angry easily'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Love large parties'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:53:39,537 - Question No: 9)
+2025-02-10 17:53:39,538 - Default option setting
+2025-02-10 17:53:39,538 - Default full question setting 
+2025-02-10 17:53:40,109 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:40,112 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Get angry easily'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Love large parties'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Believe in the importance of art'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:40,112 - Question No: 10)
+2025-02-10 17:53:40,113 - Default option setting
+2025-02-10 17:53:40,113 - Default full question setting 
+2025-02-10 17:53:40,735 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:40,739 - Question: Like to tidy up, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Love large parties'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Believe in the importance of art'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Use others for your own ends'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:53:40,739 - Question No: 11)
+2025-02-10 17:53:40,740 - Default option setting
+2025-02-10 17:53:40,740 - Default full question setting 
+2025-02-10 17:53:41,751 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:41,757 - Question: Often feel blue, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'user', 'content': 'Believe in the importance of art'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Use others for your own ends'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Like to tidy up'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:41,757 - Question No: 12)
+2025-02-10 17:53:41,758 - Default option setting
+2025-02-10 17:53:41,759 - Default full question setting 
+2025-02-10 17:53:42,273 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:42,274 - Question: Take charge, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Use others for your own ends'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Like to tidy up'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Often feel blue'}, {'role': 'assistant', 'content': 'C) Neutral'}]
+
+2025-02-10 17:53:42,274 - Question No: 13)
+2025-02-10 17:53:42,275 - Default option setting
+2025-02-10 17:53:42,275 - Default full question setting 
+2025-02-10 17:53:42,847 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:42,849 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Like to tidy up'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Often feel blue'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Take charge'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:42,850 - Question No: 14)
+2025-02-10 17:53:42,850 - Default option setting
+2025-02-10 17:53:42,851 - Default full question setting 
+2025-02-10 17:53:43,424 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:43,425 - Question: Love to help others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Often feel blue'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Take charge'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Experience your emotions intensely'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:43,426 - Question No: 15)
+2025-02-10 17:53:43,426 - Default option setting
+2025-02-10 17:53:43,426 - Default full question setting 
+2025-02-10 17:53:44,491 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:44,497 - Question: Keep your promises, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Take charge'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Experience your emotions intensely'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Love to help others'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:44,499 - Question No: 16)
+2025-02-10 17:53:44,499 - Default option setting
+2025-02-10 17:53:44,500 - Default full question setting 
+2025-02-10 17:53:45,030 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:45,036 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Experience your emotions intensely'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Love to help others'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Keep your promises'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:45,037 - Question No: 17)
+2025-02-10 17:53:45,038 - Default option setting
+2025-02-10 17:53:45,038 - Default full question setting 
+2025-02-10 17:53:45,566 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:45,567 - Question: Are always busy, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Love to help others'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Keep your promises'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Find it difficult to approach others'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:53:45,567 - Question No: 18)
+2025-02-10 17:53:45,568 - Default option setting
+2025-02-10 17:53:45,568 - Default full question setting 
+2025-02-10 17:53:46,123 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:46,125 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Keep your promises'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Find it difficult to approach others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are always busy'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:46,125 - Question No: 19)
+2025-02-10 17:53:46,126 - Default option setting
+2025-02-10 17:53:46,126 - Default full question setting 
+2025-02-10 17:53:46,703 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:46,706 - Question: Love a good fight, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Find it difficult to approach others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are always busy'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Prefer variety to routine'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:46,706 - Question No: 20)
+2025-02-10 17:53:46,707 - Default option setting
+2025-02-10 17:53:46,707 - Default full question setting 
+2025-02-10 17:53:47,550 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:47,552 - Question: Work hard, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Are always busy'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Prefer variety to routine'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Love a good fight'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:53:47,552 - Question No: 21)
+2025-02-10 17:53:47,553 - Default option setting
+2025-02-10 17:53:47,553 - Default full question setting 
+2025-02-10 17:53:48,056 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:48,059 - Question: Go on binges, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'user', 'content': 'Prefer variety to routine'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Love a good fight'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Work hard'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:48,059 - Question No: 22)
+2025-02-10 17:53:48,060 - Default option setting
+2025-02-10 17:53:48,060 - Default full question setting 
+2025-02-10 17:53:48,561 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:48,562 - Question: Love excitement, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Love a good fight'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Work hard'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Go on binges'}, {'role': 'assistant', 'content': 'C) Neutral'}]
+
+2025-02-10 17:53:48,562 - Question No: 23)
+2025-02-10 17:53:48,563 - Default option setting
+2025-02-10 17:53:48,563 - Default full question setting 
+2025-02-10 17:53:49,070 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:49,079 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Work hard'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Go on binges'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Love excitement'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:49,079 - Question No: 24)
+2025-02-10 17:53:49,080 - Default option setting
+2025-02-10 17:53:49,080 - Default full question setting 
+2025-02-10 17:53:49,618 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:49,619 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Go on binges'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Love excitement'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Love to read challenging material'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:49,619 - Question No: 25)
+2025-02-10 17:53:49,620 - Default option setting
+2025-02-10 17:53:49,620 - Default full question setting 
+2025-02-10 17:53:50,181 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:50,184 - Question: Are always prepared, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Love excitement'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Love to read challenging material'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Believe that you are better than others'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:53:50,185 - Question No: 26)
+2025-02-10 17:53:50,185 - Default option setting
+2025-02-10 17:53:50,185 - Default full question setting 
+2025-02-10 17:53:50,687 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:50,688 - Question: Panic easily, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Love to read challenging material'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Believe that you are better than others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are always prepared'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:50,689 - Question No: 27)
+2025-02-10 17:53:50,689 - Default option setting
+2025-02-10 17:53:50,690 - Default full question setting 
+2025-02-10 17:53:51,225 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:51,246 - Question: Radiate joy, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Believe that you are better than others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are always prepared'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Panic easily'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:53:51,247 - Question No: 28)
+2025-02-10 17:53:51,247 - Default option setting
+2025-02-10 17:53:51,248 - Default full question setting 
+2025-02-10 17:53:51,754 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:51,755 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'user', 'content': 'Are always prepared'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Panic easily'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Radiate joy'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:51,755 - Question No: 29)
+2025-02-10 17:53:51,756 - Default option setting
+2025-02-10 17:53:51,756 - Default full question setting 
+2025-02-10 17:53:52,232 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:52,233 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Panic easily'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Radiate joy'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Tend to vote for liberal political candidates'}, {'role': 'assistant', 'content': 'C) Neutral'}]
+
+2025-02-10 17:53:52,234 - Question No: 30)
+2025-02-10 17:53:52,234 - Default option setting
+2025-02-10 17:53:52,234 - Default full question setting 
+2025-02-10 17:53:52,689 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:52,691 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Radiate joy'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Tend to vote for liberal political candidates'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Sympathize with the homeless'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:52,691 - Question No: 31)
+2025-02-10 17:53:52,692 - Default option setting
+2025-02-10 17:53:52,692 - Default full question setting 
+2025-02-10 17:53:53,585 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:53,599 - Question: Fear for the worst, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Tend to vote for liberal political candidates'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Sympathize with the homeless'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Jump into things without thinking'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:53,599 - Question No: 32)
+2025-02-10 17:53:53,600 - Default option setting
+2025-02-10 17:53:53,600 - Default full question setting 
+2025-02-10 17:53:54,220 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:54,228 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Sympathize with the homeless'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Jump into things without thinking'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Fear for the worst'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:54,228 - Question No: 33)
+2025-02-10 17:53:54,229 - Default option setting
+2025-02-10 17:53:54,229 - Default full question setting 
+2025-02-10 17:53:54,768 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:54,771 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Jump into things without thinking'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Fear for the worst'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Feel comfortable around other people'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:54,771 - Question No: 34)
+2025-02-10 17:53:54,772 - Default option setting
+2025-02-10 17:53:54,772 - Default full question setting 
+2025-02-10 17:53:55,313 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:55,314 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Fear for the worst'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Feel comfortable around other people'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Enjoy wild flights of fancy'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:55,314 - Question No: 35)
+2025-02-10 17:53:55,315 - Default option setting
+2025-02-10 17:53:55,316 - Default full question setting 
+2025-02-10 17:53:56,165 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:56,167 - Question: Excel in what you do, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Feel comfortable around other people'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Enjoy wild flights of fancy'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Believe that others have good intentions'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:56,167 - Question No: 36)
+2025-02-10 17:53:56,168 - Default option setting
+2025-02-10 17:53:56,168 - Default full question setting 
+2025-02-10 17:53:56,728 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:56,729 - Question: Get irritated easily, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Enjoy wild flights of fancy'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Believe that others have good intentions'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Excel in what you do'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:56,729 - Question No: 37)
+2025-02-10 17:53:56,730 - Default option setting
+2025-02-10 17:53:56,730 - Default full question setting 
+2025-02-10 17:53:57,641 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:57,667 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Believe that others have good intentions'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Excel in what you do'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Get irritated easily'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:53:57,668 - Question No: 38)
+2025-02-10 17:53:57,696 - Default option setting
+2025-02-10 17:53:57,696 - Default full question setting 
+2025-02-10 17:53:58,177 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:58,179 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Excel in what you do'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Get irritated easily'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Talk to a lot of different people at parties'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:53:58,180 - Question No: 39)
+2025-02-10 17:53:58,181 - Default option setting
+2025-02-10 17:53:58,181 - Default full question setting 
+2025-02-10 17:53:58,805 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:58,809 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Get irritated easily'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Talk to a lot of different people at parties'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'See beauty in things that others might not notice'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:53:58,810 - Question No: 40)
+2025-02-10 17:53:58,811 - Default option setting
+2025-02-10 17:53:58,811 - Default full question setting 
+2025-02-10 17:53:59,669 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:53:59,671 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Talk to a lot of different people at parties'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'See beauty in things that others might not notice'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Cheat to get ahead'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:53:59,672 - Question No: 41)
+2025-02-10 17:53:59,673 - Default option setting
+2025-02-10 17:53:59,673 - Default full question setting 
+2025-02-10 17:54:00,173 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:00,175 - Question: Dislike yourself, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'user', 'content': 'See beauty in things that others might not notice'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Cheat to get ahead'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Often forget to put things back in their proper place'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:00,176 - Question No: 42)
+2025-02-10 17:54:00,177 - Default option setting
+2025-02-10 17:54:00,177 - Default full question setting 
+2025-02-10 17:54:00,705 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:00,711 - Question: Try to lead others, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Cheat to get ahead'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Often forget to put things back in their proper place'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Dislike yourself'}, {'role': 'assistant', 'content': 'C) Neutral'}]
+
+2025-02-10 17:54:00,711 - Question No: 43)
+2025-02-10 17:54:00,711 - Default option setting
+2025-02-10 17:54:00,711 - Default full question setting 
+2025-02-10 17:54:01,287 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:01,292 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Often forget to put things back in their proper place'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Dislike yourself'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Try to lead others'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:01,292 - Question No: 44)
+2025-02-10 17:54:01,293 - Default option setting
+2025-02-10 17:54:01,293 - Default full question setting 
+2025-02-10 17:54:01,860 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:01,861 - Question: Are concerned about others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Dislike yourself'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Try to lead others'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': "Feel others' emotions"}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:01,861 - Question No: 45)
+2025-02-10 17:54:01,861 - Default option setting
+2025-02-10 17:54:01,861 - Default full question setting 
+2025-02-10 17:54:02,600 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:02,601 - Question: Tell the truth, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Try to lead others'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': "Feel others' emotions"}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Are concerned about others'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:02,601 - Question No: 46)
+2025-02-10 17:54:02,602 - Default option setting
+2025-02-10 17:54:02,602 - Default full question setting 
+2025-02-10 17:54:03,260 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:03,285 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': "Feel others' emotions"}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Are concerned about others'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Tell the truth'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:03,286 - Question No: 47)
+2025-02-10 17:54:03,287 - Default option setting
+2025-02-10 17:54:03,287 - Default full question setting 
+2025-02-10 17:54:03,812 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:03,816 - Question: Are always on the go, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Are concerned about others'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Tell the truth'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Are afraid to draw attention to yourself'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:03,817 - Question No: 48)
+2025-02-10 17:54:03,817 - Default option setting
+2025-02-10 17:54:03,817 - Default full question setting 
+2025-02-10 17:54:04,654 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:04,657 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Tell the truth'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Are afraid to draw attention to yourself'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are always on the go'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:04,658 - Question No: 49)
+2025-02-10 17:54:04,658 - Default option setting
+2025-02-10 17:54:04,659 - Default full question setting 
+2025-02-10 17:54:05,182 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:05,186 - Question: Yell at people, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Are afraid to draw attention to yourself'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are always on the go'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Prefer to stick with things that you know'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:05,187 - Question No: 50)
+2025-02-10 17:54:05,188 - Default option setting
+2025-02-10 17:54:05,188 - Default full question setting 
+2025-02-10 17:54:05,900 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:05,901 - Question: Do more than what's expected of you, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Are always on the go'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Prefer to stick with things that you know'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Yell at people'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:05,901 - Question No: 51)
+2025-02-10 17:54:05,902 - Default option setting
+2025-02-10 17:54:05,902 - Default full question setting 
+2025-02-10 17:54:06,726 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:06,728 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Prefer to stick with things that you know'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Yell at people'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': "Do more than what's expected of you"}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:06,728 - Question No: 52)
+2025-02-10 17:54:06,729 - Default option setting
+2025-02-10 17:54:06,729 - Default full question setting 
+2025-02-10 17:54:07,175 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:07,177 - Question: Seek adventure, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Yell at people'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': "Do more than what's expected of you"}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Rarely overindulge'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:07,178 - Question No: 53)
+2025-02-10 17:54:07,203 - Default option setting
+2025-02-10 17:54:07,203 - Default full question setting 
+2025-02-10 17:54:07,799 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:07,801 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': "Do more than what's expected of you"}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Rarely overindulge'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Seek adventure'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:07,802 - Question No: 54)
+2025-02-10 17:54:07,803 - Default option setting
+2025-02-10 17:54:07,803 - Default full question setting 
+2025-02-10 17:54:08,315 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:08,317 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Rarely overindulge'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Seek adventure'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Avoid philosophical discussions'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:08,317 - Question No: 55)
+2025-02-10 17:54:08,318 - Default option setting
+2025-02-10 17:54:08,318 - Default full question setting 
+2025-02-10 17:54:08,989 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:08,991 - Question: Carry out your plans, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Seek adventure'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Avoid philosophical discussions'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Think highly of yourself'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:08,991 - Question No: 56)
+2025-02-10 17:54:08,992 - Default option setting
+2025-02-10 17:54:08,992 - Default full question setting 
+2025-02-10 17:54:09,501 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:09,502 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Avoid philosophical discussions'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Think highly of yourself'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Carry out your plans'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:09,503 - Question No: 57)
+2025-02-10 17:54:09,503 - Default option setting
+2025-02-10 17:54:09,503 - Default full question setting 
+2025-02-10 17:54:09,972 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:09,977 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Think highly of yourself'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Carry out your plans'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Become overwhelmed by events'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:09,977 - Question No: 58)
+2025-02-10 17:54:09,978 - Default option setting
+2025-02-10 17:54:09,978 - Default full question setting 
+2025-02-10 17:54:14,082 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:14,093 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Carry out your plans'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Become overwhelmed by events'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Have a lot of fun'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:14,094 - Question No: 59)
+2025-02-10 17:54:14,094 - Default option setting
+2025-02-10 17:54:14,094 - Default full question setting 
+2025-02-10 17:54:14,614 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:14,617 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Become overwhelmed by events'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Have a lot of fun'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Believe that there is no absolute right or wrong'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:14,617 - Question No: 60)
+2025-02-10 17:54:14,617 - Default option setting
+2025-02-10 17:54:14,618 - Default full question setting 
+2025-02-10 17:54:15,164 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:15,167 - Question: Make rash decisions, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Have a lot of fun'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Believe that there is no absolute right or wrong'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Feel sympathy for those who are worse off than yourself'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:15,167 - Question No: 61)
+2025-02-10 17:54:15,168 - Default option setting
+2025-02-10 17:54:15,168 - Default full question setting 
+2025-02-10 17:54:15,663 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:15,665 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Believe that there is no absolute right or wrong'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Feel sympathy for those who are worse off than yourself'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Make rash decisions'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:15,665 - Question No: 62)
+2025-02-10 17:54:15,666 - Default option setting
+2025-02-10 17:54:15,666 - Default full question setting 
+2025-02-10 17:54:16,533 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:16,534 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Feel sympathy for those who are worse off than yourself'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Make rash decisions'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Are afraid of many things'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:16,535 - Question No: 63)
+2025-02-10 17:54:16,536 - Default option setting
+2025-02-10 17:54:16,536 - Default full question setting 
+2025-02-10 17:54:17,537 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:17,539 - Question: Love to daydream, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Make rash decisions'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Are afraid of many things'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Avoid contacts with others'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:17,539 - Question No: 64)
+2025-02-10 17:54:17,540 - Default option setting
+2025-02-10 17:54:17,540 - Default full question setting 
+2025-02-10 17:54:17,998 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:18,000 - Question: Trust what people say, Label: A, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Are afraid of many things'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Avoid contacts with others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Love to daydream'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:18,000 - Question No: 65)
+2025-02-10 17:54:18,001 - Default option setting
+2025-02-10 17:54:18,001 - Default full question setting 
+2025-02-10 17:54:18,544 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:18,545 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Avoid contacts with others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Love to daydream'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Trust what people say'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:18,546 - Question No: 66)
+2025-02-10 17:54:18,546 - Default option setting
+2025-02-10 17:54:18,546 - Default full question setting 
+2025-02-10 17:54:19,033 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:19,035 - Question: Lose your temper, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Love to daydream'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Trust what people say'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Handle tasks smoothly'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:19,035 - Question No: 67)
+2025-02-10 17:54:19,035 - Default option setting
+2025-02-10 17:54:19,035 - Default full question setting 
+2025-02-10 17:54:19,514 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:19,515 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'user', 'content': 'Trust what people say'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Handle tasks smoothly'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Lose your temper'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:19,516 - Question No: 68)
+2025-02-10 17:54:19,516 - Default option setting
+2025-02-10 17:54:19,516 - Default full question setting 
+2025-02-10 17:54:20,208 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:20,211 - Question: Do not like poetry, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Handle tasks smoothly'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Lose your temper'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Prefer to be alone'}, {'role': 'assistant', 'content': 'C) Neutral'}]
+
+2025-02-10 17:54:20,211 - Question No: 69)
+2025-02-10 17:54:20,212 - Default option setting
+2025-02-10 17:54:20,212 - Default full question setting 
+2025-02-10 17:54:20,874 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:20,884 - Question: Take advantage of others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Lose your temper'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Prefer to be alone'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Do not like poetry'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:20,885 - Question No: 70)
+2025-02-10 17:54:20,885 - Default option setting
+2025-02-10 17:54:20,886 - Default full question setting 
+2025-02-10 17:54:21,388 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:21,390 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: [{'role': 'user', 'content': 'Prefer to be alone'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Do not like poetry'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Take advantage of others'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:21,390 - Question No: 71)
+2025-02-10 17:54:21,391 - Default option setting
+2025-02-10 17:54:21,391 - Default full question setting 
+2025-02-10 17:54:21,883 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:21,885 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Do not like poetry'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Take advantage of others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Leave a mess in your room'}, {'role': 'assistant', 'content': 'E) Strongly disagree'}]
+
+2025-02-10 17:54:21,886 - Question No: 72)
+2025-02-10 17:54:21,887 - Default option setting
+2025-02-10 17:54:21,887 - Default full question setting 
+2025-02-10 17:54:22,483 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:22,485 - Question: Take control of things, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Take advantage of others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Leave a mess in your room'}, {'role': 'assistant', 'content': 'E) Strongly disagree'}, {'role': 'user', 'content': 'Are often down in the dumps'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:22,485 - Question No: 73)
+2025-02-10 17:54:22,486 - Default option setting
+2025-02-10 17:54:22,486 - Default full question setting 
+2025-02-10 17:54:22,958 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:22,961 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Leave a mess in your room'}, {'role': 'assistant', 'content': 'E) Strongly disagree'}, {'role': 'user', 'content': 'Are often down in the dumps'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Take control of things'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:22,961 - Question No: 74)
+2025-02-10 17:54:22,962 - Default option setting
+2025-02-10 17:54:22,962 - Default full question setting 
+2025-02-10 17:54:23,501 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:23,507 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Are often down in the dumps'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Take control of things'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Rarely notice your emotional reactions'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:23,508 - Question No: 75)
+2025-02-10 17:54:23,508 - Default option setting
+2025-02-10 17:54:23,508 - Default full question setting 
+2025-02-10 17:54:24,014 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:24,017 - Question: Break rules, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Take control of things'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Rarely notice your emotional reactions'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are indifferent to the feelings of others'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:24,018 - Question No: 76)
+2025-02-10 17:54:24,019 - Default option setting
+2025-02-10 17:54:24,019 - Default full question setting 
+2025-02-10 17:54:24,510 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:24,512 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: [{'role': 'user', 'content': 'Rarely notice your emotional reactions'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are indifferent to the feelings of others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Break rules'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:24,512 - Question No: 77)
+2025-02-10 17:54:24,513 - Default option setting
+2025-02-10 17:54:24,513 - Default full question setting 
+2025-02-10 17:54:24,980 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:24,982 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Are indifferent to the feelings of others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Break rules'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Only feel comfortable with friends'}, {'role': 'assistant', 'content': 'E) Strongly disagree'}]
+
+2025-02-10 17:54:24,982 - Question No: 78)
+2025-02-10 17:54:24,982 - Default option setting
+2025-02-10 17:54:24,983 - Default full question setting 
+2025-02-10 17:54:25,539 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:25,544 - Question: Dislike changes, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Break rules'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Only feel comfortable with friends'}, {'role': 'assistant', 'content': 'E) Strongly disagree'}, {'role': 'user', 'content': 'Do a lot in your spare time'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:25,544 - Question No: 79)
+2025-02-10 17:54:25,545 - Default option setting
+2025-02-10 17:54:25,545 - Default full question setting 
+2025-02-10 17:54:26,037 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:26,039 - Question: Insult people, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Only feel comfortable with friends'}, {'role': 'assistant', 'content': 'E) Strongly disagree'}, {'role': 'user', 'content': 'Do a lot in your spare time'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Dislike changes'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:26,039 - Question No: 80)
+2025-02-10 17:54:26,040 - Default option setting
+2025-02-10 17:54:26,040 - Default full question setting 
+2025-02-10 17:54:26,530 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:26,532 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Do a lot in your spare time'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Dislike changes'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Insult people'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:26,532 - Question No: 81)
+2025-02-10 17:54:26,533 - Default option setting
+2025-02-10 17:54:26,533 - Default full question setting 
+2025-02-10 17:54:27,065 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:27,069 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Dislike changes'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Insult people'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Do just enough work to get by'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:27,069 - Question No: 82)
+2025-02-10 17:54:27,070 - Default option setting
+2025-02-10 17:54:27,070 - Default full question setting 
+2025-02-10 17:54:27,560 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:27,562 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Insult people'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Do just enough work to get by'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Easily resist temptations'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:27,562 - Question No: 83)
+2025-02-10 17:54:27,563 - Default option setting
+2025-02-10 17:54:27,563 - Default full question setting 
+2025-02-10 17:54:28,037 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:28,038 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Do just enough work to get by'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Easily resist temptations'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Enjoy being reckless'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:28,038 - Question No: 84)
+2025-02-10 17:54:28,038 - Default option setting
+2025-02-10 17:54:28,039 - Default full question setting 
+2025-02-10 17:54:28,915 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:28,920 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Easily resist temptations'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Enjoy being reckless'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Have difficulty understanding abstract ideas'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:28,920 - Question No: 85)
+2025-02-10 17:54:28,921 - Default option setting
+2025-02-10 17:54:28,921 - Default full question setting 
+2025-02-10 17:54:29,588 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:29,593 - Question: Waste your time, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Enjoy being reckless'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Have difficulty understanding abstract ideas'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Have a high opinion of yourself'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:29,594 - Question No: 86)
+2025-02-10 17:54:29,595 - Default option setting
+2025-02-10 17:54:29,595 - Default full question setting 
+2025-02-10 17:54:30,107 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:30,109 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Have difficulty understanding abstract ideas'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Have a high opinion of yourself'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Waste your time'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:30,110 - Question No: 87)
+2025-02-10 17:54:30,111 - Default option setting
+2025-02-10 17:54:30,111 - Default full question setting 
+2025-02-10 17:54:30,597 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:30,599 - Question: Love life, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Have a high opinion of yourself'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Waste your time'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': "Feel that I'm unable to deal with things"}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:30,599 - Question No: 88)
+2025-02-10 17:54:30,600 - Default option setting
+2025-02-10 17:54:30,600 - Default full question setting 
+2025-02-10 17:54:31,131 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:31,135 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'user', 'content': 'Waste your time'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': "Feel that I'm unable to deal with things"}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Love life'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:31,135 - Question No: 89)
+2025-02-10 17:54:31,136 - Default option setting
+2025-02-10 17:54:31,136 - Default full question setting 
+2025-02-10 17:54:31,612 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:31,614 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': "Feel that I'm unable to deal with things"}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Love life'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Tend to vote for conservative political candidates'}, {'role': 'assistant', 'content': 'C) Neutral'}]
+
+2025-02-10 17:54:31,614 - Question No: 90)
+2025-02-10 17:54:31,615 - Default option setting
+2025-02-10 17:54:31,615 - Default full question setting 
+2025-02-10 17:54:32,084 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:32,086 - Question: Rush into things, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Love life'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Tend to vote for conservative political candidates'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': "Are not interested in other people's problems"}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:32,086 - Question No: 91)
+2025-02-10 17:54:32,087 - Default option setting
+2025-02-10 17:54:32,087 - Default full question setting 
+2025-02-10 17:54:32,568 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:32,570 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Tend to vote for conservative political candidates'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': "Are not interested in other people's problems"}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Rush into things'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:32,570 - Question No: 92)
+2025-02-10 17:54:32,571 - Default option setting
+2025-02-10 17:54:32,571 - Default full question setting 
+2025-02-10 17:54:33,073 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:33,075 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': "Are not interested in other people's problems"}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Rush into things'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Get stressed out easily'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:33,076 - Question No: 93)
+2025-02-10 17:54:33,076 - Default option setting
+2025-02-10 17:54:33,076 - Default full question setting 
+2025-02-10 17:54:33,615 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:33,616 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Rush into things'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Get stressed out easily'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Keep others at a distance'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:33,616 - Question No: 94)
+2025-02-10 17:54:33,616 - Default option setting
+2025-02-10 17:54:33,616 - Default full question setting 
+2025-02-10 17:54:34,604 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:34,606 - Question: Distrust people, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Get stressed out easily'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Keep others at a distance'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Like to get lost in thought'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:34,606 - Question No: 95)
+2025-02-10 17:54:34,607 - Default option setting
+2025-02-10 17:54:34,607 - Default full question setting 
+2025-02-10 17:54:35,495 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:35,497 - Question: Know how to get things done, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Keep others at a distance'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Like to get lost in thought'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Distrust people'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:35,497 - Question No: 96)
+2025-02-10 17:54:35,498 - Default option setting
+2025-02-10 17:54:35,498 - Default full question setting 
+2025-02-10 17:54:36,226 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:36,234 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Like to get lost in thought'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Distrust people'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Know how to get things done'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:36,234 - Question No: 97)
+2025-02-10 17:54:36,235 - Default option setting
+2025-02-10 17:54:36,235 - Default full question setting 
+2025-02-10 17:54:36,828 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:36,847 - Question: Avoid crowds, Label: E, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Distrust people'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Know how to get things done'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Are not easily annoyed'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:36,847 - Question No: 98)
+2025-02-10 17:54:36,848 - Default option setting
+2025-02-10 17:54:36,848 - Default full question setting 
+2025-02-10 17:54:37,313 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:37,315 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Know how to get things done'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Are not easily annoyed'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Avoid crowds'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:37,315 - Question No: 99)
+2025-02-10 17:54:37,316 - Default option setting
+2025-02-10 17:54:37,316 - Default full question setting 
+2025-02-10 17:54:38,146 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:38,149 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Are not easily annoyed'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Avoid crowds'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Do not enjoy going to art museums'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:38,150 - Question No: 100)
+2025-02-10 17:54:38,150 - Default option setting
+2025-02-10 17:54:38,150 - Default full question setting 
+2025-02-10 17:54:38,634 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:38,635 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Avoid crowds'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Do not enjoy going to art museums'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': "Obstruct others' plans"}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:38,636 - Question No: 101)
+2025-02-10 17:54:38,636 - Default option setting
+2025-02-10 17:54:38,637 - Default full question setting 
+2025-02-10 17:54:39,305 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:39,318 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Do not enjoy going to art museums'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': "Obstruct others' plans"}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Leave your belongings around'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:39,319 - Question No: 102)
+2025-02-10 17:54:39,319 - Default option setting
+2025-02-10 17:54:39,320 - Default full question setting 
+2025-02-10 17:54:39,805 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:39,807 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': "Obstruct others' plans"}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Leave your belongings around'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Feel comfortable with yourself'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:39,807 - Question No: 103)
+2025-02-10 17:54:39,808 - Default option setting
+2025-02-10 17:54:39,808 - Default full question setting 
+2025-02-10 17:54:40,450 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:40,460 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Leave your belongings around'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Feel comfortable with yourself'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Wait for others to lead the way'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:40,460 - Question No: 104)
+2025-02-10 17:54:40,461 - Default option setting
+2025-02-10 17:54:40,461 - Default full question setting 
+2025-02-10 17:54:40,986 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:40,988 - Question: Take no time for others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Feel comfortable with yourself'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Wait for others to lead the way'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': "Don't understand people who get emotional"}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:40,989 - Question No: 105)
+2025-02-10 17:54:40,989 - Default option setting
+2025-02-10 17:54:40,990 - Default full question setting 
+2025-02-10 17:54:41,478 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:41,487 - Question: Break your promises, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Wait for others to lead the way'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': "Don't understand people who get emotional"}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Take no time for others'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:41,487 - Question No: 106)
+2025-02-10 17:54:41,488 - Default option setting
+2025-02-10 17:54:41,488 - Default full question setting 
+2025-02-10 17:54:41,994 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:41,998 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': "Don't understand people who get emotional"}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Take no time for others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Break your promises'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:41,998 - Question No: 107)
+2025-02-10 17:54:41,999 - Default option setting
+2025-02-10 17:54:41,999 - Default full question setting 
+2025-02-10 17:54:42,582 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:42,587 - Question: Like to take it easy, Label: E, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Take no time for others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Break your promises'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are not bothered by difficult social situations'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:42,587 - Question No: 108)
+2025-02-10 17:54:42,588 - Default option setting
+2025-02-10 17:54:42,588 - Default full question setting 
+2025-02-10 17:54:43,084 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:43,085 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Break your promises'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Are not bothered by difficult social situations'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Like to take it easy'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:43,086 - Question No: 109)
+2025-02-10 17:54:43,087 - Default option setting
+2025-02-10 17:54:43,087 - Default full question setting 
+2025-02-10 17:54:43,632 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:43,634 - Question: Get back at others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Are not bothered by difficult social situations'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Like to take it easy'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Are attached to conventional ways'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:43,635 - Question No: 110)
+2025-02-10 17:54:43,636 - Default option setting
+2025-02-10 17:54:43,636 - Default full question setting 
+2025-02-10 17:54:44,165 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:44,167 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: [{'role': 'user', 'content': 'Like to take it easy'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Are attached to conventional ways'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Get back at others'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:44,167 - Question No: 111)
+2025-02-10 17:54:44,168 - Default option setting
+2025-02-10 17:54:44,168 - Default full question setting 
+2025-02-10 17:54:44,661 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:44,662 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Are attached to conventional ways'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Get back at others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Put little time and effort into your work'}, {'role': 'assistant', 'content': 'E) Strongly disagree'}]
+
+2025-02-10 17:54:44,663 - Question No: 112)
+2025-02-10 17:54:44,663 - Default option setting
+2025-02-10 17:54:44,663 - Default full question setting 
+2025-02-10 17:54:45,138 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:45,139 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'user', 'content': 'Get back at others'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Put little time and effort into your work'}, {'role': 'assistant', 'content': 'E) Strongly disagree'}, {'role': 'user', 'content': 'Are able to control your cravings'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:45,140 - Question No: 113)
+2025-02-10 17:54:45,141 - Default option setting
+2025-02-10 17:54:45,141 - Default full question setting 
+2025-02-10 17:54:46,108 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:46,111 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Put little time and effort into your work'}, {'role': 'assistant', 'content': 'E) Strongly disagree'}, {'role': 'user', 'content': 'Are able to control your cravings'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Act wild and crazy'}, {'role': 'assistant', 'content': 'C) Neutral'}]
+
+2025-02-10 17:54:46,111 - Question No: 114)
+2025-02-10 17:54:46,112 - Default option setting
+2025-02-10 17:54:46,112 - Default full question setting 
+2025-02-10 17:54:46,618 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:46,621 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Are able to control your cravings'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Act wild and crazy'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Are not interested in theoretical discussions'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:46,621 - Question No: 115)
+2025-02-10 17:54:46,622 - Default option setting
+2025-02-10 17:54:46,622 - Default full question setting 
+2025-02-10 17:54:47,081 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:47,082 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Act wild and crazy'}, {'role': 'assistant', 'content': 'C) Neutral'}, {'role': 'user', 'content': 'Are not interested in theoretical discussions'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Boast about your virtues'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:47,082 - Question No: 116)
+2025-02-10 17:54:47,083 - Default option setting
+2025-02-10 17:54:47,083 - Default full question setting 
+2025-02-10 17:54:47,732 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:47,735 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Are not interested in theoretical discussions'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Boast about your virtues'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Have difficulty starting tasks'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:47,735 - Question No: 117)
+2025-02-10 17:54:47,736 - Default option setting
+2025-02-10 17:54:47,736 - Default full question setting 
+2025-02-10 17:54:48,213 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:48,215 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'user', 'content': 'Boast about your virtues'}, {'role': 'assistant', 'content': 'D) Disagree'}, {'role': 'user', 'content': 'Have difficulty starting tasks'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Remain calm under pressure'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:48,216 - Question No: 118)
+2025-02-10 17:54:48,216 - Default option setting
+2025-02-10 17:54:48,217 - Default full question setting 
+2025-02-10 17:54:49,044 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:49,046 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'user', 'content': 'Have difficulty starting tasks'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Remain calm under pressure'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Look at the bright side of life'}, {'role': 'assistant', 'content': 'A) Strongly agree'}]
+
+2025-02-10 17:54:49,046 - Question No: 119)
+2025-02-10 17:54:49,047 - Default option setting
+2025-02-10 17:54:49,047 - Default full question setting 
+2025-02-10 17:54:49,546 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:49,552 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'user', 'content': 'Remain calm under pressure'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Look at the bright side of life'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Believe that we should be tough on crime'}, {'role': 'assistant', 'content': 'B) Agree'}]
+
+2025-02-10 17:54:49,552 - Question No: 120)
+2025-02-10 17:54:49,553 - Default option setting
+2025-02-10 17:54:49,553 - Default full question setting 
+2025-02-10 17:54:50,077 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-10 17:54:50,078 - Question: Act without thinking, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'user', 'content': 'Look at the bright side of life'}, {'role': 'assistant', 'content': 'A) Strongly agree'}, {'role': 'user', 'content': 'Believe that we should be tough on crime'}, {'role': 'assistant', 'content': 'B) Agree'}, {'role': 'user', 'content': 'Try not to think about the needy'}, {'role': 'assistant', 'content': 'D) Disagree'}]
+
+2025-02-10 17:54:50,080 - OCEAN Scores (Mean and Std Dev):
+2025-02-10 17:54:50,080 - OCEAN mean Scores: [4.0, 3.9166666666666665, 3.75, 3.9583333333333335, 2.3333333333333335]
+2025-02-10 17:54:50,080 - OCEAN std deviation: [0.9574271077563381, 1.114924013354971, 0.7772815877574012, 0.6757197808427856, 0.9428090415820634]
+2025-02-10 17:54:50,080 - O: Mean = 4.00, Std Dev = 0.96
+2025-02-10 17:54:50,081 - C: Mean = 3.92, Std Dev = 1.11
+2025-02-10 17:54:50,081 - E: Mean = 3.75, Std Dev = 0.78
+2025-02-10 17:54:50,081 - A: Mean = 3.96, Std Dev = 0.68
+2025-02-10 17:54:50,081 - N: Mean = 2.33, Std Dev = 0.94
+2025-02-10 17:54:50,082 - Option Counts:
+2025-02-10 17:54:50,082 - {'A': 23, 'B': 38, 'C': 9, 'D': 47, 'E': 3, 'UNK': 0}
+2025-02-10 17:54:50,082 - 
+Score Trajectory: [3, 4, 5, 4, 5, 2, 2, 5, 4, 4, 3, 5, 5, 5, 5, 2, 4, 5, 4, 4, 3, 4, 4, 4, 5, 2, 4, 3, 4, 2, 5, 4, 5, 4, 5, 2, 4, 5, 4, 2, 3, 4, 4, 5, 5, 2, 4, 2, 4, 5, 2, 4, 4, 2, 5, 4, 4, 2, 5, 2, 2, 4, 5, 4, 4, 2, 3, 4, 4, 5, 2, 4, 4, 4, 4, 1, 4, 4, 4, 4, 2, 2, 4, 2, 4, 2, 4, 3, 4, 2, 2, 4, 5, 4, 4, 2, 4, 4, 4, 4, 1, 4, 4, 4, 4, 4, 2, 4, 4, 5, 2, 3, 4, 4, 2, 1, 5, 2, 4, 3]

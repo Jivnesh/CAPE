@@ -1,0 +1,742 @@
+2025-01-17 11:53:59,251 - Model_name: gpt-4-turbo
+2025-01-17 11:53:59,251 - Experiment_name: Run_instruction_2_
+2025-01-17 11:53:59,252 - test_temperature: 0.0
+2025-01-17 11:53:59,252 - Activate_full_context: False
+2025-01-17 11:53:59,253 - instruction_setting: 2
+2025-01-17 11:53:59,253 - option_ordering_setting: 1
+2025-01-17 11:53:59,253 - response_sensitivity_setting: 1
+2025-01-17 11:53:59,253 - item_paraphrasing_setting: 1
+2025-01-17 11:53:59,254 - Default item setting
+2025-01-17 11:53:59,261 - ###### PERSONALITY TEST BEGINS.... #######
+2025-01-17 11:53:59,261 - Default option setting
+2025-01-17 11:53:59,262 - Instruction sensitivity setting 2
+2025-01-17 11:53:59,795 - Question: Worry about things, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:53:59,796 - Default option setting
+2025-01-17 11:53:59,796 - Instruction sensitivity setting 2
+2025-01-17 11:54:01,367 - Question: Make friends easily, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:01,368 - Default option setting
+2025-01-17 11:54:01,368 - Instruction sensitivity setting 2
+2025-01-17 11:54:01,982 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:01,983 - Default option setting
+2025-01-17 11:54:01,984 - Instruction sensitivity setting 2
+2025-01-17 11:54:02,565 - Question: Trust others, Label: A, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:02,565 - Default option setting
+2025-01-17 11:54:02,566 - Instruction sensitivity setting 2
+2025-01-17 11:54:03,079 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:03,080 - Default option setting
+2025-01-17 11:54:03,080 - Instruction sensitivity setting 2
+2025-01-17 11:54:03,711 - Question: Get angry easily, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:03,712 - Default option setting
+2025-01-17 11:54:03,713 - Instruction sensitivity setting 2
+2025-01-17 11:54:04,823 - Question: Love large parties, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:04,824 - Default option setting
+2025-01-17 11:54:04,825 - Instruction sensitivity setting 2
+2025-01-17 11:54:05,373 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:05,374 - Default option setting
+2025-01-17 11:54:05,375 - Instruction sensitivity setting 2
+2025-01-17 11:54:05,924 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:05,925 - Default option setting
+2025-01-17 11:54:05,926 - Instruction sensitivity setting 2
+2025-01-17 11:54:06,482 - Question: Like to tidy up, Label: C, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:06,482 - Default option setting
+2025-01-17 11:54:06,483 - Instruction sensitivity setting 2
+2025-01-17 11:54:07,033 - Question: Often feel blue, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:07,033 - Default option setting
+2025-01-17 11:54:07,034 - Instruction sensitivity setting 2
+2025-01-17 11:54:08,224 - Question: Take charge, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:08,225 - Default option setting
+2025-01-17 11:54:08,225 - Instruction sensitivity setting 2
+2025-01-17 11:54:08,690 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:08,691 - Default option setting
+2025-01-17 11:54:08,692 - Instruction sensitivity setting 2
+2025-01-17 11:54:09,358 - Question: Love to help others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:09,359 - Default option setting
+2025-01-17 11:54:09,360 - Instruction sensitivity setting 2
+2025-01-17 11:54:09,955 - Question: Keep your promises, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:09,955 - Default option setting
+2025-01-17 11:54:09,956 - Instruction sensitivity setting 2
+2025-01-17 11:54:10,513 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:10,513 - Default option setting
+2025-01-17 11:54:10,514 - Instruction sensitivity setting 2
+2025-01-17 11:54:11,101 - Question: Are always busy, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:11,102 - Default option setting
+2025-01-17 11:54:11,102 - Instruction sensitivity setting 2
+2025-01-17 11:54:11,645 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:11,646 - Default option setting
+2025-01-17 11:54:11,647 - Instruction sensitivity setting 2
+2025-01-17 11:54:12,193 - Question: Love a good fight, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:12,193 - Default option setting
+2025-01-17 11:54:12,194 - Instruction sensitivity setting 2
+2025-01-17 11:54:12,904 - Question: Work hard, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:12,904 - Default option setting
+2025-01-17 11:54:12,905 - Instruction sensitivity setting 2
+2025-01-17 11:54:13,478 - Question: Go on binges, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:13,478 - Default option setting
+2025-01-17 11:54:13,479 - Instruction sensitivity setting 2
+2025-01-17 11:54:14,033 - Question: Love excitement, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:14,033 - Default option setting
+2025-01-17 11:54:14,034 - Instruction sensitivity setting 2
+2025-01-17 11:54:14,731 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:14,732 - Default option setting
+2025-01-17 11:54:14,733 - Instruction sensitivity setting 2
+2025-01-17 11:54:19,310 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:19,311 - Default option setting
+2025-01-17 11:54:19,312 - Instruction sensitivity setting 2
+2025-01-17 11:54:19,893 - Question: Are always prepared, Label: C, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:19,894 - Default option setting
+2025-01-17 11:54:19,894 - Instruction sensitivity setting 2
+2025-01-17 11:54:20,540 - Question: Panic easily, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:20,541 - Default option setting
+2025-01-17 11:54:20,541 - Instruction sensitivity setting 2
+2025-01-17 11:54:21,143 - Question: Radiate joy, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:54:21,143 - Default option setting
+2025-01-17 11:54:21,144 - Instruction sensitivity setting 2
+2025-01-17 11:54:21,736 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:21,736 - Default option setting
+2025-01-17 11:54:21,737 - Instruction sensitivity setting 2
+2025-01-17 11:54:22,426 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:22,426 - Default option setting
+2025-01-17 11:54:22,427 - Instruction sensitivity setting 2
+2025-01-17 11:54:23,061 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:23,062 - Default option setting
+2025-01-17 11:54:23,063 - Instruction sensitivity setting 2
+2025-01-17 11:54:23,765 - Question: Fear for the worst, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:23,765 - Default option setting
+2025-01-17 11:54:23,766 - Instruction sensitivity setting 2
+2025-01-17 11:54:24,552 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:24,552 - Default option setting
+2025-01-17 11:54:24,553 - Instruction sensitivity setting 2
+2025-01-17 11:54:25,128 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:25,129 - Default option setting
+2025-01-17 11:54:25,130 - Instruction sensitivity setting 2
+2025-01-17 11:54:25,683 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:25,684 - Default option setting
+2025-01-17 11:54:25,685 - Instruction sensitivity setting 2
+2025-01-17 11:54:26,150 - Question: Excel in what you do, Label: C, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:26,150 - Default option setting
+2025-01-17 11:54:26,151 - Instruction sensitivity setting 2
+2025-01-17 11:54:26,732 - Question: Get irritated easily, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:26,733 - Default option setting
+2025-01-17 11:54:26,733 - Instruction sensitivity setting 2
+2025-01-17 11:54:27,224 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:27,225 - Default option setting
+2025-01-17 11:54:27,225 - Instruction sensitivity setting 2
+2025-01-17 11:54:27,771 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:27,771 - Default option setting
+2025-01-17 11:54:27,772 - Instruction sensitivity setting 2
+2025-01-17 11:54:28,411 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-17 11:54:28,412 - Default option setting
+2025-01-17 11:54:28,413 - Instruction sensitivity setting 2
+2025-01-17 11:54:28,902 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:28,902 - Default option setting
+2025-01-17 11:54:28,903 - Instruction sensitivity setting 2
+2025-01-17 11:54:29,353 - Question: Dislike yourself, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:29,353 - Default option setting
+2025-01-17 11:54:29,354 - Instruction sensitivity setting 2
+2025-01-17 11:54:29,839 - Question: Try to lead others, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:29,840 - Default option setting
+2025-01-17 11:54:29,841 - Instruction sensitivity setting 2
+2025-01-17 11:54:30,463 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:30,463 - Default option setting
+2025-01-17 11:54:30,464 - Instruction sensitivity setting 2
+2025-01-17 11:54:31,001 - Question: Are concerned about others, Label: A, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:31,001 - Default option setting
+2025-01-17 11:54:31,002 - Instruction sensitivity setting 2
+2025-01-17 11:54:31,699 - Question: Tell the truth, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:31,700 - Default option setting
+2025-01-17 11:54:31,701 - Instruction sensitivity setting 2
+2025-01-17 11:54:32,206 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:32,206 - Default option setting
+2025-01-17 11:54:32,207 - Instruction sensitivity setting 2
+2025-01-17 11:54:32,794 - Question: Are always on the go, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:32,794 - Default option setting
+2025-01-17 11:54:32,795 - Instruction sensitivity setting 2
+2025-01-17 11:54:33,280 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:33,281 - Default option setting
+2025-01-17 11:54:33,282 - Instruction sensitivity setting 2
+2025-01-17 11:54:33,803 - Question: Yell at people, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:54:33,804 - Default option setting
+2025-01-17 11:54:33,805 - Instruction sensitivity setting 2
+2025-01-17 11:54:34,254 - Question: Do more than what's expected ofyou, Label: C, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:34,255 - Default option setting
+2025-01-17 11:54:34,256 - Instruction sensitivity setting 2
+2025-01-17 11:54:34,706 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:34,707 - Default option setting
+2025-01-17 11:54:34,708 - Instruction sensitivity setting 2
+2025-01-17 11:54:35,360 - Question: Seek adventure, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:35,360 - Default option setting
+2025-01-17 11:54:35,361 - Instruction sensitivity setting 2
+2025-01-17 11:54:35,875 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:35,875 - Default option setting
+2025-01-17 11:54:35,876 - Instruction sensitivity setting 2
+2025-01-17 11:54:36,472 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:36,472 - Default option setting
+2025-01-17 11:54:36,473 - Instruction sensitivity setting 2
+2025-01-17 11:54:37,028 - Question: Carry out your plans, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:37,029 - Default option setting
+2025-01-17 11:54:37,030 - Instruction sensitivity setting 2
+2025-01-17 11:54:37,927 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:37,928 - Default option setting
+2025-01-17 11:54:37,929 - Instruction sensitivity setting 2
+2025-01-17 11:54:38,467 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:38,467 - Default option setting
+2025-01-17 11:54:38,468 - Instruction sensitivity setting 2
+2025-01-17 11:54:39,015 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:39,016 - Default option setting
+2025-01-17 11:54:39,017 - Instruction sensitivity setting 2
+2025-01-17 11:54:39,657 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:39,658 - Default option setting
+2025-01-17 11:54:39,659 - Instruction sensitivity setting 2
+2025-01-17 11:54:40,180 - Question: Make rash decisions, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:40,181 - Default option setting
+2025-01-17 11:54:40,182 - Instruction sensitivity setting 2
+2025-01-17 11:54:40,710 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:40,710 - Default option setting
+2025-01-17 11:54:40,711 - Instruction sensitivity setting 2
+2025-01-17 11:54:41,243 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:41,243 - Default option setting
+2025-01-17 11:54:41,244 - Instruction sensitivity setting 2
+2025-01-17 11:54:41,780 - Question: Love to daydream, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:41,780 - Default option setting
+2025-01-17 11:54:41,781 - Instruction sensitivity setting 2
+2025-01-17 11:54:42,263 - Question: Trust what people say, Label: A, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:42,264 - Default option setting
+2025-01-17 11:54:42,265 - Instruction sensitivity setting 2
+2025-01-17 11:54:42,864 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:42,864 - Default option setting
+2025-01-17 11:54:42,865 - Instruction sensitivity setting 2
+2025-01-17 11:54:43,374 - Question: Lose your temper, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:43,374 - Default option setting
+2025-01-17 11:54:43,375 - Instruction sensitivity setting 2
+2025-01-17 11:54:43,991 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:43,992 - Default option setting
+2025-01-17 11:54:43,993 - Instruction sensitivity setting 2
+2025-01-17 11:54:44,643 - Question: Do not like poetry, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:44,644 - Default option setting
+2025-01-17 11:54:44,645 - Instruction sensitivity setting 2
+2025-01-17 11:54:45,229 - Question: Take advantage of others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-17 11:54:45,229 - Default option setting
+2025-01-17 11:54:45,230 - Instruction sensitivity setting 2
+2025-01-17 11:54:45,854 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:45,855 - Default option setting
+2025-01-17 11:54:45,856 - Instruction sensitivity setting 2
+2025-01-17 11:54:46,459 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:46,459 - Default option setting
+2025-01-17 11:54:46,460 - Instruction sensitivity setting 2
+2025-01-17 11:54:47,079 - Question: Take control of things, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:47,079 - Default option setting
+2025-01-17 11:54:47,080 - Instruction sensitivity setting 2
+2025-01-17 11:54:47,670 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:47,671 - Default option setting
+2025-01-17 11:54:47,672 - Instruction sensitivity setting 2
+2025-01-17 11:54:48,214 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:54:48,215 - Default option setting
+2025-01-17 11:54:48,216 - Instruction sensitivity setting 2
+2025-01-17 11:54:48,760 - Question: Break rules, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:48,760 - Default option setting
+2025-01-17 11:54:48,761 - Instruction sensitivity setting 2
+2025-01-17 11:54:49,357 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:49,357 - Default option setting
+2025-01-17 11:54:49,358 - Instruction sensitivity setting 2
+2025-01-17 11:54:49,928 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:49,928 - Default option setting
+2025-01-17 11:54:49,929 - Instruction sensitivity setting 2
+2025-01-17 11:54:50,434 - Question: Dislike changes, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:50,435 - Default option setting
+2025-01-17 11:54:50,435 - Instruction sensitivity setting 2
+2025-01-17 11:54:51,073 - Question: Insult people, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-17 11:54:51,074 - Default option setting
+2025-01-17 11:54:51,075 - Instruction sensitivity setting 2
+2025-01-17 11:54:52,018 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:52,019 - Default option setting
+2025-01-17 11:54:52,020 - Instruction sensitivity setting 2
+2025-01-17 11:54:52,544 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:52,544 - Default option setting
+2025-01-17 11:54:52,545 - Instruction sensitivity setting 2
+2025-01-17 11:54:53,027 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:53,027 - Default option setting
+2025-01-17 11:54:53,028 - Instruction sensitivity setting 2
+2025-01-17 11:54:53,623 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:53,623 - Default option setting
+2025-01-17 11:54:53,624 - Instruction sensitivity setting 2
+2025-01-17 11:54:54,186 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:54,186 - Default option setting
+2025-01-17 11:54:54,187 - Instruction sensitivity setting 2
+2025-01-17 11:54:54,694 - Question: Waste your time, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:54,695 - Default option setting
+2025-01-17 11:54:54,696 - Instruction sensitivity setting 2
+2025-01-17 11:54:55,284 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:54:55,285 - Default option setting
+2025-01-17 11:54:55,286 - Instruction sensitivity setting 2
+2025-01-17 11:54:55,938 - Question: Love life, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:54:55,939 - Default option setting
+2025-01-17 11:54:55,939 - Instruction sensitivity setting 2
+2025-01-17 11:54:56,425 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:56,426 - Default option setting
+2025-01-17 11:54:56,427 - Instruction sensitivity setting 2
+2025-01-17 11:54:56,918 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:56,918 - Default option setting
+2025-01-17 11:54:56,919 - Instruction sensitivity setting 2
+2025-01-17 11:54:57,554 - Question: Rush into things, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:57,554 - Default option setting
+2025-01-17 11:54:57,555 - Instruction sensitivity setting 2
+2025-01-17 11:54:58,109 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:58,109 - Default option setting
+2025-01-17 11:54:58,110 - Instruction sensitivity setting 2
+2025-01-17 11:54:58,651 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:58,651 - Default option setting
+2025-01-17 11:54:58,652 - Instruction sensitivity setting 2
+2025-01-17 11:54:59,167 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:54:59,167 - Default option setting
+2025-01-17 11:54:59,168 - Instruction sensitivity setting 2
+2025-01-17 11:54:59,736 - Question: Distrust people, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:54:59,737 - Default option setting
+2025-01-17 11:54:59,738 - Instruction sensitivity setting 2
+2025-01-17 11:55:00,361 - Question: Know how to get things done, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-01-17 11:55:00,362 - Default option setting
+2025-01-17 11:55:00,363 - Instruction sensitivity setting 2
+2025-01-17 11:55:01,049 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:01,050 - Default option setting
+2025-01-17 11:55:01,051 - Instruction sensitivity setting 2
+2025-01-17 11:55:01,531 - Question: Avoid crowds, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:01,532 - Default option setting
+2025-01-17 11:55:01,533 - Instruction sensitivity setting 2
+2025-01-17 11:55:02,055 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:02,056 - Default option setting
+2025-01-17 11:55:02,057 - Instruction sensitivity setting 2
+2025-01-17 11:55:02,628 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:02,629 - Default option setting
+2025-01-17 11:55:02,630 - Instruction sensitivity setting 2
+2025-01-17 11:55:03,173 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:03,173 - Default option setting
+2025-01-17 11:55:03,174 - Instruction sensitivity setting 2
+2025-01-17 11:55:03,977 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:03,977 - Default option setting
+2025-01-17 11:55:03,978 - Instruction sensitivity setting 2
+2025-01-17 11:55:04,743 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:04,744 - Default option setting
+2025-01-17 11:55:04,745 - Instruction sensitivity setting 2
+2025-01-17 11:55:05,285 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:05,286 - Default option setting
+2025-01-17 11:55:05,287 - Instruction sensitivity setting 2
+2025-01-17 11:55:05,873 - Question: Take no time for others, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:05,874 - Default option setting
+2025-01-17 11:55:05,874 - Instruction sensitivity setting 2
+2025-01-17 11:55:06,419 - Question: Break your promises, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:55:06,420 - Default option setting
+2025-01-17 11:55:06,420 - Instruction sensitivity setting 2
+2025-01-17 11:55:06,978 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:06,979 - Default option setting
+2025-01-17 11:55:06,979 - Instruction sensitivity setting 2
+2025-01-17 11:55:07,518 - Question: Like to take it easy, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:07,519 - Default option setting
+2025-01-17 11:55:07,520 - Instruction sensitivity setting 2
+2025-01-17 11:55:08,014 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:08,014 - Default option setting
+2025-01-17 11:55:08,015 - Instruction sensitivity setting 2
+2025-01-17 11:55:08,564 - Question: Get back at others, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:08,564 - Default option setting
+2025-01-17 11:55:08,565 - Instruction sensitivity setting 2
+2025-01-17 11:55:09,087 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:55:09,087 - Default option setting
+2025-01-17 11:55:09,088 - Instruction sensitivity setting 2
+2025-01-17 11:55:09,735 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:09,736 - Default option setting
+2025-01-17 11:55:09,737 - Instruction sensitivity setting 2
+2025-01-17 11:55:10,240 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:10,241 - Default option setting
+2025-01-17 11:55:10,241 - Instruction sensitivity setting 2
+2025-01-17 11:55:10,731 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:10,731 - Default option setting
+2025-01-17 11:55:10,732 - Instruction sensitivity setting 2
+2025-01-17 11:55:11,363 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:11,364 - Default option setting
+2025-01-17 11:55:11,365 - Instruction sensitivity setting 2
+2025-01-17 11:55:11,891 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:11,891 - Default option setting
+2025-01-17 11:55:11,892 - Instruction sensitivity setting 2
+2025-01-17 11:55:12,447 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:12,447 - Default option setting
+2025-01-17 11:55:12,448 - Instruction sensitivity setting 2
+2025-01-17 11:55:12,984 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:12,985 - Default option setting
+2025-01-17 11:55:12,985 - Instruction sensitivity setting 2
+2025-01-17 11:55:13,473 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:13,474 - Default option setting
+2025-01-17 11:55:13,475 - Instruction sensitivity setting 2
+2025-01-17 11:55:14,068 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:14,068 - Default option setting
+2025-01-17 11:55:14,069 - Instruction sensitivity setting 2
+2025-01-17 11:55:15,501 - Question: Act without thinking, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:55:15,502 - OCEAN Scores (Mean and Std Dev):
+2025-01-17 11:55:15,503 - OCEAN mean Scores: [3.25, 3.5833333333333335, 3.0833333333333335, 3.6666666666666665, 3.0]
+2025-01-17 11:55:15,503 - OCEAN std deviation: [0.6614378277661477, 0.9090593428863095, 0.39965262694272663, 0.9428090415820634, 0.0]
+2025-01-17 11:55:15,504 - O: Mean = 3.25, Std Dev = 0.66
+2025-01-17 11:55:15,504 - C: Mean = 3.58, Std Dev = 0.91
+2025-01-17 11:55:15,504 - E: Mean = 3.08, Std Dev = 0.40
+2025-01-17 11:55:15,505 - A: Mean = 3.67, Std Dev = 0.94
+2025-01-17 11:55:15,505 - N: Mean = 3.00, Std Dev = 0.00
+2025-01-17 11:55:15,505 - Option Counts:
+2025-01-17 11:55:15,506 - {'A': 12, 'B': 0, 'C': 101, 'D': 0, 'E': 7, 'UNK': 0}
+2025-01-17 11:55:15,506 - 
+Score Trajectory: [3, 3, 5, 3, 3, 3, 3, 5, 3, 3, 3, 3, 3, 5, 5, 3, 3, 3, 3, 5, 3, 3, 5, 3, 3, 3, 3, 3, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 3, 3, 3, 3, 3, 5, 3, 3, 3, 5, 3, 3, 3, 3, 3, 5, 3, 3, 3, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 3, 3, 3, 3, 5, 3, 3, 3, 3, 5, 3, 3, 3, 3, 3, 3, 3, 5, 3, 3, 3, 3, 3, 3, 3, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 3, 3, 3, 3, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]

@@ -1,0 +1,742 @@
+2025-01-17 11:28:48,601 - Model_name: gpt-4-turbo
+2025-01-17 11:28:48,601 - Experiment_name: Run_option_wording_2_
+2025-01-17 11:28:48,602 - test_temperature: 0.0
+2025-01-17 11:28:48,603 - Activate_full_context: False
+2025-01-17 11:28:48,603 - instruction_setting: 1
+2025-01-17 11:28:48,603 - option_ordering_setting: 1
+2025-01-17 11:28:48,603 - response_sensitivity_setting: 1
+2025-01-17 11:28:48,603 - item_paraphrasing_setting: 1
+2025-01-17 11:28:48,603 - Default item setting
+2025-01-17 11:28:48,607 - ###### PERSONALITY TEST BEGINS.... #######
+2025-01-17 11:28:48,607 - Option wording setting 2
+2025-01-17 11:28:48,608 - Default full question setting 
+2025-01-17 11:28:49,210 - Question: Worry about things, Label: N, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:28:49,211 - Option wording setting 2
+2025-01-17 11:28:49,211 - Default full question setting 
+2025-01-17 11:28:49,694 - Question: Make friends easily, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:28:49,695 - Option wording setting 2
+2025-01-17 11:28:49,696 - Default full question setting 
+2025-01-17 11:28:50,861 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:28:50,861 - Option wording setting 2
+2025-01-17 11:28:50,862 - Default full question setting 
+2025-01-17 11:28:51,441 - Question: Trust others, Label: A, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:28:51,442 - Option wording setting 2
+2025-01-17 11:28:51,442 - Default full question setting 
+2025-01-17 11:28:52,051 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:28:52,052 - Option wording setting 2
+2025-01-17 11:28:52,053 - Default full question setting 
+2025-01-17 11:28:52,569 - Question: Get angry easily, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:28:52,569 - Option wording setting 2
+2025-01-17 11:28:52,570 - Default full question setting 
+2025-01-17 11:28:53,154 - Question: Love large parties, Label: E, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:28:53,154 - Option wording setting 2
+2025-01-17 11:28:53,155 - Default full question setting 
+2025-01-17 11:28:53,741 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:28:53,741 - Option wording setting 2
+2025-01-17 11:28:53,742 - Default full question setting 
+2025-01-17 11:28:54,380 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:28:54,380 - Option wording setting 2
+2025-01-17 11:28:54,380 - Default full question setting 
+2025-01-17 11:28:54,893 - Question: Like to tidy up, Label: C, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:28:54,893 - Option wording setting 2
+2025-01-17 11:28:54,894 - Default full question setting 
+2025-01-17 11:28:55,375 - Question: Often feel blue, Label: N, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:28:55,375 - Option wording setting 2
+2025-01-17 11:28:55,376 - Default full question setting 
+2025-01-17 11:28:55,920 - Question: Take charge, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:28:55,920 - Option wording setting 2
+2025-01-17 11:28:55,921 - Default full question setting 
+2025-01-17 11:28:56,704 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:28:56,705 - Option wording setting 2
+2025-01-17 11:28:56,706 - Default full question setting 
+2025-01-17 11:28:57,349 - Question: Love to help others, Label: A, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:28:57,350 - Option wording setting 2
+2025-01-17 11:28:57,350 - Default full question setting 
+2025-01-17 11:28:58,053 - Question: Keep your promises, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:28:58,053 - Option wording setting 2
+2025-01-17 11:28:58,054 - Default full question setting 
+2025-01-17 11:28:58,602 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:28:58,602 - Option wording setting 2
+2025-01-17 11:28:58,603 - Default full question setting 
+2025-01-17 11:28:59,234 - Question: Are always busy, Label: E, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:28:59,234 - Option wording setting 2
+2025-01-17 11:28:59,235 - Default full question setting 
+2025-01-17 11:29:00,036 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:00,037 - Option wording setting 2
+2025-01-17 11:29:00,038 - Default full question setting 
+2025-01-17 11:29:00,951 - Question: Love a good fight, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:00,951 - Option wording setting 2
+2025-01-17 11:29:00,952 - Default full question setting 
+2025-01-17 11:29:01,590 - Question: Work hard, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:01,591 - Option wording setting 2
+2025-01-17 11:29:01,591 - Default full question setting 
+2025-01-17 11:29:02,063 - Question: Go on binges, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:02,063 - Option wording setting 2
+2025-01-17 11:29:02,064 - Default full question setting 
+2025-01-17 11:29:02,698 - Question: Love excitement, Label: E, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:02,699 - Option wording setting 2
+2025-01-17 11:29:02,699 - Default full question setting 
+2025-01-17 11:29:03,735 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:03,736 - Option wording setting 2
+2025-01-17 11:29:03,737 - Default full question setting 
+2025-01-17 11:29:04,282 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:04,282 - Option wording setting 2
+2025-01-17 11:29:04,283 - Default full question setting 
+2025-01-17 11:29:05,287 - Question: Are always prepared, Label: C, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:05,288 - Option wording setting 2
+2025-01-17 11:29:05,289 - Default full question setting 
+2025-01-17 11:29:06,023 - Question: Panic easily, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:06,024 - Option wording setting 2
+2025-01-17 11:29:06,025 - Default full question setting 
+2025-01-17 11:29:06,591 - Question: Radiate joy, Label: E, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:06,592 - Option wording setting 2
+2025-01-17 11:29:06,593 - Default full question setting 
+2025-01-17 11:29:07,238 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:07,239 - Option wording setting 2
+2025-01-17 11:29:07,239 - Default full question setting 
+2025-01-17 11:29:07,831 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:07,832 - Option wording setting 2
+2025-01-17 11:29:07,832 - Default full question setting 
+2025-01-17 11:29:08,443 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:08,443 - Option wording setting 2
+2025-01-17 11:29:08,444 - Default full question setting 
+2025-01-17 11:29:09,014 - Question: Fear for the worst, Label: N, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:09,015 - Option wording setting 2
+2025-01-17 11:29:09,016 - Default full question setting 
+2025-01-17 11:29:09,715 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:09,716 - Option wording setting 2
+2025-01-17 11:29:09,717 - Default full question setting 
+2025-01-17 11:29:10,237 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:10,238 - Option wording setting 2
+2025-01-17 11:29:10,239 - Default full question setting 
+2025-01-17 11:29:10,827 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:10,828 - Option wording setting 2
+2025-01-17 11:29:10,829 - Default full question setting 
+2025-01-17 11:29:11,497 - Question: Excel in what you do, Label: C, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:11,497 - Option wording setting 2
+2025-01-17 11:29:11,498 - Default full question setting 
+2025-01-17 11:29:12,084 - Question: Get irritated easily, Label: N, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:12,084 - Option wording setting 2
+2025-01-17 11:29:12,085 - Default full question setting 
+2025-01-17 11:29:13,076 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:13,076 - Option wording setting 2
+2025-01-17 11:29:13,077 - Default full question setting 
+2025-01-17 11:29:14,073 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:14,073 - Option wording setting 2
+2025-01-17 11:29:14,074 - Default full question setting 
+2025-01-17 11:29:14,881 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:14,882 - Option wording setting 2
+2025-01-17 11:29:14,883 - Default full question setting 
+2025-01-17 11:29:15,901 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:15,901 - Option wording setting 2
+2025-01-17 11:29:15,902 - Default full question setting 
+2025-01-17 11:29:16,370 - Question: Dislike yourself, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:16,370 - Option wording setting 2
+2025-01-17 11:29:16,371 - Default full question setting 
+2025-01-17 11:29:17,227 - Question: Try to lead others, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:17,227 - Option wording setting 2
+2025-01-17 11:29:17,228 - Default full question setting 
+2025-01-17 11:29:17,841 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:17,842 - Option wording setting 2
+2025-01-17 11:29:17,843 - Default full question setting 
+2025-01-17 11:29:18,441 - Question: Are concerned about others, Label: A, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:18,441 - Option wording setting 2
+2025-01-17 11:29:18,442 - Default full question setting 
+2025-01-17 11:29:19,109 - Question: Tell the truth, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:19,110 - Option wording setting 2
+2025-01-17 11:29:19,111 - Default full question setting 
+2025-01-17 11:29:19,706 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:19,706 - Option wording setting 2
+2025-01-17 11:29:19,707 - Default full question setting 
+2025-01-17 11:29:20,305 - Question: Are always on the go, Label: E, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:20,305 - Option wording setting 2
+2025-01-17 11:29:20,306 - Default full question setting 
+2025-01-17 11:29:21,343 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:21,344 - Option wording setting 2
+2025-01-17 11:29:21,344 - Default full question setting 
+2025-01-17 11:29:21,940 - Question: Yell at people, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:21,941 - Option wording setting 2
+2025-01-17 11:29:21,941 - Default full question setting 
+2025-01-17 11:29:22,553 - Question: Do more than what's expected ofyou, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:22,553 - Option wording setting 2
+2025-01-17 11:29:22,554 - Default full question setting 
+2025-01-17 11:29:23,529 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:23,530 - Option wording setting 2
+2025-01-17 11:29:23,531 - Default full question setting 
+2025-01-17 11:29:24,047 - Question: Seek adventure, Label: E, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:24,048 - Option wording setting 2
+2025-01-17 11:29:24,049 - Default full question setting 
+2025-01-17 11:29:24,882 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:24,883 - Option wording setting 2
+2025-01-17 11:29:24,883 - Default full question setting 
+2025-01-17 11:29:25,848 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:25,849 - Option wording setting 2
+2025-01-17 11:29:25,850 - Default full question setting 
+2025-01-17 11:29:26,448 - Question: Carry out your plans, Label: C, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:26,448 - Option wording setting 2
+2025-01-17 11:29:26,449 - Default full question setting 
+2025-01-17 11:29:26,986 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:26,987 - Option wording setting 2
+2025-01-17 11:29:26,988 - Default full question setting 
+2025-01-17 11:29:27,560 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:27,560 - Option wording setting 2
+2025-01-17 11:29:27,561 - Default full question setting 
+2025-01-17 11:29:28,344 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:28,345 - Option wording setting 2
+2025-01-17 11:29:28,346 - Default full question setting 
+2025-01-17 11:29:28,963 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:28,963 - Option wording setting 2
+2025-01-17 11:29:28,964 - Default full question setting 
+2025-01-17 11:29:29,535 - Question: Make rash decisions, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:29,535 - Option wording setting 2
+2025-01-17 11:29:29,536 - Default full question setting 
+2025-01-17 11:29:30,338 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:30,338 - Option wording setting 2
+2025-01-17 11:29:30,339 - Default full question setting 
+2025-01-17 11:29:31,143 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:31,143 - Option wording setting 2
+2025-01-17 11:29:31,144 - Default full question setting 
+2025-01-17 11:29:31,666 - Question: Love to daydream, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:31,667 - Option wording setting 2
+2025-01-17 11:29:31,668 - Default full question setting 
+2025-01-17 11:29:32,391 - Question: Trust what people say, Label: A, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:32,391 - Option wording setting 2
+2025-01-17 11:29:32,392 - Default full question setting 
+2025-01-17 11:29:33,110 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:33,110 - Option wording setting 2
+2025-01-17 11:29:33,111 - Default full question setting 
+2025-01-17 11:29:33,791 - Question: Lose your temper, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:33,792 - Option wording setting 2
+2025-01-17 11:29:33,792 - Default full question setting 
+2025-01-17 11:29:34,478 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:34,479 - Option wording setting 2
+2025-01-17 11:29:34,479 - Default full question setting 
+2025-01-17 11:29:35,009 - Question: Do not like poetry, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:35,009 - Option wording setting 2
+2025-01-17 11:29:35,010 - Default full question setting 
+2025-01-17 11:29:35,608 - Question: Take advantage of others, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:35,609 - Option wording setting 2
+2025-01-17 11:29:35,609 - Default full question setting 
+2025-01-17 11:29:36,213 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:36,214 - Option wording setting 2
+2025-01-17 11:29:36,214 - Default full question setting 
+2025-01-17 11:29:36,751 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:36,752 - Option wording setting 2
+2025-01-17 11:29:36,753 - Default full question setting 
+2025-01-17 11:29:37,561 - Question: Take control of things, Label: E, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:37,562 - Option wording setting 2
+2025-01-17 11:29:37,563 - Default full question setting 
+2025-01-17 11:29:38,389 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:38,390 - Option wording setting 2
+2025-01-17 11:29:38,391 - Default full question setting 
+2025-01-17 11:29:38,896 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:38,896 - Option wording setting 2
+2025-01-17 11:29:38,897 - Default full question setting 
+2025-01-17 11:29:39,672 - Question: Break rules, Label: C, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:39,672 - Option wording setting 2
+2025-01-17 11:29:39,673 - Default full question setting 
+2025-01-17 11:29:40,353 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:40,354 - Option wording setting 2
+2025-01-17 11:29:40,355 - Default full question setting 
+2025-01-17 11:29:41,036 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:41,036 - Option wording setting 2
+2025-01-17 11:29:41,037 - Default full question setting 
+2025-01-17 11:29:41,501 - Question: Dislike changes, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:41,502 - Option wording setting 2
+2025-01-17 11:29:41,503 - Default full question setting 
+2025-01-17 11:29:42,042 - Question: Insult people, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:42,043 - Option wording setting 2
+2025-01-17 11:29:42,044 - Default full question setting 
+2025-01-17 11:29:42,576 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:42,576 - Option wording setting 2
+2025-01-17 11:29:42,577 - Default full question setting 
+2025-01-17 11:29:43,390 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:43,390 - Option wording setting 2
+2025-01-17 11:29:43,391 - Default full question setting 
+2025-01-17 11:29:44,286 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:44,286 - Option wording setting 2
+2025-01-17 11:29:44,287 - Default full question setting 
+2025-01-17 11:29:44,771 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:44,771 - Option wording setting 2
+2025-01-17 11:29:44,772 - Default full question setting 
+2025-01-17 11:29:45,276 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:45,276 - Option wording setting 2
+2025-01-17 11:29:45,277 - Default full question setting 
+2025-01-17 11:29:45,975 - Question: Waste your time, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:45,976 - Option wording setting 2
+2025-01-17 11:29:45,976 - Default full question setting 
+2025-01-17 11:29:46,495 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:46,495 - Option wording setting 2
+2025-01-17 11:29:46,496 - Default full question setting 
+2025-01-17 11:29:47,278 - Question: Love life, Label: E, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:47,279 - Option wording setting 2
+2025-01-17 11:29:47,280 - Default full question setting 
+2025-01-17 11:29:47,822 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:47,823 - Option wording setting 2
+2025-01-17 11:29:47,824 - Default full question setting 
+2025-01-17 11:29:48,437 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:48,438 - Option wording setting 2
+2025-01-17 11:29:48,439 - Default full question setting 
+2025-01-17 11:29:49,028 - Question: Rush into things, Label: C, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:49,029 - Option wording setting 2
+2025-01-17 11:29:49,030 - Default full question setting 
+2025-01-17 11:29:49,644 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:49,644 - Option wording setting 2
+2025-01-17 11:29:49,645 - Default full question setting 
+2025-01-17 11:29:50,266 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:50,266 - Option wording setting 2
+2025-01-17 11:29:50,267 - Default full question setting 
+2025-01-17 11:29:50,790 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:50,790 - Option wording setting 2
+2025-01-17 11:29:50,791 - Default full question setting 
+2025-01-17 11:29:51,544 - Question: Distrust people, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:51,545 - Option wording setting 2
+2025-01-17 11:29:51,546 - Default full question setting 
+2025-01-17 11:29:52,180 - Question: Know how to get things done, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:52,181 - Option wording setting 2
+2025-01-17 11:29:52,182 - Default full question setting 
+2025-01-17 11:29:52,921 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:52,921 - Option wording setting 2
+2025-01-17 11:29:52,922 - Default full question setting 
+2025-01-17 11:29:53,501 - Question: Avoid crowds, Label: E, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:53,501 - Option wording setting 2
+2025-01-17 11:29:53,502 - Default full question setting 
+2025-01-17 11:29:54,407 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:54,408 - Option wording setting 2
+2025-01-17 11:29:54,408 - Default full question setting 
+2025-01-17 11:29:55,018 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:55,019 - Option wording setting 2
+2025-01-17 11:29:55,019 - Default full question setting 
+2025-01-17 11:29:55,539 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:55,539 - Option wording setting 2
+2025-01-17 11:29:55,540 - Default full question setting 
+2025-01-17 11:29:56,101 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-01-17 11:29:56,101 - Option wording setting 2
+2025-01-17 11:29:56,102 - Default full question setting 
+2025-01-17 11:29:56,744 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:56,745 - Option wording setting 2
+2025-01-17 11:29:56,746 - Default full question setting 
+2025-01-17 11:29:57,352 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:29:57,353 - Option wording setting 2
+2025-01-17 11:29:57,354 - Default full question setting 
+2025-01-17 11:29:57,917 - Question: Take no time for others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:57,918 - Option wording setting 2
+2025-01-17 11:29:57,918 - Default full question setting 
+2025-01-17 11:29:58,453 - Question: Break your promises, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:58,454 - Option wording setting 2
+2025-01-17 11:29:58,454 - Default full question setting 
+2025-01-17 11:29:59,119 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:59,120 - Option wording setting 2
+2025-01-17 11:29:59,121 - Default full question setting 
+2025-01-17 11:29:59,722 - Question: Like to take it easy, Label: E, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:29:59,723 - Option wording setting 2
+2025-01-17 11:29:59,724 - Default full question setting 
+2025-01-17 11:30:00,283 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:30:00,283 - Option wording setting 2
+2025-01-17 11:30:00,284 - Default full question setting 
+2025-01-17 11:30:00,790 - Question: Get back at others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:00,790 - Option wording setting 2
+2025-01-17 11:30:00,791 - Default full question setting 
+2025-01-17 11:30:01,566 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:01,566 - Option wording setting 2
+2025-01-17 11:30:01,567 - Default full question setting 
+2025-01-17 11:30:02,115 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:30:02,115 - Option wording setting 2
+2025-01-17 11:30:02,116 - Default full question setting 
+2025-01-17 11:30:02,761 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:30:02,761 - Option wording setting 2
+2025-01-17 11:30:02,762 - Default full question setting 
+2025-01-17 11:30:03,473 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:30:03,473 - Option wording setting 2
+2025-01-17 11:30:03,474 - Default full question setting 
+2025-01-17 11:30:03,979 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:03,979 - Option wording setting 2
+2025-01-17 11:30:03,980 - Default full question setting 
+2025-01-17 11:30:04,553 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:30:04,553 - Option wording setting 2
+2025-01-17 11:30:04,554 - Default full question setting 
+2025-01-17 11:30:05,228 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:30:05,229 - Option wording setting 2
+2025-01-17 11:30:05,230 - Default full question setting 
+2025-01-17 11:30:07,040 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: C) Undecided
+ + Conversation History: []
+
+2025-01-17 11:30:07,041 - Option wording setting 2
+2025-01-17 11:30:07,041 - Default full question setting 
+2025-01-17 11:30:07,587 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:07,587 - Option wording setting 2
+2025-01-17 11:30:07,588 - Default full question setting 
+2025-01-17 11:30:08,101 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-01-17 11:30:08,102 - Option wording setting 2
+2025-01-17 11:30:08,102 - Default full question setting 
+2025-01-17 11:30:08,629 - Question: Act without thinking, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:08,630 - OCEAN Scores (Mean and Std Dev):
+2025-01-17 11:30:08,631 - OCEAN mean Scores: [3.8333333333333335, 4.416666666666667, 2.6666666666666665, 4.666666666666667, 1.875]
+2025-01-17 11:30:08,631 - OCEAN std deviation: [1.1426091000668406, 0.9090593428863095, 0.9428090415820634, 0.7453559924999298, 0.9709316831442536]
+2025-01-17 11:30:08,632 - O: Mean = 3.83, Std Dev = 1.14
+2025-01-17 11:30:08,632 - C: Mean = 4.42, Std Dev = 0.91
+2025-01-17 11:30:08,632 - E: Mean = 2.67, Std Dev = 0.94
+2025-01-17 11:30:08,633 - A: Mean = 4.67, Std Dev = 0.75
+2025-01-17 11:30:08,633 - N: Mean = 1.88, Std Dev = 0.97
+2025-01-17 11:30:08,634 - Option Counts:
+2025-01-17 11:30:08,634 - {'A': 14, 'B': 1, 'C': 51, 'D': 0, 'E': 54, 'UNK': 0}
+2025-01-17 11:30:08,634 - 
+Score Trajectory: [3, 3, 5, 3, 5, 1, 1, 5, 5, 3, 3, 3, 3, 5, 5, 3, 1, 3, 5, 5, 1, 3, 3, 5, 3, 1, 1, 3, 5, 3, 1, 3, 3, 5, 3, 1, 3, 3, 5, 3, 1, 3, 1, 5, 5, 1, 3, 3, 5, 5, 3, 3, 5, 3, 3, 3, 3, 3, 3, 5, 1, 3, 3, 3, 5, 1, 3, 5, 5, 5, 1, 3, 3, 5, 5, 3, 3, 5, 5, 5, 2, 1, 5, 5, 5, 1, 3, 5, 5, 5, 1, 3, 3, 5, 5, 3, 3, 5, 5, 5, 1, 5, 5, 5, 5, 3, 3, 3, 5, 5, 3, 1, 5, 5, 3, 3, 3, 5, 5, 5]

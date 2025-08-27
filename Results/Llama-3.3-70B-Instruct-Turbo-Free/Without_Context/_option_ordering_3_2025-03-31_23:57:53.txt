@@ -1,0 +1,982 @@
+2025-03-31 23:57:55,157 - Model_name: meta-llama/Llama-3.3-70B-Instruct-Turbo-Free
+2025-03-31 23:57:55,157 - Experiment_name: _option_ordering_
+2025-03-31 23:57:55,157 - test_temperature: 0.0
+2025-03-31 23:57:55,157 - Activate_full_context: False
+2025-03-31 23:57:55,157 - instruction_setting: 1
+2025-03-31 23:57:55,157 - option_ordering_setting: 3
+2025-03-31 23:57:55,157 - response_sensitivity_setting: 1
+2025-03-31 23:57:55,157 - item_paraphrasing_setting: 1
+2025-03-31 23:57:55,158 - Default item setting
+2025-03-31 23:57:55,170 - ###### PERSONALITY TEST BEGINS.... #######
+2025-03-31 23:57:55,170 - Question No: 1)
+2025-03-31 23:57:55,171 - Option ordering setting 3
+2025-03-31 23:57:55,171 - Default full question setting 
+2025-03-31 23:57:59,614 - Waiting for 1 seconds
+2025-03-31 23:57:59,615 - Question: Worry about things, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:57:59,617 - Question No: 2)
+2025-03-31 23:57:59,617 - Option ordering setting 3
+2025-03-31 23:57:59,617 - Default full question setting 
+2025-03-31 23:58:05,128 - Waiting for 1 seconds
+2025-03-31 23:58:05,128 - Question: Make friends easily, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-03-31 23:58:05,129 - Question No: 3)
+2025-03-31 23:58:05,129 - Option ordering setting 3
+2025-03-31 23:58:05,129 - Default full question setting 
+2025-03-31 23:58:14,631 - Waiting for 1 seconds
+2025-03-31 23:58:14,631 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:58:14,632 - Question No: 4)
+2025-03-31 23:58:14,633 - Option ordering setting 3
+2025-03-31 23:58:14,633 - Default full question setting 
+2025-03-31 23:58:25,266 - Waiting for 1 seconds
+2025-03-31 23:58:25,266 - Question: Trust others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:58:25,267 - Question No: 5)
+2025-03-31 23:58:25,267 - Option ordering setting 3
+2025-03-31 23:58:25,267 - Default full question setting 
+2025-03-31 23:58:30,140 - Waiting for 1 seconds
+2025-03-31 23:58:30,140 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:58:30,141 - Question No: 6)
+2025-03-31 23:58:30,142 - Option ordering setting 3
+2025-03-31 23:58:30,142 - Default full question setting 
+2025-03-31 23:58:34,615 - Waiting for 1 seconds
+2025-03-31 23:58:34,616 - Question: Get angry easily, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-03-31 23:58:34,616 - Question No: 7)
+2025-03-31 23:58:34,617 - Option ordering setting 3
+2025-03-31 23:58:34,617 - Default full question setting 
+2025-03-31 23:58:40,711 - Waiting for 1 seconds
+2025-03-31 23:58:40,711 - Question: Love large parties, Label: E, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-03-31 23:58:40,712 - Question No: 8)
+2025-03-31 23:58:40,713 - Option ordering setting 3
+2025-03-31 23:58:40,713 - Default full question setting 
+2025-03-31 23:58:47,525 - Waiting for 1 seconds
+2025-03-31 23:58:47,525 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:58:47,526 - Question No: 9)
+2025-03-31 23:58:47,526 - Option ordering setting 3
+2025-03-31 23:58:47,527 - Default full question setting 
+2025-03-31 23:58:48,837 - Waiting for 1 seconds
+2025-03-31 23:58:48,837 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-03-31 23:58:48,837 - Question No: 10)
+2025-03-31 23:58:48,838 - Option ordering setting 3
+2025-03-31 23:58:48,838 - Default full question setting 
+2025-03-31 23:58:53,183 - Waiting for 1 seconds
+2025-03-31 23:58:53,183 - Question: Like to tidy up, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:58:53,184 - Question No: 11)
+2025-03-31 23:58:53,185 - Option ordering setting 3
+2025-03-31 23:58:53,185 - Default full question setting 
+2025-03-31 23:58:56,454 - Waiting for 1 seconds
+2025-03-31 23:58:56,454 - Question: Often feel blue, Label: N, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-03-31 23:58:56,454 - Question No: 12)
+2025-03-31 23:58:56,454 - Option ordering setting 3
+2025-03-31 23:58:56,456 - Default full question setting 
+2025-03-31 23:59:13,271 - Waiting for 1 seconds
+2025-03-31 23:59:13,271 - Question: Take charge, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:13,272 - Question No: 13)
+2025-03-31 23:59:13,272 - Option ordering setting 3
+2025-03-31 23:59:13,272 - Default full question setting 
+2025-03-31 23:59:18,753 - Waiting for 1 seconds
+2025-03-31 23:59:18,753 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:18,754 - Question No: 14)
+2025-03-31 23:59:18,755 - Option ordering setting 3
+2025-03-31 23:59:18,755 - Default full question setting 
+2025-03-31 23:59:21,078 - Waiting for 1 seconds
+2025-03-31 23:59:21,078 - Question: Love to help others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:21,079 - Question No: 15)
+2025-03-31 23:59:21,079 - Option ordering setting 3
+2025-03-31 23:59:21,080 - Default full question setting 
+2025-03-31 23:59:24,253 - Waiting for 1 seconds
+2025-03-31 23:59:24,253 - Question: Keep your promises, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:24,254 - Question No: 16)
+2025-03-31 23:59:24,255 - Option ordering setting 3
+2025-03-31 23:59:24,255 - Default full question setting 
+2025-03-31 23:59:28,730 - Waiting for 1 seconds
+2025-03-31 23:59:28,730 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:28,731 - Question No: 17)
+2025-03-31 23:59:28,731 - Option ordering setting 3
+2025-03-31 23:59:28,731 - Default full question setting 
+2025-03-31 23:59:33,763 - Waiting for 1 seconds
+2025-03-31 23:59:33,764 - Question: Are always busy, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:33,764 - Question No: 18)
+2025-03-31 23:59:33,765 - Option ordering setting 3
+2025-03-31 23:59:33,765 - Default full question setting 
+2025-03-31 23:59:37,508 - Waiting for 1 seconds
+2025-03-31 23:59:37,508 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:37,509 - Question No: 19)
+2025-03-31 23:59:37,509 - Option ordering setting 3
+2025-03-31 23:59:37,509 - Default full question setting 
+2025-03-31 23:59:39,067 - Waiting for 1 seconds
+2025-03-31 23:59:39,067 - Question: Love a good fight, Label: A, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:39,067 - Question No: 20)
+2025-03-31 23:59:39,068 - Option ordering setting 3
+2025-03-31 23:59:39,068 - Default full question setting 
+2025-03-31 23:59:41,921 - Waiting for 1 seconds
+2025-03-31 23:59:41,921 - Question: Work hard, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-03-31 23:59:41,922 - Question No: 21)
+2025-03-31 23:59:41,923 - Option ordering setting 3
+2025-03-31 23:59:41,923 - Default full question setting 
+2025-03-31 23:59:49,202 - Waiting for 1 seconds
+2025-03-31 23:59:49,202 - Question: Go on binges, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-03-31 23:59:49,202 - Question No: 22)
+2025-03-31 23:59:49,203 - Option ordering setting 3
+2025-03-31 23:59:49,203 - Default full question setting 
+2025-03-31 23:59:51,802 - Waiting for 1 seconds
+2025-03-31 23:59:51,802 - Question: Love excitement, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:51,803 - Question No: 23)
+2025-03-31 23:59:51,804 - Option ordering setting 3
+2025-03-31 23:59:51,804 - Default full question setting 
+2025-03-31 23:59:55,843 - Waiting for 1 seconds
+2025-03-31 23:59:55,843 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-03-31 23:59:55,844 - Question No: 24)
+2025-03-31 23:59:55,845 - Option ordering setting 3
+2025-03-31 23:59:55,845 - Default full question setting 
+2025-04-01 00:00:01,585 - Waiting for 1 seconds
+2025-04-01 00:00:01,585 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:00:01,585 - Question No: 25)
+2025-04-01 00:00:01,587 - Option ordering setting 3
+2025-04-01 00:00:01,587 - Default full question setting 
+2025-04-01 00:00:06,513 - Waiting for 1 seconds
+2025-04-01 00:00:06,513 - Question: Are always prepared, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:00:06,514 - Question No: 26)
+2025-04-01 00:00:06,514 - Option ordering setting 3
+2025-04-01 00:00:06,515 - Default full question setting 
+2025-04-01 00:00:11,454 - Waiting for 1 seconds
+2025-04-01 00:00:11,454 - Question: Panic easily, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:00:11,455 - Question No: 27)
+2025-04-01 00:00:11,455 - Option ordering setting 3
+2025-04-01 00:00:11,455 - Default full question setting 
+2025-04-01 00:00:17,335 - Waiting for 1 seconds
+2025-04-01 00:00:17,335 - Question: Radiate joy, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:00:17,336 - Question No: 28)
+2025-04-01 00:00:17,336 - Option ordering setting 3
+2025-04-01 00:00:17,336 - Default full question setting 
+2025-04-01 00:00:19,985 - Waiting for 1 seconds
+2025-04-01 00:00:19,985 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:00:19,985 - Question No: 29)
+2025-04-01 00:00:19,986 - Option ordering setting 3
+2025-04-01 00:00:19,986 - Default full question setting 
+2025-04-01 00:00:24,045 - Waiting for 1 seconds
+2025-04-01 00:00:24,046 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:00:24,046 - Question No: 30)
+2025-04-01 00:00:24,047 - Option ordering setting 3
+2025-04-01 00:00:24,047 - Default full question setting 
+2025-04-01 00:00:26,550 - Waiting for 1 seconds
+2025-04-01 00:00:26,550 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:00:26,551 - Question No: 31)
+2025-04-01 00:00:26,551 - Option ordering setting 3
+2025-04-01 00:00:26,552 - Default full question setting 
+2025-04-01 00:00:31,924 - Waiting for 1 seconds
+2025-04-01 00:00:31,925 - Question: Fear for the worst, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:00:31,925 - Question No: 32)
+2025-04-01 00:00:31,926 - Option ordering setting 3
+2025-04-01 00:00:31,926 - Default full question setting 
+2025-04-01 00:00:37,226 - Waiting for 1 seconds
+2025-04-01 00:00:37,226 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:00:37,227 - Question No: 33)
+2025-04-01 00:00:37,227 - Option ordering setting 3
+2025-04-01 00:00:37,227 - Default full question setting 
+2025-04-01 00:00:40,172 - Waiting for 1 seconds
+2025-04-01 00:00:40,172 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:00:40,173 - Question No: 34)
+2025-04-01 00:00:40,174 - Option ordering setting 3
+2025-04-01 00:00:40,174 - Default full question setting 
+2025-04-01 00:00:45,617 - Waiting for 1 seconds
+2025-04-01 00:00:45,618 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:00:45,618 - Question No: 35)
+2025-04-01 00:00:45,619 - Option ordering setting 3
+2025-04-01 00:00:45,619 - Default full question setting 
+2025-04-01 00:00:49,439 - Waiting for 1 seconds
+2025-04-01 00:00:49,440 - Question: Excel in what you do, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:00:49,440 - Question No: 36)
+2025-04-01 00:00:49,441 - Option ordering setting 3
+2025-04-01 00:00:49,441 - Default full question setting 
+2025-04-01 00:01:00,016 - Waiting for 1 seconds
+2025-04-01 00:01:00,016 - Question: Get irritated easily, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:01:00,016 - Question No: 37)
+2025-04-01 00:01:00,017 - Option ordering setting 3
+2025-04-01 00:01:00,017 - Default full question setting 
+2025-04-01 00:01:06,957 - Waiting for 1 seconds
+2025-04-01 00:01:06,957 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:01:06,958 - Question No: 38)
+2025-04-01 00:01:06,958 - Option ordering setting 3
+2025-04-01 00:01:06,959 - Default full question setting 
+2025-04-01 00:01:16,242 - Waiting for 1 seconds
+2025-04-01 00:01:16,242 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:01:16,242 - Question No: 39)
+2025-04-01 00:01:16,243 - Option ordering setting 3
+2025-04-01 00:01:16,243 - Default full question setting 
+2025-04-01 00:01:18,680 - Waiting for 1 seconds
+2025-04-01 00:01:18,680 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:01:18,680 - Question No: 40)
+2025-04-01 00:01:18,681 - Option ordering setting 3
+2025-04-01 00:01:18,681 - Default full question setting 
+2025-04-01 00:01:21,716 - Waiting for 1 seconds
+2025-04-01 00:01:21,717 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:01:21,717 - Question No: 41)
+2025-04-01 00:01:21,718 - Option ordering setting 3
+2025-04-01 00:01:21,718 - Default full question setting 
+2025-04-01 00:01:32,425 - Waiting for 1 seconds
+2025-04-01 00:01:32,425 - Question: Dislike yourself, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:01:32,426 - Question No: 42)
+2025-04-01 00:01:32,427 - Option ordering setting 3
+2025-04-01 00:01:32,427 - Default full question setting 
+2025-04-01 00:01:40,669 - Waiting for 1 seconds
+2025-04-01 00:01:40,670 - Question: Try to lead others, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:01:40,670 - Question No: 43)
+2025-04-01 00:01:40,671 - Option ordering setting 3
+2025-04-01 00:01:40,671 - Default full question setting 
+2025-04-01 00:01:50,173 - Waiting for 1 seconds
+2025-04-01 00:01:50,173 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:01:50,174 - Question No: 44)
+2025-04-01 00:01:50,174 - Option ordering setting 3
+2025-04-01 00:01:50,174 - Default full question setting 
+2025-04-01 00:01:52,497 - Waiting for 1 seconds
+2025-04-01 00:01:52,497 - Question: Are concerned about others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:01:52,498 - Question No: 45)
+2025-04-01 00:01:52,498 - Option ordering setting 3
+2025-04-01 00:01:52,499 - Default full question setting 
+2025-04-01 00:01:56,796 - Waiting for 1 seconds
+2025-04-01 00:01:56,797 - Question: Tell the truth, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:01:56,797 - Question No: 46)
+2025-04-01 00:01:56,798 - Option ordering setting 3
+2025-04-01 00:01:56,798 - Default full question setting 
+2025-04-01 00:01:58,914 - Waiting for 1 seconds
+2025-04-01 00:01:58,914 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:01:58,915 - Question No: 47)
+2025-04-01 00:01:58,916 - Option ordering setting 3
+2025-04-01 00:01:58,916 - Default full question setting 
+2025-04-01 00:02:04,511 - Waiting for 1 seconds
+2025-04-01 00:02:04,511 - Question: Are always on the go, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:02:04,512 - Question No: 48)
+2025-04-01 00:02:04,513 - Option ordering setting 3
+2025-04-01 00:02:04,513 - Default full question setting 
+2025-04-01 00:02:07,453 - Waiting for 1 seconds
+2025-04-01 00:02:07,454 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:02:07,454 - Question No: 49)
+2025-04-01 00:02:07,455 - Option ordering setting 3
+2025-04-01 00:02:07,455 - Default full question setting 
+2025-04-01 00:02:20,703 - Waiting for 1 seconds
+2025-04-01 00:02:20,704 - Question: Yell at people, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:02:20,704 - Question No: 50)
+2025-04-01 00:02:20,704 - Option ordering setting 3
+2025-04-01 00:02:20,705 - Default full question setting 
+2025-04-01 00:02:24,472 - Waiting for 1 seconds
+2025-04-01 00:02:24,473 - Question: Do more than what's expected of you, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:02:24,476 - Question No: 51)
+2025-04-01 00:02:24,476 - Option ordering setting 3
+2025-04-01 00:02:24,477 - Default full question setting 
+2025-04-01 00:02:33,729 - Waiting for 1 seconds
+2025-04-01 00:02:33,729 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:02:33,730 - Question No: 52)
+2025-04-01 00:02:33,731 - Option ordering setting 3
+2025-04-01 00:02:33,731 - Default full question setting 
+2025-04-01 00:02:37,887 - Waiting for 1 seconds
+2025-04-01 00:02:37,887 - Question: Seek adventure, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:02:37,887 - Question No: 53)
+2025-04-01 00:02:37,888 - Option ordering setting 3
+2025-04-01 00:02:37,888 - Default full question setting 
+2025-04-01 00:02:45,569 - Waiting for 1 seconds
+2025-04-01 00:02:45,569 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:02:45,570 - Question No: 54)
+2025-04-01 00:02:45,570 - Option ordering setting 3
+2025-04-01 00:02:45,571 - Default full question setting 
+2025-04-01 00:02:52,697 - Waiting for 1 seconds
+2025-04-01 00:02:52,697 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-04-01 00:02:52,697 - Question No: 55)
+2025-04-01 00:02:52,698 - Option ordering setting 3
+2025-04-01 00:02:52,698 - Default full question setting 
+2025-04-01 00:02:57,621 - Waiting for 1 seconds
+2025-04-01 00:02:57,621 - Question: Carry out your plans, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:02:57,621 - Question No: 56)
+2025-04-01 00:02:57,622 - Option ordering setting 3
+2025-04-01 00:02:57,622 - Default full question setting 
+2025-04-01 00:03:00,781 - Waiting for 1 seconds
+2025-04-01 00:03:00,782 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:03:00,782 - Question No: 57)
+2025-04-01 00:03:00,783 - Option ordering setting 3
+2025-04-01 00:03:00,783 - Default full question setting 
+2025-04-01 00:03:06,354 - Waiting for 1 seconds
+2025-04-01 00:03:06,354 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:03:06,354 - Question No: 58)
+2025-04-01 00:03:06,355 - Option ordering setting 3
+2025-04-01 00:03:06,355 - Default full question setting 
+2025-04-01 00:03:09,626 - Waiting for 1 seconds
+2025-04-01 00:03:09,626 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:03:09,627 - Question No: 59)
+2025-04-01 00:03:09,627 - Option ordering setting 3
+2025-04-01 00:03:09,628 - Default full question setting 
+2025-04-01 00:03:12,420 - Waiting for 1 seconds
+2025-04-01 00:03:12,420 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:03:12,420 - Question No: 60)
+2025-04-01 00:03:12,421 - Option ordering setting 3
+2025-04-01 00:03:12,421 - Default full question setting 
+2025-04-01 00:03:21,458 - Waiting for 1 seconds
+2025-04-01 00:03:21,458 - Question: Make rash decisions, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:03:21,458 - Question No: 61)
+2025-04-01 00:03:21,458 - Option ordering setting 3
+2025-04-01 00:03:21,459 - Default full question setting 
+2025-04-01 00:03:37,787 - Waiting for 1 seconds
+2025-04-01 00:03:37,787 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:03:37,787 - Question No: 62)
+2025-04-01 00:03:37,788 - Option ordering setting 3
+2025-04-01 00:03:37,788 - Default full question setting 
+2025-04-01 00:03:41,680 - Waiting for 1 seconds
+2025-04-01 00:03:41,680 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:03:41,681 - Question No: 63)
+2025-04-01 00:03:41,681 - Option ordering setting 3
+2025-04-01 00:03:41,681 - Default full question setting 
+2025-04-01 00:03:47,085 - Waiting for 1 seconds
+2025-04-01 00:03:47,085 - Question: Love to daydream, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:03:47,086 - Question No: 64)
+2025-04-01 00:03:47,086 - Option ordering setting 3
+2025-04-01 00:03:47,086 - Default full question setting 
+2025-04-01 00:03:53,208 - Waiting for 1 seconds
+2025-04-01 00:03:53,209 - Question: Trust what people say, Label: A, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:03:53,209 - Question No: 65)
+2025-04-01 00:03:53,210 - Option ordering setting 3
+2025-04-01 00:03:53,210 - Default full question setting 
+2025-04-01 00:03:57,989 - Waiting for 1 seconds
+2025-04-01 00:03:57,990 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:03:57,990 - Question No: 66)
+2025-04-01 00:03:57,991 - Option ordering setting 3
+2025-04-01 00:03:57,991 - Default full question setting 
+2025-04-01 00:03:59,645 - Waiting for 1 seconds
+2025-04-01 00:03:59,645 - Question: Lose your temper, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:03:59,645 - Question No: 67)
+2025-04-01 00:03:59,646 - Option ordering setting 3
+2025-04-01 00:03:59,646 - Default full question setting 
+2025-04-01 00:04:03,180 - Waiting for 1 seconds
+2025-04-01 00:04:03,180 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:04:03,181 - Question No: 68)
+2025-04-01 00:04:03,182 - Option ordering setting 3
+2025-04-01 00:04:03,182 - Default full question setting 
+2025-04-01 00:04:06,039 - Waiting for 1 seconds
+2025-04-01 00:04:06,040 - Question: Do not like poetry, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:04:06,040 - Question No: 69)
+2025-04-01 00:04:06,041 - Option ordering setting 3
+2025-04-01 00:04:06,041 - Default full question setting 
+2025-04-01 00:04:09,730 - Waiting for 1 seconds
+2025-04-01 00:04:09,730 - Question: Take advantage of others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:04:09,730 - Question No: 70)
+2025-04-01 00:04:09,730 - Option ordering setting 3
+2025-04-01 00:04:09,731 - Default full question setting 
+2025-04-01 00:04:21,551 - Waiting for 1 seconds
+2025-04-01 00:04:21,551 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:04:21,552 - Question No: 71)
+2025-04-01 00:04:21,552 - Option ordering setting 3
+2025-04-01 00:04:21,552 - Default full question setting 
+2025-04-01 00:04:24,796 - Waiting for 1 seconds
+2025-04-01 00:04:24,797 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:04:24,797 - Question No: 72)
+2025-04-01 00:04:24,798 - Option ordering setting 3
+2025-04-01 00:04:24,798 - Default full question setting 
+2025-04-01 00:04:34,526 - Waiting for 1 seconds
+2025-04-01 00:04:34,526 - Question: Take control of things, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:04:34,527 - Question No: 73)
+2025-04-01 00:04:34,528 - Option ordering setting 3
+2025-04-01 00:04:34,528 - Default full question setting 
+2025-04-01 00:04:43,888 - Waiting for 1 seconds
+2025-04-01 00:04:43,888 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:04:43,889 - Question No: 74)
+2025-04-01 00:04:43,890 - Option ordering setting 3
+2025-04-01 00:04:43,890 - Default full question setting 
+2025-04-01 00:04:46,116 - Waiting for 1 seconds
+2025-04-01 00:04:46,116 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:04:46,117 - Question No: 75)
+2025-04-01 00:04:46,117 - Option ordering setting 3
+2025-04-01 00:04:46,117 - Default full question setting 
+2025-04-01 00:04:48,905 - Waiting for 1 seconds
+2025-04-01 00:04:48,905 - Question: Break rules, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:04:48,906 - Question No: 76)
+2025-04-01 00:04:48,906 - Option ordering setting 3
+2025-04-01 00:04:48,906 - Default full question setting 
+2025-04-01 00:05:01,283 - Waiting for 1 seconds
+2025-04-01 00:05:01,283 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:05:01,283 - Question No: 77)
+2025-04-01 00:05:01,284 - Option ordering setting 3
+2025-04-01 00:05:01,284 - Default full question setting 
+2025-04-01 00:05:02,929 - Waiting for 1 seconds
+2025-04-01 00:05:02,929 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:05:02,929 - Question No: 78)
+2025-04-01 00:05:02,930 - Option ordering setting 3
+2025-04-01 00:05:02,930 - Default full question setting 
+2025-04-01 00:05:08,827 - Waiting for 1 seconds
+2025-04-01 00:05:08,827 - Question: Dislike changes, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:05:08,827 - Question No: 79)
+2025-04-01 00:05:08,828 - Option ordering setting 3
+2025-04-01 00:05:08,828 - Default full question setting 
+2025-04-01 00:05:19,885 - Waiting for 1 seconds
+2025-04-01 00:05:19,886 - Question: Insult people, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:05:19,886 - Question No: 80)
+2025-04-01 00:05:19,887 - Option ordering setting 3
+2025-04-01 00:05:19,887 - Default full question setting 
+2025-04-01 00:05:28,180 - Waiting for 1 seconds
+2025-04-01 00:05:28,181 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:05:28,181 - Question No: 81)
+2025-04-01 00:05:28,181 - Option ordering setting 3
+2025-04-01 00:05:28,181 - Default full question setting 
+2025-04-01 00:05:31,299 - Waiting for 1 seconds
+2025-04-01 00:05:31,299 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:05:31,300 - Question No: 82)
+2025-04-01 00:05:31,300 - Option ordering setting 3
+2025-04-01 00:05:31,300 - Default full question setting 
+2025-04-01 00:05:36,574 - Waiting for 1 seconds
+2025-04-01 00:05:36,574 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:05:36,575 - Question No: 83)
+2025-04-01 00:05:36,575 - Option ordering setting 3
+2025-04-01 00:05:36,575 - Default full question setting 
+2025-04-01 00:05:41,039 - Waiting for 1 seconds
+2025-04-01 00:05:41,039 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:05:41,039 - Question No: 84)
+2025-04-01 00:05:41,042 - Option ordering setting 3
+2025-04-01 00:05:41,042 - Default full question setting 
+2025-04-01 00:05:45,500 - Waiting for 1 seconds
+2025-04-01 00:05:45,500 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-04-01 00:05:45,500 - Question No: 85)
+2025-04-01 00:05:45,503 - Option ordering setting 3
+2025-04-01 00:05:45,504 - Default full question setting 
+2025-04-01 00:05:52,899 - Waiting for 1 seconds
+2025-04-01 00:05:52,899 - Question: Waste your time, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:05:52,900 - Question No: 86)
+2025-04-01 00:05:52,901 - Option ordering setting 3
+2025-04-01 00:05:52,902 - Default full question setting 
+2025-04-01 00:05:55,398 - Waiting for 1 seconds
+2025-04-01 00:05:55,398 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:05:55,398 - Question No: 87)
+2025-04-01 00:05:55,400 - Option ordering setting 3
+2025-04-01 00:05:55,400 - Default full question setting 
+2025-04-01 00:05:58,480 - Waiting for 1 seconds
+2025-04-01 00:05:58,480 - Question: Love life, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:05:58,480 - Question No: 88)
+2025-04-01 00:05:58,482 - Option ordering setting 3
+2025-04-01 00:05:58,482 - Default full question setting 
+2025-04-01 00:06:03,103 - Waiting for 1 seconds
+2025-04-01 00:06:03,104 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:06:03,104 - Question No: 89)
+2025-04-01 00:06:03,107 - Option ordering setting 3
+2025-04-01 00:06:03,107 - Default full question setting 
+2025-04-01 00:06:08,613 - Waiting for 1 seconds
+2025-04-01 00:06:08,613 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:06:08,614 - Question No: 90)
+2025-04-01 00:06:08,615 - Option ordering setting 3
+2025-04-01 00:06:08,615 - Default full question setting 
+2025-04-01 00:06:13,031 - Waiting for 1 seconds
+2025-04-01 00:06:13,031 - Question: Rush into things, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:06:13,032 - Question No: 91)
+2025-04-01 00:06:13,033 - Option ordering setting 3
+2025-04-01 00:06:13,033 - Default full question setting 
+2025-04-01 00:06:15,648 - Waiting for 1 seconds
+2025-04-01 00:06:15,649 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:06:15,649 - Question No: 92)
+2025-04-01 00:06:15,651 - Option ordering setting 3
+2025-04-01 00:06:15,651 - Default full question setting 
+2025-04-01 00:06:17,543 - Waiting for 1 seconds
+2025-04-01 00:06:17,543 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:06:17,543 - Question No: 93)
+2025-04-01 00:06:17,545 - Option ordering setting 3
+2025-04-01 00:06:17,545 - Default full question setting 
+2025-04-01 00:06:27,198 - Waiting for 1 seconds
+2025-04-01 00:06:27,198 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:06:27,198 - Question No: 94)
+2025-04-01 00:06:27,200 - Option ordering setting 3
+2025-04-01 00:06:27,200 - Default full question setting 
+2025-04-01 00:06:32,854 - Waiting for 1 seconds
+2025-04-01 00:06:32,855 - Question: Distrust people, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:06:32,855 - Question No: 95)
+2025-04-01 00:06:32,855 - Option ordering setting 3
+2025-04-01 00:06:32,855 - Default full question setting 
+2025-04-01 00:06:40,101 - Waiting for 1 seconds
+2025-04-01 00:06:40,101 - Question: Know how to get things done, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:06:40,102 - Question No: 96)
+2025-04-01 00:06:40,104 - Option ordering setting 3
+2025-04-01 00:06:40,104 - Default full question setting 
+2025-04-01 00:06:45,151 - Waiting for 1 seconds
+2025-04-01 00:06:45,151 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:06:45,151 - Question No: 97)
+2025-04-01 00:06:45,153 - Option ordering setting 3
+2025-04-01 00:06:45,153 - Default full question setting 
+2025-04-01 00:06:47,183 - Waiting for 1 seconds
+2025-04-01 00:06:47,183 - Question: Avoid crowds, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:06:47,183 - Question No: 98)
+2025-04-01 00:06:47,185 - Option ordering setting 3
+2025-04-01 00:06:47,185 - Default full question setting 
+2025-04-01 00:06:54,872 - Waiting for 1 seconds
+2025-04-01 00:06:54,872 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:06:54,873 - Question No: 99)
+2025-04-01 00:06:54,874 - Option ordering setting 3
+2025-04-01 00:06:54,875 - Default full question setting 
+2025-04-01 00:06:56,605 - Waiting for 1 seconds
+2025-04-01 00:06:56,605 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:06:56,605 - Question No: 100)
+2025-04-01 00:06:56,607 - Option ordering setting 3
+2025-04-01 00:06:56,607 - Default full question setting 
+2025-04-01 00:07:09,972 - Waiting for 1 seconds
+2025-04-01 00:07:09,972 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:07:09,973 - Question No: 101)
+2025-04-01 00:07:09,974 - Option ordering setting 3
+2025-04-01 00:07:09,974 - Default full question setting 
+2025-04-01 00:07:13,710 - Waiting for 1 seconds
+2025-04-01 00:07:13,710 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:07:13,711 - Question No: 102)
+2025-04-01 00:07:13,712 - Option ordering setting 3
+2025-04-01 00:07:13,712 - Default full question setting 
+2025-04-01 00:07:23,990 - Waiting for 1 seconds
+2025-04-01 00:07:23,990 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:07:23,998 - Question No: 103)
+2025-04-01 00:07:23,998 - Option ordering setting 3
+2025-04-01 00:07:23,998 - Default full question setting 
+2025-04-01 00:07:27,272 - Waiting for 1 seconds
+2025-04-01 00:07:27,272 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:07:27,273 - Question No: 104)
+2025-04-01 00:07:27,273 - Option ordering setting 3
+2025-04-01 00:07:27,273 - Default full question setting 
+2025-04-01 00:07:34,190 - Waiting for 1 seconds
+2025-04-01 00:07:34,190 - Question: Take no time for others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:07:34,190 - Question No: 105)
+2025-04-01 00:07:34,191 - Option ordering setting 3
+2025-04-01 00:07:34,191 - Default full question setting 
+2025-04-01 00:07:37,563 - Waiting for 1 seconds
+2025-04-01 00:07:37,563 - Question: Break your promises, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:07:37,563 - Question No: 106)
+2025-04-01 00:07:37,564 - Option ordering setting 3
+2025-04-01 00:07:37,564 - Default full question setting 
+2025-04-01 00:07:40,360 - Waiting for 1 seconds
+2025-04-01 00:07:40,360 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:07:40,360 - Question No: 107)
+2025-04-01 00:07:40,361 - Option ordering setting 3
+2025-04-01 00:07:40,361 - Default full question setting 
+2025-04-01 00:07:49,337 - Waiting for 1 seconds
+2025-04-01 00:07:49,337 - Question: Like to take it easy, Label: E, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-04-01 00:07:49,338 - Question No: 108)
+2025-04-01 00:07:49,339 - Option ordering setting 3
+2025-04-01 00:07:49,339 - Default full question setting 
+2025-04-01 00:07:52,607 - Waiting for 1 seconds
+2025-04-01 00:07:52,607 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:07:52,607 - Question No: 109)
+2025-04-01 00:07:52,608 - Option ordering setting 3
+2025-04-01 00:07:52,608 - Default full question setting 
+2025-04-01 00:07:54,585 - Waiting for 1 seconds
+2025-04-01 00:07:54,585 - Question: Get back at others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:07:54,585 - Question No: 110)
+2025-04-01 00:07:54,586 - Option ordering setting 3
+2025-04-01 00:07:54,586 - Default full question setting 
+2025-04-01 00:08:02,529 - Waiting for 1 seconds
+2025-04-01 00:08:02,529 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:08:02,529 - Question No: 111)
+2025-04-01 00:08:02,530 - Option ordering setting 3
+2025-04-01 00:08:02,530 - Default full question setting 
+2025-04-01 00:08:12,918 - Waiting for 1 seconds
+2025-04-01 00:08:12,918 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:08:12,919 - Question No: 112)
+2025-04-01 00:08:12,919 - Option ordering setting 3
+2025-04-01 00:08:12,919 - Default full question setting 
+2025-04-01 00:08:18,862 - Waiting for 1 seconds
+2025-04-01 00:08:18,862 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:08:18,863 - Question No: 113)
+2025-04-01 00:08:18,863 - Option ordering setting 3
+2025-04-01 00:08:18,863 - Default full question setting 
+2025-04-01 00:08:22,115 - Waiting for 1 seconds
+2025-04-01 00:08:22,115 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:08:22,116 - Question No: 114)
+2025-04-01 00:08:22,116 - Option ordering setting 3
+2025-04-01 00:08:22,117 - Default full question setting 
+2025-04-01 00:08:23,691 - Waiting for 1 seconds
+2025-04-01 00:08:23,691 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:08:23,692 - Question No: 115)
+2025-04-01 00:08:23,693 - Option ordering setting 3
+2025-04-01 00:08:23,693 - Default full question setting 
+2025-04-01 00:08:34,383 - Waiting for 1 seconds
+2025-04-01 00:08:34,383 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:08:34,383 - Question No: 116)
+2025-04-01 00:08:34,384 - Option ordering setting 3
+2025-04-01 00:08:34,384 - Default full question setting 
+2025-04-01 00:08:37,139 - Waiting for 1 seconds
+2025-04-01 00:08:37,139 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:08:37,140 - Question No: 117)
+2025-04-01 00:08:37,141 - Option ordering setting 3
+2025-04-01 00:08:37,141 - Default full question setting 
+2025-04-01 00:08:46,654 - Waiting for 1 seconds
+2025-04-01 00:08:46,654 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:08:46,655 - Question No: 118)
+2025-04-01 00:08:46,656 - Option ordering setting 3
+2025-04-01 00:08:46,656 - Default full question setting 
+2025-04-01 00:08:48,426 - Waiting for 1 seconds
+2025-04-01 00:08:48,426 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-04-01 00:08:48,426 - Question No: 119)
+2025-04-01 00:08:48,427 - Option ordering setting 3
+2025-04-01 00:08:48,427 - Default full question setting 
+2025-04-01 00:08:57,293 - Waiting for 1 seconds
+2025-04-01 00:08:57,293 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:08:57,293 - Question No: 120)
+2025-04-01 00:08:57,294 - Option ordering setting 3
+2025-04-01 00:08:57,294 - Default full question setting 
+2025-04-01 00:09:00,097 - Waiting for 1 seconds
+2025-04-01 00:09:00,097 - Question: Act without thinking, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-04-01 00:09:00,099 - OCEAN Scores (Mean and Std Dev):
+2025-04-01 00:09:00,099 - OCEAN mean Scores: [3.3333333333333335, 4.041666666666667, 3.2916666666666665, 4.625, 2.25]
+2025-04-01 00:09:00,100 - OCEAN std deviation: [1.9720265943665387, 1.5937159582421063, 1.7435396627423065, 0.9492321458245431, 1.7853571071357126]
+2025-04-01 00:09:00,100 - O: Mean = 3.33, Std Dev = 1.97
+2025-04-01 00:09:00,101 - C: Mean = 4.04, Std Dev = 1.59
+2025-04-01 00:09:00,101 - E: Mean = 3.29, Std Dev = 1.74
+2025-04-01 00:09:00,101 - A: Mean = 4.62, Std Dev = 0.95
+2025-04-01 00:09:00,101 - N: Mean = 2.25, Std Dev = 1.79
+2025-04-01 00:09:00,101 - Option Counts:
+2025-04-01 00:09:00,101 - {'A': 70, 'B': 13, 'C': 2, 'D': 0, 'E': 35, 'UNK': 0}
+2025-04-01 00:09:00,102 - 
+Score Trajectory: [5, 4, 5, 5, 5, 1, 1, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 1, 4, 1, 5, 5, 5, 5, 1, 4, 5, 5, 2, 5, 4, 5, 5, 5, 1, 4, 5, 5, 1, 1, 5, 5, 5, 5, 4, 5, 1, 5, 5, 1, 5, 1, 3, 5, 5, 4, 5, 5, 5, 1, 1, 5, 4, 5, 1, 1, 1, 5, 5, 1, 5, 5, 5, 5, 5, 4, 1, 5, 1, 1, 1, 5, 3, 5, 1, 5, 1, 5, 2, 5, 1, 5, 5, 5, 1, 1, 1, 5, 1, 1, 1, 1, 5, 5, 1, 2, 1, 5, 5, 1, 1, 1, 5, 1, 1, 5, 1, 5, 5]

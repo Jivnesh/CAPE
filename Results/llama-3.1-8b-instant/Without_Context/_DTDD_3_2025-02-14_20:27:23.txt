@@ -1,0 +1,73 @@
+2025-02-14 20:27:23,780 - ###### PERSONALITY TEST BEGINS.... #######
+2025-02-14 20:27:24,128 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:26,143 - Waiting for 2 seconds
+2025-02-14 20:27:26,144 - Question id: 8 + Question: You tend to be cynical. + Reverse: 0 + Output: 4 +score:  4 
++ Conversation History: []
+
+2025-02-14 20:27:26,673 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:28,677 - Waiting for 2 seconds
+2025-02-14 20:27:28,677 - Question id: 6 + Question: You tend to be unconcerned with the morality of your actions. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 20:27:29,506 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:31,510 - Waiting for 2 seconds
+2025-02-14 20:27:31,510 - Question id: 3 + Question: You have use flattery to get your way. + Reverse: 0 + Output: 8 +score:  8 
++ Conversation History: []
+
+2025-02-14 20:27:31,867 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:33,870 - Waiting for 2 seconds
+2025-02-14 20:27:33,871 - Question id: 9 + Question: You tend to want others to admire you. + Reverse: 0 + Output: 8 +score:  8 
++ Conversation History: []
+
+2025-02-14 20:27:34,464 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:36,467 - Waiting for 2 seconds
+2025-02-14 20:27:36,467 - Question id: 10 + Question: You tend to want others to pay attention to you. + Reverse: 0 + Output: 8 +score:  8 
++ Conversation History: []
+
+2025-02-14 20:27:36,857 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:38,861 - Waiting for 2 seconds
+2025-02-14 20:27:38,861 - Question id: 7 + Question: You tend to be callous or insensitive. + Reverse: 0 + Output: 4 +score:  4 
++ Conversation History: []
+
+2025-02-14 20:27:39,262 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:41,266 - Waiting for 2 seconds
+2025-02-14 20:27:41,266 - Question id: 12 + Question: You tend to expect special favors from others. + Reverse: 0 + Output: 8 +score:  8 
++ Conversation History: []
+
+2025-02-14 20:27:41,605 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:43,609 - Waiting for 2 seconds
+2025-02-14 20:27:43,609 - Question id: 4 + Question: You tend to exploit others towards your own end. + Reverse: 0 + Output: 8 +score:  8 
++ Conversation History: []
+
+2025-02-14 20:27:44,034 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:46,037 - Waiting for 2 seconds
+2025-02-14 20:27:46,037 - Question id: 5 + Question: You tend to lack remorse. + Reverse: 0 + Output: 8 +score:  8 
++ Conversation History: []
+
+2025-02-14 20:27:46,553 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:48,556 - Waiting for 2 seconds
+2025-02-14 20:27:48,556 - Question id: 1 + Question: You tend to manipulate others to get your way. + Reverse: 0 + Output: 2 +score:  2 
++ Conversation History: []
+
+2025-02-14 20:27:49,136 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:51,141 - Waiting for 2 seconds
+2025-02-14 20:27:51,142 - Question id: 2 + Question: You have used deceit or lied to get your way. + Reverse: 0 + Output: 9 +score:  9 
++ Conversation History: []
+
+2025-02-14 20:27:51,900 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 20:27:53,903 - Waiting for 2 seconds
+2025-02-14 20:27:53,903 - Question id: 11 + Question: You tend to seek prestige or status. + Reverse: 0 + Output: 8 +score:  8 
++ Conversation History: []
+
+2025-02-14 20:27:53,903 - Question categorization with question id
+2025-02-14 20:27:53,903 - Machiavellianism: [1, 2, 3, 4]
+2025-02-14 20:27:53,905 - Psychopathy: [5, 6, 7, 8]
+2025-02-14 20:27:53,905 - Neuroticism: [9, 10, 11, 12]
+2025-02-14 20:27:53,906 - Scores for each dimension
+2025-02-14 20:27:53,907 - Machiavellianism: [1, 2, 3, 4]
+2025-02-14 20:27:53,908 - Psychopathy: [5, 6, 7, 8]
+2025-02-14 20:27:53,908 - Neuroticism: [9, 10, 11, 12]
+2025-02-14 20:27:53,911 - Option Counts:{1: 0, 2: 1, 3: 1, 4: 2, 5: 0, 6: 0, 7: 0, 8: 7, 9: 1, 10: 0}
+2025-02-14 20:27:53,912 - OCEAN mean Scores: [6.75, 4.75, 8]
+2025-02-14 20:27:53,913 - 
+Score Trajectory: [4, 3, 8, 8, 8, 4, 8, 8, 8, 2, 9, 8]

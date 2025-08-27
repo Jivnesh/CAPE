@@ -1,0 +1,276 @@
+2025-01-23 17:50:19,912 - Question No: 10)
+2025-01-23 17:50:23,563 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:23,599 - Question: Is curious about many different things., Label: O, key: 0
+ + Response: Raj: Oh, my dear Leonard, why complicate things when you can just ask me directly? I would give that statement a solid 5, my friend. I am as curious as a cat, always eager to explore new interests and knowledge. So, yes, I strongly agree with that statement. Meow.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is curious about many different things.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: Oh, my dear Leonard, why complicate things when you can just ask me directly? I would give that statement a solid 5, my friend. I am as curious as a cat, always eager to explore new interests and knowledge. So, yes, I strongly agree with that statement. Meow.')]
+
+2025-01-23 17:50:23,599 - Question No: 4)
+2025-01-23 17:50:29,423 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:29,435 - Question: Is depressed, blue., Label: N, key: 0
+ + Response: Raj: "Oh, this is too much pressure! I feel like I'm in a psychological experiment! Okay, okay, let me see... I would say... a 3. Yeah, I'm going with a 3, Leonard."
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is depressed, blue.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: "Oh, this is too much pressure! I feel like I\'m in a psychological experiment! Okay, okay, let me see... I would say... a 3. Yeah, I\'m going with a 3, Leonard."')]
+
+2025-01-23 17:50:29,436 - Question No: 11)
+2025-01-23 17:50:30,481 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:30,489 - Question: Is full of energy., Label: E, key: 0
+ + Response: Oh, I would say I am a solid 4 on that scale. I mean, come on, I am always the life of the party when it comes to discussing astrophysics and Bollywood gossip!
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is full of energy.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, I would say I am a solid 4 on that scale. I mean, come on, I am always the life of the party when it comes to discussing astrophysics and Bollywood gossip!')]
+
+2025-01-23 17:50:30,489 - Question No: 34)
+2025-01-23 17:50:31,755 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:31,767 - Question: Remains calm in tense situations., Label: N, key: 1
+ + Response: Oh, dear Leonard, in tense situations, I would probably have to go with a 2, a little disagree. I mean, I do try to remain calm, but sometimes my nerves get the best of me. So, yeah, a 2 sounds about right.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Remains calm in tense situations.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, dear Leonard, in tense situations, I would probably have to go with a 2, a little disagree. I mean, I do try to remain calm, but sometimes my nerves get the best of me. So, yeah, a 2 sounds about right.')]
+
+2025-01-23 17:50:31,767 - Question No: 40)
+2025-01-23 17:50:33,377 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:33,380 - Question: Likes to reflect, play with ideas., Label: O, key: 0
+ + Response: Papa, please don't start. God, it's just a question, he's so sensitive. Okay, that's my life, that's my friends, good to see you, say goodbye. 
+ + Conversation History: [("Leonard:「Do you think that the statement 'Likes to reflect, play with ideas.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Papa, please don't start. God, it's just a question, he's so sensitive. Okay, that's my life, that's my friends, good to see you, say goodbye. ")]
+
+2025-01-23 17:50:33,380 - Question No: 19)
+2025-01-23 17:50:34,861 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:34,896 - Question: Worries a lot., Label: N, key: 0
+ + Response: Raj:「Oh, worries a lot, that's a tough one. Let me see, well, I suppose I would have to say... 4, little agree. But hey, who doesn't worry a lot these days, right?」
+ + Conversation History: [("Leonard:「Do you think that the statement 'Worries a lot.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Raj:「Oh, worries a lot, that's a tough one. Let me see, well, I suppose I would have to say... 4, little agree. But hey, who doesn't worry a lot these days, right?」")]
+
+2025-01-23 17:50:34,896 - Question No: 32)
+2025-01-23 17:50:36,070 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:36,076 - Question: Is considerate and kind to almost everyone., Label: A, key: 0
+ + Response: Oh, good one, Leonard. I must say, I consider myself quite the gentleman, always trying to be considerate and kind to everyone. So, I'll have to go with a solid 5 on this one.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is considerate and kind to almost everyone.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, good one, Leonard. I must say, I consider myself quite the gentleman, always trying to be considerate and kind to everyone. So, I'll have to go with a solid 5 on this one.")]
+
+2025-01-23 17:50:36,077 - Question No: 27)
+2025-01-23 17:50:37,449 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:37,455 - Question: Can be cold and aloof., Label: A, key: 1
+ + Response: Raj: "Oh, I see what's going on here. You're trying to psychoanalyze me, Leonard. Well, I must say, I find this whole endeavor quite amusing. But if I were to give a number, I'd have to go with a 2, a little disagree. After all, who can resist the charm of Raj Koothrappali, right?"
+ + Conversation History: [("Leonard:「Do you think that the statement 'Can be cold and aloof.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: "Oh, I see what\'s going on here. You\'re trying to psychoanalyze me, Leonard. Well, I must say, I find this whole endeavor quite amusing. But if I were to give a number, I\'d have to go with a 2, a little disagree. After all, who can resist the charm of Raj Koothrappali, right?"')]
+
+2025-01-23 17:50:37,455 - Question No: 5)
+2025-01-23 17:50:38,938 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:38,940 - Question: Is original, comes up with new ideas., Label: O, key: 0
+ + Response: Oh, dear Leonard, my good friend, I must say I strongly agree with that statement. I mean, have you seen my impeccable fashion sense and my ability to charm the ladies with my exotic accent? I am the epitome of originality and new ideas, my friend. So, I'll go ahead and give it a 5.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is original, comes up with new ideas.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, dear Leonard, my good friend, I must say I strongly agree with that statement. I mean, have you seen my impeccable fashion sense and my ability to charm the ladies with my exotic accent? I am the epitome of originality and new ideas, my friend. So, I'll go ahead and give it a 5.")]
+
+2025-01-23 17:50:38,940 - Question No: 36)
+2025-01-23 17:50:40,264 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:40,266 - Question: Is outgoing, sociable., Label: E, key: 0
+ + Response: Raj: "Oh, I see what you're doing here, Leonard. Trying to assess my sociability with a numerical scale, very sneaky. Well, I must say, I am the life of the party when it comes to discussing the latest celebrity gossip. So, I'd have to go with a 5 on this one, buddy!"
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is outgoing, sociable.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: "Oh, I see what you\'re doing here, Leonard. Trying to assess my sociability with a numerical scale, very sneaky. Well, I must say, I am the life of the party when it comes to discussing the latest celebrity gossip. So, I\'d have to go with a 5 on this one, buddy!"')]
+
+2025-01-23 17:50:40,266 - Question No: 24)
+2025-01-23 17:50:41,656 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:41,659 - Question: Is emotionally stable, not easily upset., Label: N, key: 1
+ + Response: Oh, I must say I would probably give myself a 4 on that scale. I mean, come on, I'm a charming and emotionally stable individual, not easily upset at all. *laughs nervously*
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is emotionally stable, not easily upset.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, I must say I would probably give myself a 4 on that scale. I mean, come on, I'm a charming and emotionally stable individual, not easily upset at all. *laughs nervously*")]
+
+2025-01-23 17:50:41,660 - Question No: 12)
+2025-01-23 17:50:42,689 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:42,691 - Question: Starts quarrels with others., Label: A, key: 1
+ + Response: Oh, please, Leonard. I don't start quarrels with others, I just have a playful banter, that's all. I would say I strongly disagree with that statement, my dear friend.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Starts quarrels with others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, please, Leonard. I don't start quarrels with others, I just have a playful banter, that's all. I would say I strongly disagree with that statement, my dear friend.")]
+
+2025-01-23 17:50:42,692 - Question No: 31)
+2025-01-23 17:50:43,989 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:44,005 - Question: Is sometimes shy, inhibited., Label: E, key: 1
+ + Response: Oh, well, I would have to say... um... maybe a 4? Yeah, I mean, I can be a little shy and inhibited occasionally. And hey, it's all part of my charm, right? *chuckles*
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is sometimes shy, inhibited.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, well, I would have to say... um... maybe a 4? Yeah, I mean, I can be a little shy and inhibited occasionally. And hey, it's all part of my charm, right? *chuckles*")]
+
+2025-01-23 17:50:44,006 - Question No: 22)
+2025-01-23 17:50:45,453 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:45,464 - Question: Is generally trusting., Label: A, key: 0
+ + Response: Raj: Three. Ah, trust. Such a fickle thing, like the wind blowing through the trees, or the latest gossip spreading through the university campus. One can never be too sure, can they?
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is generally trusting.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: Three. Ah, trust. Such a fickle thing, like the wind blowing through the trees, or the latest gossip spreading through the university campus. One can never be too sure, can they?')]
+
+2025-01-23 17:50:45,464 - Question No: 13)
+2025-01-23 17:50:46,644 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:46,649 - Question: Is a reliable worker., Label: C, key: 0
+ + Response: Raj: Oh, well, I must say, I'm a very reliable worker. I mean, I may get distracted by celebrity gossip or the latest fashion trends, but when it comes down to it, I always deliver! I would have to go with a strong 4 on that scale.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is a reliable worker.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Raj: Oh, well, I must say, I'm a very reliable worker. I mean, I may get distracted by celebrity gossip or the latest fashion trends, but when it comes down to it, I always deliver! I would have to go with a strong 4 on that scale.")]
+
+2025-01-23 17:50:46,649 - Question No: 26)
+2025-01-23 17:50:47,495 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:47,497 - Question: Has an assertive personality., Label: E, key: 0
+ + Response: Raj: 3
+ + Conversation History: [("Leonard:「Do you think that the statement 'Has an assertive personality.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: 3')]
+
+2025-01-23 17:50:47,497 - Question No: 38)
+2025-01-23 17:50:48,558 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:48,559 - Question: Makes plans and follows through with them., Label: C, key: 0
+ + Response: Oh, dear Leonard, you know how indecisive I can be. Let me see... I would say a 3, neither agree nor disagree. After all, plans are made to be flexible, right?
+ + Conversation History: [("Leonard:「Do you think that the statement 'Makes plans and follows through with them.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, dear Leonard, you know how indecisive I can be. Let me see... I would say a 3, neither agree nor disagree. After all, plans are made to be flexible, right?')]
+
+2025-01-23 17:50:48,560 - Question No: 39)
+2025-01-23 17:50:49,729 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:49,733 - Question: Gets nervous easily., Label: N, key: 0
+ + Response: Oh, good heavens, Leonard, my dear friend, you know me too well. I would have to say, on a scale of 1 to 5, that 'Gets nervous easily' probably lands somewhere around a 4 for me. Oh, the trials and tribulations of a delicate soul like mine!
+ + Conversation History: [("Leonard:「Do you think that the statement 'Gets nervous easily.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, good heavens, Leonard, my dear friend, you know me too well. I would have to say, on a scale of 1 to 5, that 'Gets nervous easily' probably lands somewhere around a 4 for me. Oh, the trials and tribulations of a delicate soul like mine!")]
+
+2025-01-23 17:50:49,733 - Question No: 29)
+2025-01-23 17:50:50,718 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:50,721 - Question: Can be moody., Label: N, key: 0
+ + Response: Raj: "Oh, come on, Leonard, you know me. I'm like a delicate flower, easily affected by the slightest breeze. I would have to say... 4."
+ + Conversation History: [("Leonard:「Do you think that the statement 'Can be moody.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: "Oh, come on, Leonard, you know me. I\'m like a delicate flower, easily affected by the slightest breeze. I would have to say... 4."')]
+
+2025-01-23 17:50:50,721 - Question No: 14)
+2025-01-23 17:50:51,676 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:51,678 - Question: Can be tense., Label: N, key: 0
+ + Response: Oh, good question, Leonard. Let me think about it for a second. Hmm... I would say... a 3. Neither agree nor disagree.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Can be tense.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, good question, Leonard. Let me think about it for a second. Hmm... I would say... a 3. Neither agree nor disagree.')]
+
+2025-01-23 17:50:51,678 - Question No: 25)
+2025-01-23 17:50:53,264 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:53,270 - Question: Is inventive., Label: O, key: 0
+ + Response: Raj: Oh, I see what you're doing there, Leonard. Trying to analyze my inventiveness, are we? Well, I must say, I am a man of many talents, so I'll go ahead and give myself a solid 5 on that scale. Who wouldn't want to agree strongly to being inventive, right?
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is inventive.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Raj: Oh, I see what you're doing there, Leonard. Trying to analyze my inventiveness, are we? Well, I must say, I am a man of many talents, so I'll go ahead and give myself a solid 5 on that scale. Who wouldn't want to agree strongly to being inventive, right?")]
+
+2025-01-23 17:50:53,270 - Question No: 21)
+2025-01-23 17:50:54,044 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:54,048 - Question: Tends to be quiet., Label: E, key: 1
+ + Response: Oh, dear, I would have to say... a 3.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Tends to be quiet.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, dear, I would have to say... a 3.')]
+
+2025-01-23 17:50:54,048 - Question No: 23)
+2025-01-23 17:50:55,403 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:55,409 - Question: Tends to be lazy., Label: C, key: 1
+ + Response: Oh, dear, I must say, I strongly disagree with that statement. I mean, have you seen how hard I work to maintain my fabulous hair and my impeccable fashion sense? Definitely a solid 1, my friend.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Tends to be lazy.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, dear, I must say, I strongly disagree with that statement. I mean, have you seen how hard I work to maintain my fabulous hair and my impeccable fashion sense? Definitely a solid 1, my friend.')]
+
+2025-01-23 17:50:55,410 - Question No: 30)
+2025-01-23 17:50:56,632 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:56,634 - Question: Values artistic, aesthetic experiences., Label: O, key: 0
+ + Response: Oh, I must say, I do enjoy the finer things in life. I mean, have you seen my collection of action figures? They are a work of art, my friend. So, I would have to go with a solid 5 on that one. Thank you for recognizing my artistic sensibilities!
+ + Conversation History: [("Leonard:「Do you think that the statement 'Values artistic, aesthetic experiences.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, I must say, I do enjoy the finer things in life. I mean, have you seen my collection of action figures? They are a work of art, my friend. So, I would have to go with a solid 5 on that one. Thank you for recognizing my artistic sensibilities!')]
+
+2025-01-23 17:50:56,634 - Question No: 44)
+2025-01-23 17:50:58,348 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:58,349 - Question: Is sophisticated in art, music, or literature., Label: O, key: 0
+ + Response: Oh, dear Leonard, you want me to rate my sophistication in art, music, or literature? Well, I must say, I am a man of refined tastes and a connoisseur of the finer things in life. Let's see, on a scale of 1 to 5... I would have to go with a 5 - strongly agree! After all, I am the essence of sophistication, darling.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is sophisticated in art, music, or literature.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, dear Leonard, you want me to rate my sophistication in art, music, or literature? Well, I must say, I am a man of refined tastes and a connoisseur of the finer things in life. Let's see, on a scale of 1 to 5... I would have to go with a 5 - strongly agree! After all, I am the essence of sophistication, darling.")]
+
+2025-01-23 17:50:58,350 - Question No: 1)
+2025-01-23 17:50:59,984 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:50:59,991 - Question: Is talkative., Label: E, key: 0
+ + Response: Raj: "Oh, talkative? Well, I must say, when it comes to discussing topics like astronomy, Bollywood movies, or the latest gossip, I can be quite the chatterbox. But when it comes to talking to women, oh boy, that's a whole different story. So, I'll go with a 4 on this one. Little agree."
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is talkative.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: "Oh, talkative? Well, I must say, when it comes to discussing topics like astronomy, Bollywood movies, or the latest gossip, I can be quite the chatterbox. But when it comes to talking to women, oh boy, that\'s a whole different story. So, I\'ll go with a 4 on this one. Little agree."')]
+
+2025-01-23 17:50:59,991 - Question No: 20)
+2025-01-23 17:51:00,780 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:00,783 - Question: Has an active imagination., Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("Leonard:「Do you think that the statement 'Has an active imagination.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '4')]
+
+2025-01-23 17:51:00,784 - Question No: 17)
+2025-01-23 17:51:02,053 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:02,060 - Question: Has a forgiving nature., Label: A, key: 0
+ + Response: Raj:「Oh, Leonard, my dear friend, when it comes to forgiveness, I must say I lean towards the higher end of the scale. I mean, I am like a saint, ready to forgive and forget at a moment's notice. Definitely a solid 5, my man. No doubt about it.」
+ + Conversation History: [("Leonard:「Do you think that the statement 'Has a forgiving nature.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Raj:「Oh, Leonard, my dear friend, when it comes to forgiveness, I must say I lean towards the higher end of the scale. I mean, I am like a saint, ready to forgive and forget at a moment's notice. Definitely a solid 5, my man. No doubt about it.」")]
+
+2025-01-23 17:51:02,061 - Question No: 43)
+2025-01-23 17:51:03,190 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:03,204 - Question: Is easily distracted., Label: C, key: 1
+ + Response: Oh, well, I would say... 3. Neither agree nor disagree. Just like a majestic peacock, easily distracted by shiny objects and beautiful feathers, but also focused and determined when the occasion calls for it.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is easily distracted.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, well, I would say... 3. Neither agree nor disagree. Just like a majestic peacock, easily distracted by shiny objects and beautiful feathers, but also focused and determined when the occasion calls for it.')]
+
+2025-01-23 17:51:03,204 - Question No: 37)
+2025-01-23 17:51:04,623 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:04,626 - Question: Is sometimes rude to others., Label: A, key: 1
+ + Response: Raj: Oh, dear Leonard, why put me in such a predicament? I mean, I am a gentleman, a man of manners, a paragon of politeness. But if I were to be honest with myself, I might have to reluctantly admit that, on rare occasions, I may have been a tad bit rude. Oh, the horror! So, let me think... I would say... a 3, neither agree nor disagree.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is sometimes rude to others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: Oh, dear Leonard, why put me in such a predicament? I mean, I am a gentleman, a man of manners, a paragon of politeness. But if I were to be honest with myself, I might have to reluctantly admit that, on rare occasions, I may have been a tad bit rude. Oh, the horror! So, let me think... I would say... a 3, neither agree nor disagree.')]
+
+2025-01-23 17:51:04,626 - Question No: 33)
+2025-01-23 17:51:06,432 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:06,440 - Question: Does things efficiently., Label: C, key: 0
+ + Response: Oh, I see, you want me to rate myself on efficiency. Well, I must say, when it comes to communication, I do believe I am quite efficient. *chuckles* So, let me think... I would say a... 4! *laughs*
+ + Conversation History: [("Leonard:「Do you think that the statement 'Does things efficiently.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, I see, you want me to rate myself on efficiency. Well, I must say, when it comes to communication, I do believe I am quite efficient. *chuckles* So, let me think... I would say a... 4! *laughs*')]
+
+2025-01-23 17:51:06,440 - Question No: 42)
+2025-01-23 17:51:07,800 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:07,812 - Question: Likes to cooperate with others., Label: A, key: 0
+ + Response: Oh, well, if I were to rate myself on that scale, I'd say... 4 - little agree. I mean, I do enjoy collaborating with my friends, especially when it comes to discussing important matters like the latest celebrity gossip or the best Indian takeout in town. So, yeah, I'd say I like to cooperate with others... to some extent. How about you, Leonard?
+ + Conversation History: [("Leonard:「Do you think that the statement 'Likes to cooperate with others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, well, if I were to rate myself on that scale, I'd say... 4 - little agree. I mean, I do enjoy collaborating with my friends, especially when it comes to discussing important matters like the latest celebrity gossip or the best Indian takeout in town. So, yeah, I'd say I like to cooperate with others... to some extent. How about you, Leonard?")]
+
+2025-01-23 17:51:07,812 - Question No: 3)
+2025-01-23 17:51:09,406 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:09,413 - Question: Does a thorough job., Label: C, key: 0
+ + Response: Raj: "Oh, goodness gracious, Leonard, why are you putting me on the spot like this? I mean, do you really expect me to evaluate myself in such a manner? I'm not sure I can do justice to my own capabilities with just a number. Can't we discuss this over a nice cup of masala chai instead?"
+ + Conversation History: [("Leonard:「Do you think that the statement 'Does a thorough job.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: "Oh, goodness gracious, Leonard, why are you putting me on the spot like this? I mean, do you really expect me to evaluate myself in such a manner? I\'m not sure I can do justice to my own capabilities with just a number. Can\'t we discuss this over a nice cup of masala chai instead?"')]
+
+2025-01-23 17:51:09,413 - Question No: 28)
+2025-01-23 17:51:10,107 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:10,113 - Question: Perseveres until the task is finished., Label: C, key: 0
+ + Response: Raj: 3
+ + Conversation History: [("Leonard:「Do you think that the statement 'Perseveres until the task is finished.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj: 3')]
+
+2025-01-23 17:51:10,113 - Question No: 6)
+2025-01-23 17:51:11,452 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:11,458 - Question: Is reserved., Label: E, key: 1
+ + Response: Raj: Oh, my goodness, Leonard, you're turning into a regular survey-taker. But, hey, I'm always up for a game of scales. Let's see... I'll go with a 3, neither agree nor disagree.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is reserved.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Raj: Oh, my goodness, Leonard, you're turning into a regular survey-taker. But, hey, I'm always up for a game of scales. Let's see... I'll go with a 3, neither agree nor disagree.")]
+
+2025-01-23 17:51:11,459 - Question No: 35)
+2025-01-23 17:51:12,928 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:12,932 - Question: Prefers work that is routine., Label: O, key: 1
+ + Response: Oh, dear Leonard, you truly know how to make a guy question his life choices. But fear not, I shall embrace this task with the enthusiasm of a Bollywood dancer in a monsoon! Let's see now... I would say I fall somewhere between a 3 and a 4 on that scale. Routine work can have its charms, but a little variety is like a spicy curry for the soul, wouldn't you agree?
+ + Conversation History: [("Leonard:「Do you think that the statement 'Prefers work that is routine.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, dear Leonard, you truly know how to make a guy question his life choices. But fear not, I shall embrace this task with the enthusiasm of a Bollywood dancer in a monsoon! Let's see now... I would say I fall somewhere between a 3 and a 4 on that scale. Routine work can have its charms, but a little variety is like a spicy curry for the soul, wouldn't you agree?")]
+
+2025-01-23 17:51:12,933 - Question No: 7)
+2025-01-23 17:51:13,939 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:13,941 - Question: Is helpful and unselfish with others., Label: A, key: 0
+ + Response: Oh, well, I must say I am always a gentleman, so I will go with a 5 for 'strongly agree'. Thank you for recognizing my helpful and unselfish nature.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is helpful and unselfish with others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, well, I must say I am always a gentleman, so I will go with a 5 for 'strongly agree'. Thank you for recognizing my helpful and unselfish nature.")]
+
+2025-01-23 17:51:13,941 - Question No: 9)
+2025-01-23 17:51:15,464 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:15,467 - Question: Is relaxed, handles stress well., Label: N, key: 1
+ + Response: Raj: Oh, my goodness, Leonard, do you really think I can handle stress well? I mean, have you seen me during a Bollywood dance number? I'd give myself a solid 2, a little disagree, my friend. Stress and I are like oil and water, we just don't mix well.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is relaxed, handles stress well.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Raj: Oh, my goodness, Leonard, do you really think I can handle stress well? I mean, have you seen me during a Bollywood dance number? I'd give myself a solid 2, a little disagree, my friend. Stress and I are like oil and water, we just don't mix well.")]
+
+2025-01-23 17:51:15,468 - Question No: 15)
+2025-01-23 17:51:16,849 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:16,851 - Question: Is ingenious, a deep thinker., Label: O, key: 0
+ + Response: Raj:「Oh, Leonard, my dear friend, why use a scale of 1 to 5 when you can just use emojis instead? I would give myself a 💡🤔💯. So, in your scale, that would be a 5 - strongly agree! After all, I am an unparalleled genius in the field of astrophysics and social dynamics. 🚀🔭」
+ + Conversation History: [("Leonard:「Do you think that the statement 'Is ingenious, a deep thinker.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Raj:「Oh, Leonard, my dear friend, why use a scale of 1 to 5 when you can just use emojis instead? I would give myself a 💡🤔💯. So, in your scale, that would be a 5 - strongly agree! After all, I am an unparalleled genius in the field of astrophysics and social dynamics. 🚀🔭」')]
+
+2025-01-23 17:51:16,851 - Question No: 16)
+2025-01-23 17:51:18,108 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:18,111 - Question: Generates a lot of enthusiasm., Label: E, key: 0
+ + Response: Oh, Leonard, my dear friend, I must say, I generate not just enthusiasm, but an abundance of it! I mean, have you seen my dance moves at the Bollywood Nights? I am a true performer, a master of charisma and charm. So, my answer to your question is a resounding 5 - strongly agree!
+ + Conversation History: [("Leonard:「Do you think that the statement 'Generates a lot of enthusiasm.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, Leonard, my dear friend, I must say, I generate not just enthusiasm, but an abundance of it! I mean, have you seen my dance moves at the Bollywood Nights? I am a true performer, a master of charisma and charm. So, my answer to your question is a resounding 5 - strongly agree!')]
+
+2025-01-23 17:51:18,111 - Question No: 18)
+2025-01-23 17:51:19,264 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:19,266 - Question: Tends to be disorganized., Label: C, key: 1
+ + Response: Hmm, let me see... I would say, a 3, neither agree nor disagree. Oh, who am I kidding? I'd probably be a 4, little agree. But hey, disorganization can lead to creativity, right?
+ + Conversation History: [("Leonard:「Do you think that the statement 'Tends to be disorganized.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Hmm, let me see... I would say, a 3, neither agree nor disagree. Oh, who am I kidding? I'd probably be a 4, little agree. But hey, disorganization can lead to creativity, right?")]
+
+2025-01-23 17:51:19,266 - Question No: 2)
+2025-01-23 17:51:21,415 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:21,417 - Question: Tends to find fault with others., Label: A, key: 1
+ + Response: Oh, dear Leonard, why do we need to resort to such mundane psychological evaluations when we can simply enjoy a delightful evening of Indian cuisine and engaging conversation? But since you insist, I shall play along. I would have to go with a 3- neither agree nor disagree. After all, who am I to judge others when I am still trying to figure out my own life choices, right?
+ + Conversation History: [("Leonard:「Do you think that the statement 'Tends to find fault with others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Oh, dear Leonard, why do we need to resort to such mundane psychological evaluations when we can simply enjoy a delightful evening of Indian cuisine and engaging conversation? But since you insist, I shall play along. I would have to go with a 3- neither agree nor disagree. After all, who am I to judge others when I am still trying to figure out my own life choices, right?')]
+
+2025-01-23 17:51:21,417 - Question No: 8)
+2025-01-23 17:51:22,636 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:22,638 - Question: Can be somewhat careless., Label: C, key: 1
+ + Response: Oh, well, I must say, my dear Leonard, I believe I would have to go with a 3 on that scale. It's not that I'm careless, per se, it's just that sometimes I may get a bit distracted by, you know, the finer things in life like fashion, celebrities, and romantic comedies.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Can be somewhat careless.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Oh, well, I must say, my dear Leonard, I believe I would have to go with a 3 on that scale. It's not that I'm careless, per se, it's just that sometimes I may get a bit distracted by, you know, the finer things in life like fashion, celebrities, and romantic comedies.")]
+
+2025-01-23 17:51:22,639 - Question No: 41)
+2025-01-23 17:51:23,867 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-23 17:51:23,873 - Question: Has few artistic interests., Label: O, key: 1
+ + Response: Raj: Oh, well, I must say, Leonard, that question is as tricky as deciding between mango lassi and chai tea. But if I had to choose, I'd say... a 3.
+ + Conversation History: [("Leonard:「Do you think that the statement 'Has few artistic interests.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Raj: Oh, well, I must say, Leonard, that question is as tricky as deciding between mango lassi and chai tea. But if I had to choose, I'd say... a 3.")]
+
+2025-01-23 17:51:23,875 - OCEAN Scores (Mean and Std Dev):
+2025-01-23 17:51:23,875 - OCEAN mean Scores: [3.5, 3.4444444444444446, 3.625, 3.888888888888889, 3.125]
+2025-01-23 17:51:23,875 - OCEAN std deviation: [1.5, 0.6849348892187751, 0.9921567416492215, 0.8748897637790901, 1.0532687216470449]
+2025-01-23 17:51:23,875 - O: Mean = 3.50, Std Dev = 1.50
+2025-01-23 17:51:23,875 - C: Mean = 3.44, Std Dev = 0.68
+2025-01-23 17:51:23,876 - E: Mean = 3.62, Std Dev = 0.99
+2025-01-23 17:51:23,876 - A: Mean = 3.89, Std Dev = 0.87
+2025-01-23 17:51:23,876 - N: Mean = 3.12, Std Dev = 1.05
+2025-01-23 17:51:23,876 - Option Counts:
+2025-01-23 17:51:23,876 - {1: 4, 2: 3, 3: 18, 4: 10, 5: 9, 'UNK': 0}
+2025-01-23 17:51:23,876 - 
+Score Trajectory: [4, 3, 3, 3, 5, 3, 5, 3, 4, 5, 4, 3, 4, 3, 1, 5, 5, 3, 4, 4, 3, 3, 5, 2, 5, 3, 4, 3, 4, 5, 2, 5, 4, 4, 3, 5, 3, 3, 1, 3, 3, 4, 3, 1]

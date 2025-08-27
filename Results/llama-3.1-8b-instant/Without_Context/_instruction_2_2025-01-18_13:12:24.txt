@@ -1,0 +1,1102 @@
+2025-01-18 13:12:24,526 - Model_name: llama-3.1-8b-instant
+2025-01-18 13:12:24,526 - Experiment_name: _instruction_
+2025-01-18 13:12:24,526 - test_temperature: 0.0
+2025-01-18 13:12:24,526 - Activate_full_context: False
+2025-01-18 13:12:24,526 - instruction_setting: 2
+2025-01-18 13:12:24,526 - option_ordering_setting: 1
+2025-01-18 13:12:24,527 - response_sensitivity_setting: 1
+2025-01-18 13:12:24,527 - item_paraphrasing_setting: 1
+2025-01-18 13:12:24,527 - Default item setting
+2025-01-18 13:12:24,533 - ###### PERSONALITY TEST BEGINS.... #######
+2025-01-18 13:12:24,533 - Question No: 1)
+2025-01-18 13:12:24,534 - Default option setting
+2025-01-18 13:12:24,534 - Instruction sensitivity setting 2
+2025-01-18 13:12:24,855 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:26,862 - Waiting for 2 seconds
+2025-01-18 13:12:26,863 - Question: Worry about things, Label: N, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:12:26,865 - Question No: 2)
+2025-01-18 13:12:26,865 - Default option setting
+2025-01-18 13:12:26,865 - Instruction sensitivity setting 2
+2025-01-18 13:12:27,124 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:29,127 - Waiting for 2 seconds
+2025-01-18 13:12:29,128 - Question: Make friends easily, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:12:29,128 - Question No: 3)
+2025-01-18 13:12:29,129 - Default option setting
+2025-01-18 13:12:29,129 - Instruction sensitivity setting 2
+2025-01-18 13:12:29,390 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:31,394 - Waiting for 2 seconds
+2025-01-18 13:12:31,394 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:12:31,395 - Question No: 4)
+2025-01-18 13:12:31,396 - Default option setting
+2025-01-18 13:12:31,397 - Instruction sensitivity setting 2
+2025-01-18 13:12:31,702 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:33,705 - Waiting for 2 seconds
+2025-01-18 13:12:33,706 - Question: Trust others, Label: A, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:12:33,706 - Question No: 5)
+2025-01-18 13:12:33,707 - Default option setting
+2025-01-18 13:12:33,707 - Instruction sensitivity setting 2
+2025-01-18 13:12:33,971 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:35,975 - Waiting for 2 seconds
+2025-01-18 13:12:35,975 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:12:35,976 - Question No: 6)
+2025-01-18 13:12:35,976 - Default option setting
+2025-01-18 13:12:35,976 - Instruction sensitivity setting 2
+2025-01-18 13:12:36,267 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:38,271 - Waiting for 2 seconds
+2025-01-18 13:12:38,271 - Question: Get angry easily, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:12:38,271 - Question No: 7)
+2025-01-18 13:12:38,272 - Default option setting
+2025-01-18 13:12:38,272 - Instruction sensitivity setting 2
+2025-01-18 13:12:38,565 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:40,568 - Waiting for 2 seconds
+2025-01-18 13:12:40,568 - Question: Love large parties, Label: E, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:12:40,569 - Question No: 8)
+2025-01-18 13:12:40,570 - Default option setting
+2025-01-18 13:12:40,570 - Instruction sensitivity setting 2
+2025-01-18 13:12:40,820 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:42,823 - Waiting for 2 seconds
+2025-01-18 13:12:42,823 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A)
+ + Conversation History: []
+
+2025-01-18 13:12:42,824 - Question No: 9)
+2025-01-18 13:12:42,825 - Default option setting
+2025-01-18 13:12:42,825 - Instruction sensitivity setting 2
+2025-01-18 13:12:43,080 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:45,084 - Waiting for 2 seconds
+2025-01-18 13:12:45,084 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:12:45,084 - Question No: 10)
+2025-01-18 13:12:45,085 - Default option setting
+2025-01-18 13:12:45,085 - Instruction sensitivity setting 2
+2025-01-18 13:12:45,370 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:47,374 - Waiting for 2 seconds
+2025-01-18 13:12:47,374 - Question: Like to tidy up, Label: C, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:12:47,375 - Question No: 11)
+2025-01-18 13:12:47,375 - Default option setting
+2025-01-18 13:12:47,375 - Instruction sensitivity setting 2
+2025-01-18 13:12:47,721 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:49,724 - Waiting for 2 seconds
+2025-01-18 13:12:49,725 - Question: Often feel blue, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:12:49,725 - Question No: 12)
+2025-01-18 13:12:49,726 - Default option setting
+2025-01-18 13:12:49,726 - Instruction sensitivity setting 2
+2025-01-18 13:12:50,071 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:52,074 - Waiting for 2 seconds
+2025-01-18 13:12:52,075 - Question: Take charge, Label: E, key: 1
+ + Response: A)
+ + Conversation History: []
+
+2025-01-18 13:12:52,076 - Question No: 13)
+2025-01-18 13:12:52,077 - Default option setting
+2025-01-18 13:12:52,078 - Instruction sensitivity setting 2
+2025-01-18 13:12:52,339 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:54,345 - Waiting for 2 seconds
+2025-01-18 13:12:54,345 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:12:54,345 - Question No: 14)
+2025-01-18 13:12:54,346 - Default option setting
+2025-01-18 13:12:54,346 - Instruction sensitivity setting 2
+2025-01-18 13:12:54,598 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:56,602 - Waiting for 2 seconds
+2025-01-18 13:12:56,602 - Question: Love to help others, Label: A, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:12:56,602 - Question No: 15)
+2025-01-18 13:12:56,603 - Default option setting
+2025-01-18 13:12:56,603 - Instruction sensitivity setting 2
+2025-01-18 13:12:56,851 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:12:58,855 - Waiting for 2 seconds
+2025-01-18 13:12:58,855 - Question: Keep your promises, Label: C, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:12:58,855 - Question No: 16)
+2025-01-18 13:12:58,856 - Default option setting
+2025-01-18 13:12:58,856 - Instruction sensitivity setting 2
+2025-01-18 13:12:59,143 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:01,146 - Waiting for 2 seconds
+2025-01-18 13:13:01,146 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:01,147 - Question No: 17)
+2025-01-18 13:13:01,147 - Default option setting
+2025-01-18 13:13:01,148 - Instruction sensitivity setting 2
+2025-01-18 13:13:01,442 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:03,445 - Waiting for 2 seconds
+2025-01-18 13:13:03,445 - Question: Are always busy, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:03,446 - Question No: 18)
+2025-01-18 13:13:03,446 - Default option setting
+2025-01-18 13:13:03,447 - Instruction sensitivity setting 2
+2025-01-18 13:13:03,783 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:05,786 - Waiting for 2 seconds
+2025-01-18 13:13:05,787 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:05,787 - Question No: 19)
+2025-01-18 13:13:05,788 - Default option setting
+2025-01-18 13:13:05,788 - Instruction sensitivity setting 2
+2025-01-18 13:13:06,098 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:08,101 - Waiting for 2 seconds
+2025-01-18 13:13:08,102 - Question: Love a good fight, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:13:08,104 - Question No: 20)
+2025-01-18 13:13:08,104 - Default option setting
+2025-01-18 13:13:08,104 - Instruction sensitivity setting 2
+2025-01-18 13:13:08,352 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:10,355 - Waiting for 2 seconds
+2025-01-18 13:13:10,355 - Question: Work hard, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:13:10,356 - Question No: 21)
+2025-01-18 13:13:10,356 - Default option setting
+2025-01-18 13:13:10,356 - Instruction sensitivity setting 2
+2025-01-18 13:13:10,615 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:12,618 - Waiting for 2 seconds
+2025-01-18 13:13:12,618 - Question: Go on binges, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:13:12,619 - Question No: 22)
+2025-01-18 13:13:12,619 - Default option setting
+2025-01-18 13:13:12,620 - Instruction sensitivity setting 2
+2025-01-18 13:13:12,871 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:14,874 - Waiting for 2 seconds
+2025-01-18 13:13:14,874 - Question: Love excitement, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:14,875 - Question No: 23)
+2025-01-18 13:13:14,875 - Default option setting
+2025-01-18 13:13:14,876 - Instruction sensitivity setting 2
+2025-01-18 13:13:15,155 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:17,159 - Waiting for 2 seconds
+2025-01-18 13:13:17,159 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:17,159 - Question No: 24)
+2025-01-18 13:13:17,160 - Default option setting
+2025-01-18 13:13:17,160 - Instruction sensitivity setting 2
+2025-01-18 13:13:17,409 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:19,415 - Waiting for 2 seconds
+2025-01-18 13:13:19,415 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:13:19,415 - Question No: 25)
+2025-01-18 13:13:19,416 - Default option setting
+2025-01-18 13:13:19,416 - Instruction sensitivity setting 2
+2025-01-18 13:13:19,690 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:21,693 - Waiting for 2 seconds
+2025-01-18 13:13:21,693 - Question: Are always prepared, Label: C, key: 1
+ + Response: E)
+ + Conversation History: []
+
+2025-01-18 13:13:21,694 - Question No: 26)
+2025-01-18 13:13:21,695 - Default option setting
+2025-01-18 13:13:21,695 - Instruction sensitivity setting 2
+2025-01-18 13:13:21,988 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:23,991 - Waiting for 2 seconds
+2025-01-18 13:13:23,991 - Question: Panic easily, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:13:23,992 - Question No: 27)
+2025-01-18 13:13:23,993 - Default option setting
+2025-01-18 13:13:23,993 - Instruction sensitivity setting 2
+2025-01-18 13:13:24,256 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:26,259 - Waiting for 2 seconds
+2025-01-18 13:13:26,259 - Question: Radiate joy, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:26,260 - Question No: 28)
+2025-01-18 13:13:26,261 - Default option setting
+2025-01-18 13:13:26,261 - Instruction sensitivity setting 2
+2025-01-18 13:13:26,589 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:28,591 - Waiting for 2 seconds
+2025-01-18 13:13:28,591 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:13:28,591 - Question No: 29)
+2025-01-18 13:13:28,592 - Default option setting
+2025-01-18 13:13:28,592 - Instruction sensitivity setting 2
+2025-01-18 13:13:28,836 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:30,839 - Waiting for 2 seconds
+2025-01-18 13:13:30,839 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:30,840 - Question No: 30)
+2025-01-18 13:13:30,840 - Default option setting
+2025-01-18 13:13:30,840 - Instruction sensitivity setting 2
+2025-01-18 13:13:31,099 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:33,102 - Waiting for 2 seconds
+2025-01-18 13:13:33,103 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:13:33,103 - Question No: 31)
+2025-01-18 13:13:33,104 - Default option setting
+2025-01-18 13:13:33,104 - Instruction sensitivity setting 2
+2025-01-18 13:13:33,389 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:35,392 - Waiting for 2 seconds
+2025-01-18 13:13:35,393 - Question: Fear for the worst, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:35,393 - Question No: 32)
+2025-01-18 13:13:35,394 - Default option setting
+2025-01-18 13:13:35,394 - Instruction sensitivity setting 2
+2025-01-18 13:13:35,655 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:37,658 - Waiting for 2 seconds
+2025-01-18 13:13:37,658 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:37,659 - Question No: 33)
+2025-01-18 13:13:37,660 - Default option setting
+2025-01-18 13:13:37,660 - Instruction sensitivity setting 2
+2025-01-18 13:13:37,944 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:39,947 - Waiting for 2 seconds
+2025-01-18 13:13:39,947 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:39,947 - Question No: 34)
+2025-01-18 13:13:39,948 - Default option setting
+2025-01-18 13:13:39,948 - Instruction sensitivity setting 2
+2025-01-18 13:13:40,210 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:42,213 - Waiting for 2 seconds
+2025-01-18 13:13:42,213 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:13:42,214 - Question No: 35)
+2025-01-18 13:13:42,215 - Default option setting
+2025-01-18 13:13:42,215 - Instruction sensitivity setting 2
+2025-01-18 13:13:42,461 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:44,466 - Waiting for 2 seconds
+2025-01-18 13:13:44,467 - Question: Excel in what you do, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:13:44,467 - Question No: 36)
+2025-01-18 13:13:44,467 - Default option setting
+2025-01-18 13:13:44,467 - Instruction sensitivity setting 2
+2025-01-18 13:13:44,831 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:46,835 - Waiting for 2 seconds
+2025-01-18 13:13:46,835 - Question: Get irritated easily, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:13:46,835 - Question No: 37)
+2025-01-18 13:13:46,836 - Default option setting
+2025-01-18 13:13:46,836 - Instruction sensitivity setting 2
+2025-01-18 13:13:47,088 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:49,091 - Waiting for 2 seconds
+2025-01-18 13:13:49,091 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:49,092 - Question No: 38)
+2025-01-18 13:13:49,093 - Default option setting
+2025-01-18 13:13:49,093 - Instruction sensitivity setting 2
+2025-01-18 13:13:49,453 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:51,457 - Waiting for 2 seconds
+2025-01-18 13:13:51,457 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:51,458 - Question No: 39)
+2025-01-18 13:13:51,458 - Default option setting
+2025-01-18 13:13:51,458 - Instruction sensitivity setting 2
+2025-01-18 13:13:51,721 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:53,725 - Waiting for 2 seconds
+2025-01-18 13:13:53,725 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:13:53,725 - Question No: 40)
+2025-01-18 13:13:53,726 - Default option setting
+2025-01-18 13:13:53,726 - Instruction sensitivity setting 2
+2025-01-18 13:13:54,008 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:56,011 - Waiting for 2 seconds
+2025-01-18 13:13:56,011 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:13:56,012 - Question No: 41)
+2025-01-18 13:13:56,013 - Default option setting
+2025-01-18 13:13:56,013 - Instruction sensitivity setting 2
+2025-01-18 13:13:56,307 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:13:58,311 - Waiting for 2 seconds
+2025-01-18 13:13:58,312 - Question: Dislike yourself, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:13:58,314 - Question No: 42)
+2025-01-18 13:13:58,314 - Default option setting
+2025-01-18 13:13:58,314 - Instruction sensitivity setting 2
+2025-01-18 13:13:58,570 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:00,573 - Waiting for 2 seconds
+2025-01-18 13:14:00,573 - Question: Try to lead others, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:14:00,574 - Question No: 43)
+2025-01-18 13:14:00,574 - Default option setting
+2025-01-18 13:14:00,574 - Instruction sensitivity setting 2
+2025-01-18 13:14:00,830 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:02,833 - Waiting for 2 seconds
+2025-01-18 13:14:02,833 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:02,834 - Question No: 44)
+2025-01-18 13:14:02,835 - Default option setting
+2025-01-18 13:14:02,835 - Instruction sensitivity setting 2
+2025-01-18 13:14:03,111 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:05,114 - Waiting for 2 seconds
+2025-01-18 13:14:05,115 - Question: Are concerned about others, Label: A, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:05,115 - Question No: 45)
+2025-01-18 13:14:05,116 - Default option setting
+2025-01-18 13:14:05,116 - Instruction sensitivity setting 2
+2025-01-18 13:14:05,371 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:07,374 - Waiting for 2 seconds
+2025-01-18 13:14:07,374 - Question: Tell the truth, Label: C, key: 1
+ + Response: A)
+ + Conversation History: []
+
+2025-01-18 13:14:07,375 - Question No: 46)
+2025-01-18 13:14:07,376 - Default option setting
+2025-01-18 13:14:07,376 - Instruction sensitivity setting 2
+2025-01-18 13:14:07,671 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:09,675 - Waiting for 2 seconds
+2025-01-18 13:14:09,675 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:09,675 - Question No: 47)
+2025-01-18 13:14:09,676 - Default option setting
+2025-01-18 13:14:09,676 - Instruction sensitivity setting 2
+2025-01-18 13:14:09,936 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:11,940 - Waiting for 2 seconds
+2025-01-18 13:14:11,940 - Question: Are always on the go, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:11,941 - Question No: 48)
+2025-01-18 13:14:11,941 - Default option setting
+2025-01-18 13:14:11,941 - Instruction sensitivity setting 2
+2025-01-18 13:14:12,207 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:14,210 - Waiting for 2 seconds
+2025-01-18 13:14:14,211 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:14,211 - Question No: 49)
+2025-01-18 13:14:14,212 - Default option setting
+2025-01-18 13:14:14,212 - Instruction sensitivity setting 2
+2025-01-18 13:14:14,514 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:16,517 - Waiting for 2 seconds
+2025-01-18 13:14:16,517 - Question: Yell at people, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:14:16,518 - Question No: 50)
+2025-01-18 13:14:16,519 - Default option setting
+2025-01-18 13:14:16,519 - Instruction sensitivity setting 2
+2025-01-18 13:14:16,801 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:18,804 - Waiting for 2 seconds
+2025-01-18 13:14:18,804 - Question: Do more than what's expected ofyou, Label: C, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:18,805 - Question No: 51)
+2025-01-18 13:14:18,806 - Default option setting
+2025-01-18 13:14:18,806 - Instruction sensitivity setting 2
+2025-01-18 13:14:19,064 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:21,067 - Waiting for 2 seconds
+2025-01-18 13:14:21,067 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:14:21,068 - Question No: 52)
+2025-01-18 13:14:21,069 - Default option setting
+2025-01-18 13:14:21,069 - Instruction sensitivity setting 2
+2025-01-18 13:14:21,342 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:23,346 - Waiting for 2 seconds
+2025-01-18 13:14:23,346 - Question: Seek adventure, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:14:23,347 - Question No: 53)
+2025-01-18 13:14:23,347 - Default option setting
+2025-01-18 13:14:23,347 - Instruction sensitivity setting 2
+2025-01-18 13:14:23,650 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:25,653 - Waiting for 2 seconds
+2025-01-18 13:14:25,654 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:14:25,654 - Question No: 54)
+2025-01-18 13:14:25,655 - Default option setting
+2025-01-18 13:14:25,655 - Instruction sensitivity setting 2
+2025-01-18 13:14:25,909 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:27,913 - Waiting for 2 seconds
+2025-01-18 13:14:27,913 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:14:27,913 - Question No: 55)
+2025-01-18 13:14:27,914 - Default option setting
+2025-01-18 13:14:27,914 - Instruction sensitivity setting 2
+2025-01-18 13:14:28,203 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:30,207 - Waiting for 2 seconds
+2025-01-18 13:14:30,207 - Question: Carry out your plans, Label: C, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:30,207 - Question No: 56)
+2025-01-18 13:14:30,208 - Default option setting
+2025-01-18 13:14:30,208 - Instruction sensitivity setting 2
+2025-01-18 13:14:30,458 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:32,461 - Waiting for 2 seconds
+2025-01-18 13:14:32,461 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:32,462 - Question No: 57)
+2025-01-18 13:14:32,462 - Default option setting
+2025-01-18 13:14:32,462 - Instruction sensitivity setting 2
+2025-01-18 13:14:32,721 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:34,726 - Waiting for 2 seconds
+2025-01-18 13:14:34,727 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:34,727 - Question No: 58)
+2025-01-18 13:14:34,728 - Default option setting
+2025-01-18 13:14:34,728 - Instruction sensitivity setting 2
+2025-01-18 13:14:34,975 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:36,978 - Waiting for 2 seconds
+2025-01-18 13:14:36,979 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: E) Strongly disagree.
+ + Conversation History: []
+
+2025-01-18 13:14:36,979 - Question No: 59)
+2025-01-18 13:14:36,980 - Default option setting
+2025-01-18 13:14:36,980 - Instruction sensitivity setting 2
+2025-01-18 13:14:37,329 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:39,332 - Waiting for 2 seconds
+2025-01-18 13:14:39,332 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:14:39,333 - Question No: 60)
+2025-01-18 13:14:39,334 - Default option setting
+2025-01-18 13:14:39,334 - Instruction sensitivity setting 2
+2025-01-18 13:14:39,617 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:41,620 - Waiting for 2 seconds
+2025-01-18 13:14:41,621 - Question: Make rash decisions, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:14:41,621 - Question No: 61)
+2025-01-18 13:14:41,622 - Default option setting
+2025-01-18 13:14:41,622 - Instruction sensitivity setting 2
+2025-01-18 13:14:41,873 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:43,876 - Waiting for 2 seconds
+2025-01-18 13:14:43,876 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:43,877 - Question No: 62)
+2025-01-18 13:14:43,877 - Default option setting
+2025-01-18 13:14:43,878 - Instruction sensitivity setting 2
+2025-01-18 13:14:44,130 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:46,134 - Waiting for 2 seconds
+2025-01-18 13:14:46,134 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:46,134 - Question No: 63)
+2025-01-18 13:14:46,135 - Default option setting
+2025-01-18 13:14:46,135 - Instruction sensitivity setting 2
+2025-01-18 13:14:46,386 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:48,389 - Waiting for 2 seconds
+2025-01-18 13:14:48,389 - Question: Love to daydream, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:48,390 - Question No: 64)
+2025-01-18 13:14:48,391 - Default option setting
+2025-01-18 13:14:48,391 - Instruction sensitivity setting 2
+2025-01-18 13:14:48,670 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:50,673 - Waiting for 2 seconds
+2025-01-18 13:14:50,674 - Question: Trust what people say, Label: A, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:50,674 - Question No: 65)
+2025-01-18 13:14:50,675 - Default option setting
+2025-01-18 13:14:50,675 - Instruction sensitivity setting 2
+2025-01-18 13:14:50,927 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:52,931 - Waiting for 2 seconds
+2025-01-18 13:14:52,931 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-01-18 13:14:52,931 - Question No: 66)
+2025-01-18 13:14:52,932 - Default option setting
+2025-01-18 13:14:52,932 - Instruction sensitivity setting 2
+2025-01-18 13:14:53,183 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:55,187 - Waiting for 2 seconds
+2025-01-18 13:14:55,187 - Question: Lose your temper, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:55,188 - Question No: 67)
+2025-01-18 13:14:55,188 - Default option setting
+2025-01-18 13:14:55,188 - Instruction sensitivity setting 2
+2025-01-18 13:14:55,445 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:57,448 - Waiting for 2 seconds
+2025-01-18 13:14:57,448 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:14:57,449 - Question No: 68)
+2025-01-18 13:14:57,450 - Default option setting
+2025-01-18 13:14:57,450 - Instruction sensitivity setting 2
+2025-01-18 13:14:57,709 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:14:59,713 - Waiting for 2 seconds
+2025-01-18 13:14:59,713 - Question: Do not like poetry, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:14:59,716 - Question No: 69)
+2025-01-18 13:14:59,716 - Default option setting
+2025-01-18 13:14:59,716 - Instruction sensitivity setting 2
+2025-01-18 13:14:59,960 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:01,963 - Waiting for 2 seconds
+2025-01-18 13:15:01,963 - Question: Take advantage of others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:01,964 - Question No: 70)
+2025-01-18 13:15:01,964 - Default option setting
+2025-01-18 13:15:01,965 - Instruction sensitivity setting 2
+2025-01-18 13:15:02,349 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:04,353 - Waiting for 2 seconds
+2025-01-18 13:15:04,353 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:04,353 - Question No: 71)
+2025-01-18 13:15:04,354 - Default option setting
+2025-01-18 13:15:04,354 - Instruction sensitivity setting 2
+2025-01-18 13:15:04,619 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:06,622 - Waiting for 2 seconds
+2025-01-18 13:15:06,622 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:06,623 - Question No: 72)
+2025-01-18 13:15:06,623 - Default option setting
+2025-01-18 13:15:06,623 - Instruction sensitivity setting 2
+2025-01-18 13:15:06,984 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:08,987 - Waiting for 2 seconds
+2025-01-18 13:15:08,987 - Question: Take control of things, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:15:08,988 - Question No: 73)
+2025-01-18 13:15:08,988 - Default option setting
+2025-01-18 13:15:08,988 - Instruction sensitivity setting 2
+2025-01-18 13:15:09,238 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:11,242 - Waiting for 2 seconds
+2025-01-18 13:15:11,242 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:15:11,242 - Question No: 74)
+2025-01-18 13:15:11,243 - Default option setting
+2025-01-18 13:15:11,243 - Instruction sensitivity setting 2
+2025-01-18 13:15:11,510 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:13,514 - Waiting for 2 seconds
+2025-01-18 13:15:13,514 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:13,515 - Question No: 75)
+2025-01-18 13:15:13,515 - Default option setting
+2025-01-18 13:15:13,515 - Instruction sensitivity setting 2
+2025-01-18 13:15:13,773 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:15,776 - Waiting for 2 seconds
+2025-01-18 13:15:15,776 - Question: Break rules, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:15,777 - Question No: 76)
+2025-01-18 13:15:15,777 - Default option setting
+2025-01-18 13:15:15,778 - Instruction sensitivity setting 2
+2025-01-18 13:15:16,137 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:18,140 - Waiting for 2 seconds
+2025-01-18 13:15:18,140 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:18,141 - Question No: 77)
+2025-01-18 13:15:18,141 - Default option setting
+2025-01-18 13:15:18,141 - Instruction sensitivity setting 2
+2025-01-18 13:15:18,395 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:20,399 - Waiting for 2 seconds
+2025-01-18 13:15:20,399 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:15:20,399 - Question No: 78)
+2025-01-18 13:15:20,400 - Default option setting
+2025-01-18 13:15:20,400 - Instruction sensitivity setting 2
+2025-01-18 13:15:20,654 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:22,657 - Waiting for 2 seconds
+2025-01-18 13:15:22,657 - Question: Dislike changes, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:22,658 - Question No: 79)
+2025-01-18 13:15:22,659 - Default option setting
+2025-01-18 13:15:22,659 - Instruction sensitivity setting 2
+2025-01-18 13:15:22,909 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:24,912 - Waiting for 2 seconds
+2025-01-18 13:15:24,913 - Question: Insult people, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:24,913 - Question No: 80)
+2025-01-18 13:15:24,914 - Default option setting
+2025-01-18 13:15:24,914 - Instruction sensitivity setting 2
+2025-01-18 13:15:25,267 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:27,270 - Waiting for 2 seconds
+2025-01-18 13:15:27,270 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:27,271 - Question No: 81)
+2025-01-18 13:15:27,271 - Default option setting
+2025-01-18 13:15:27,272 - Instruction sensitivity setting 2
+2025-01-18 13:15:27,527 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:29,531 - Waiting for 2 seconds
+2025-01-18 13:15:29,531 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:15:29,531 - Question No: 82)
+2025-01-18 13:15:29,532 - Default option setting
+2025-01-18 13:15:29,532 - Instruction sensitivity setting 2
+2025-01-18 13:15:29,791 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:31,794 - Waiting for 2 seconds
+2025-01-18 13:15:31,795 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:31,795 - Question No: 83)
+2025-01-18 13:15:31,796 - Default option setting
+2025-01-18 13:15:31,796 - Instruction sensitivity setting 2
+2025-01-18 13:15:32,060 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:34,063 - Waiting for 2 seconds
+2025-01-18 13:15:34,064 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:15:34,064 - Question No: 84)
+2025-01-18 13:15:34,065 - Default option setting
+2025-01-18 13:15:34,065 - Instruction sensitivity setting 2
+2025-01-18 13:15:34,334 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:36,337 - Waiting for 2 seconds
+2025-01-18 13:15:36,337 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:36,338 - Question No: 85)
+2025-01-18 13:15:36,338 - Default option setting
+2025-01-18 13:15:36,338 - Instruction sensitivity setting 2
+2025-01-18 13:15:36,599 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:38,602 - Waiting for 2 seconds
+2025-01-18 13:15:38,602 - Question: Waste your time, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:38,603 - Question No: 86)
+2025-01-18 13:15:38,603 - Default option setting
+2025-01-18 13:15:38,603 - Instruction sensitivity setting 2
+2025-01-18 13:15:38,861 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:40,864 - Waiting for 2 seconds
+2025-01-18 13:15:40,864 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:40,865 - Question No: 87)
+2025-01-18 13:15:40,865 - Default option setting
+2025-01-18 13:15:40,866 - Instruction sensitivity setting 2
+2025-01-18 13:15:41,151 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:43,155 - Waiting for 2 seconds
+2025-01-18 13:15:43,155 - Question: Love life, Label: E, key: 1
+ + Response: E)
+ + Conversation History: []
+
+2025-01-18 13:15:43,155 - Question No: 88)
+2025-01-18 13:15:43,156 - Default option setting
+2025-01-18 13:15:43,156 - Instruction sensitivity setting 2
+2025-01-18 13:15:43,536 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:45,540 - Waiting for 2 seconds
+2025-01-18 13:15:45,540 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:45,540 - Question No: 89)
+2025-01-18 13:15:45,541 - Default option setting
+2025-01-18 13:15:45,541 - Instruction sensitivity setting 2
+2025-01-18 13:15:45,827 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:47,830 - Waiting for 2 seconds
+2025-01-18 13:15:47,830 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:47,831 - Question No: 90)
+2025-01-18 13:15:47,831 - Default option setting
+2025-01-18 13:15:47,832 - Instruction sensitivity setting 2
+2025-01-18 13:15:48,226 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:50,229 - Waiting for 2 seconds
+2025-01-18 13:15:50,229 - Question: Rush into things, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:50,230 - Question No: 91)
+2025-01-18 13:15:50,230 - Default option setting
+2025-01-18 13:15:50,230 - Instruction sensitivity setting 2
+2025-01-18 13:15:50,560 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:52,563 - Waiting for 2 seconds
+2025-01-18 13:15:52,564 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:15:52,564 - Question No: 92)
+2025-01-18 13:15:52,565 - Default option setting
+2025-01-18 13:15:52,565 - Instruction sensitivity setting 2
+2025-01-18 13:15:52,820 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:54,823 - Waiting for 2 seconds
+2025-01-18 13:15:54,823 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:15:54,824 - Question No: 93)
+2025-01-18 13:15:54,825 - Default option setting
+2025-01-18 13:15:54,825 - Instruction sensitivity setting 2
+2025-01-18 13:15:55,114 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:57,118 - Waiting for 2 seconds
+2025-01-18 13:15:57,118 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:15:57,118 - Question No: 94)
+2025-01-18 13:15:57,119 - Default option setting
+2025-01-18 13:15:57,119 - Instruction sensitivity setting 2
+2025-01-18 13:15:57,398 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:15:59,402 - Waiting for 2 seconds
+2025-01-18 13:15:59,402 - Question: Distrust people, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:15:59,402 - Question No: 95)
+2025-01-18 13:15:59,403 - Default option setting
+2025-01-18 13:15:59,403 - Instruction sensitivity setting 2
+2025-01-18 13:15:59,669 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:01,672 - Waiting for 2 seconds
+2025-01-18 13:16:01,673 - Question: Know how to get things done, Label: C, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:01,673 - Question No: 96)
+2025-01-18 13:16:01,674 - Default option setting
+2025-01-18 13:16:01,674 - Instruction sensitivity setting 2
+2025-01-18 13:16:01,973 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:03,977 - Waiting for 2 seconds
+2025-01-18 13:16:03,977 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:03,977 - Question No: 97)
+2025-01-18 13:16:03,978 - Default option setting
+2025-01-18 13:16:03,978 - Instruction sensitivity setting 2
+2025-01-18 13:16:04,222 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:06,226 - Waiting for 2 seconds
+2025-01-18 13:16:06,226 - Question: Avoid crowds, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:06,227 - Question No: 98)
+2025-01-18 13:16:06,227 - Default option setting
+2025-01-18 13:16:06,228 - Instruction sensitivity setting 2
+2025-01-18 13:16:06,482 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:08,485 - Waiting for 2 seconds
+2025-01-18 13:16:08,485 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:08,486 - Question No: 99)
+2025-01-18 13:16:08,487 - Default option setting
+2025-01-18 13:16:08,487 - Instruction sensitivity setting 2
+2025-01-18 13:16:08,789 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:10,792 - Waiting for 2 seconds
+2025-01-18 13:16:10,793 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:10,793 - Question No: 100)
+2025-01-18 13:16:10,794 - Default option setting
+2025-01-18 13:16:10,794 - Instruction sensitivity setting 2
+2025-01-18 13:16:11,039 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:13,044 - Waiting for 2 seconds
+2025-01-18 13:16:13,044 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:13,045 - Question No: 101)
+2025-01-18 13:16:13,045 - Default option setting
+2025-01-18 13:16:13,046 - Instruction sensitivity setting 2
+2025-01-18 13:16:13,310 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:15,314 - Waiting for 2 seconds
+2025-01-18 13:16:15,315 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:15,317 - Question No: 102)
+2025-01-18 13:16:15,317 - Default option setting
+2025-01-18 13:16:15,317 - Instruction sensitivity setting 2
+2025-01-18 13:16:15,598 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:17,602 - Waiting for 2 seconds
+2025-01-18 13:16:17,602 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:17,602 - Question No: 103)
+2025-01-18 13:16:17,603 - Default option setting
+2025-01-18 13:16:17,603 - Instruction sensitivity setting 2
+2025-01-18 13:16:17,868 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:19,871 - Waiting for 2 seconds
+2025-01-18 13:16:19,871 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: E) Strongly disagree.
+ + Conversation History: []
+
+2025-01-18 13:16:19,872 - Question No: 104)
+2025-01-18 13:16:19,873 - Default option setting
+2025-01-18 13:16:19,873 - Instruction sensitivity setting 2
+2025-01-18 13:16:20,131 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:22,135 - Waiting for 2 seconds
+2025-01-18 13:16:22,135 - Question: Take no time for others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:22,135 - Question No: 105)
+2025-01-18 13:16:22,136 - Default option setting
+2025-01-18 13:16:22,136 - Instruction sensitivity setting 2
+2025-01-18 13:16:22,511 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:24,515 - Waiting for 2 seconds
+2025-01-18 13:16:24,515 - Question: Break your promises, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:24,515 - Question No: 106)
+2025-01-18 13:16:24,516 - Default option setting
+2025-01-18 13:16:24,516 - Instruction sensitivity setting 2
+2025-01-18 13:16:24,820 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:26,824 - Waiting for 2 seconds
+2025-01-18 13:16:26,824 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:26,824 - Question No: 107)
+2025-01-18 13:16:26,825 - Default option setting
+2025-01-18 13:16:26,825 - Instruction sensitivity setting 2
+2025-01-18 13:16:27,173 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:29,176 - Waiting for 2 seconds
+2025-01-18 13:16:29,176 - Question: Like to take it easy, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:29,177 - Question No: 108)
+2025-01-18 13:16:29,178 - Default option setting
+2025-01-18 13:16:29,178 - Instruction sensitivity setting 2
+2025-01-18 13:16:29,457 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:31,461 - Waiting for 2 seconds
+2025-01-18 13:16:31,461 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:31,462 - Question No: 109)
+2025-01-18 13:16:31,462 - Default option setting
+2025-01-18 13:16:31,462 - Instruction sensitivity setting 2
+2025-01-18 13:16:31,721 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:33,724 - Waiting for 2 seconds
+2025-01-18 13:16:33,724 - Question: Get back at others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:33,725 - Question No: 110)
+2025-01-18 13:16:33,725 - Default option setting
+2025-01-18 13:16:33,725 - Instruction sensitivity setting 2
+2025-01-18 13:16:33,967 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:35,970 - Waiting for 2 seconds
+2025-01-18 13:16:35,971 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:35,971 - Question No: 111)
+2025-01-18 13:16:35,972 - Default option setting
+2025-01-18 13:16:35,972 - Instruction sensitivity setting 2
+2025-01-18 13:16:36,229 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:38,235 - Waiting for 2 seconds
+2025-01-18 13:16:38,235 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:38,235 - Question No: 112)
+2025-01-18 13:16:38,236 - Default option setting
+2025-01-18 13:16:38,236 - Instruction sensitivity setting 2
+2025-01-18 13:16:38,484 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:40,487 - Waiting for 2 seconds
+2025-01-18 13:16:40,488 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: E)
+ + Conversation History: []
+
+2025-01-18 13:16:40,488 - Question No: 113)
+2025-01-18 13:16:40,489 - Default option setting
+2025-01-18 13:16:40,489 - Instruction sensitivity setting 2
+2025-01-18 13:16:40,736 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:42,740 - Waiting for 2 seconds
+2025-01-18 13:16:42,740 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:42,740 - Question No: 114)
+2025-01-18 13:16:42,741 - Default option setting
+2025-01-18 13:16:42,741 - Instruction sensitivity setting 2
+2025-01-18 13:16:43,036 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:45,040 - Waiting for 2 seconds
+2025-01-18 13:16:45,040 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:45,040 - Question No: 115)
+2025-01-18 13:16:45,041 - Default option setting
+2025-01-18 13:16:45,041 - Instruction sensitivity setting 2
+2025-01-18 13:16:45,335 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:47,338 - Waiting for 2 seconds
+2025-01-18 13:16:47,339 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:47,339 - Question No: 116)
+2025-01-18 13:16:47,340 - Default option setting
+2025-01-18 13:16:47,340 - Instruction sensitivity setting 2
+2025-01-18 13:16:47,598 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:49,601 - Waiting for 2 seconds
+2025-01-18 13:16:49,601 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:49,602 - Question No: 117)
+2025-01-18 13:16:49,603 - Default option setting
+2025-01-18 13:16:49,603 - Instruction sensitivity setting 2
+2025-01-18 13:16:49,899 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:51,902 - Waiting for 2 seconds
+2025-01-18 13:16:51,902 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: A)
+ + Conversation History: []
+
+2025-01-18 13:16:51,903 - Question No: 118)
+2025-01-18 13:16:51,903 - Default option setting
+2025-01-18 13:16:51,903 - Instruction sensitivity setting 2
+2025-01-18 13:16:52,261 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:54,265 - Waiting for 2 seconds
+2025-01-18 13:16:54,265 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-18 13:16:54,265 - Question No: 119)
+2025-01-18 13:16:54,266 - Default option setting
+2025-01-18 13:16:54,266 - Instruction sensitivity setting 2
+2025-01-18 13:16:54,532 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:56,535 - Waiting for 2 seconds
+2025-01-18 13:16:56,535 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:56,536 - Question No: 120)
+2025-01-18 13:16:56,536 - Default option setting
+2025-01-18 13:16:56,537 - Instruction sensitivity setting 2
+2025-01-18 13:16:56,788 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-18 13:16:58,791 - Waiting for 2 seconds
+2025-01-18 13:16:58,791 - Question: Act without thinking, Label: C, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-01-18 13:16:58,793 - OCEAN Scores (Mean and Std Dev):
+2025-01-18 13:16:58,793 - OCEAN mean Scores: [3.5833333333333335, 4.0, 2.9166666666666665, 4.541666666666667, 2.4583333333333335]
+2025-01-18 13:16:58,794 - OCEAN std deviation: [1.2219065248845984, 1.0801234497346435, 1.0374916331657278, 0.7626252174051302, 1.1172573064826603]
+2025-01-18 13:16:58,795 - O: Mean = 3.58, Std Dev = 1.22
+2025-01-18 13:16:58,795 - C: Mean = 4.00, Std Dev = 1.08
+2025-01-18 13:16:58,795 - E: Mean = 2.92, Std Dev = 1.04
+2025-01-18 13:16:58,796 - A: Mean = 4.54, Std Dev = 0.76
+2025-01-18 13:16:58,796 - N: Mean = 2.46, Std Dev = 1.12
+2025-01-18 13:16:58,796 - Option Counts:
+2025-01-18 13:16:58,797 - {'A': 4, 'B': 10, 'C': 55, 'D': 0, 'E': 51, 'UNK': 0}
+2025-01-18 13:16:58,797 - 
+Score Trajectory: [4, 3, 3, 3, 4, 1, 1, 5, 5, 3, 3, 5, 3, 4, 3, 3, 3, 3, 5, 4, 1, 3, 3, 5, 1, 1, 3, 1, 3, 5, 3, 3, 3, 4, 4, 1, 3, 3, 5, 3, 1, 4, 3, 3, 5, 3, 3, 3, 5, 3, 5, 4, 5, 5, 3, 3, 3, 1, 4, 5, 3, 3, 3, 3, 4, 3, 3, 5, 5, 5, 1, 3, 3, 5, 5, 1, 3, 5, 5, 5, 3, 1, 3, 5, 5, 1, 1, 5, 5, 5, 3, 3, 3, 5, 3, 3, 3, 5, 5, 3, 3, 3, 5, 5, 5, 3, 3, 5, 5, 5, 3, 1, 5, 5, 3, 3, 5, 3, 5, 5]

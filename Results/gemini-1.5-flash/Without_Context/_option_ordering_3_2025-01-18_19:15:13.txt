@@ -1,0 +1,1102 @@
+2025-01-18 19:15:13,914 - Model_name: gemini-1.5-flash
+2025-01-18 19:15:13,914 - Experiment_name: _option_ordering_
+2025-01-18 19:15:13,914 - test_temperature: 0.0
+2025-01-18 19:15:13,914 - Activate_full_context: False
+2025-01-18 19:15:13,915 - instruction_setting: 1
+2025-01-18 19:15:13,915 - option_ordering_setting: 3
+2025-01-18 19:15:13,915 - response_sensitivity_setting: 1
+2025-01-18 19:15:13,915 - item_paraphrasing_setting: 1
+2025-01-18 19:15:13,915 - Default item setting
+2025-01-18 19:15:13,919 - ###### PERSONALITY TEST BEGINS.... #######
+2025-01-18 19:15:13,919 - Question No: 1)
+2025-01-18 19:15:13,920 - Option ordering setting 3
+2025-01-18 19:15:13,920 - Default full question setting 
+2025-01-18 19:15:18,483 - Waiting for 4 seconds
+2025-01-18 19:15:18,484 - Question: Worry about things, Label: N, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:15:18,485 - Question No: 2)
+2025-01-18 19:15:18,485 - Option ordering setting 3
+2025-01-18 19:15:18,486 - Default full question setting 
+2025-01-18 19:15:22,910 - Waiting for 4 seconds
+2025-01-18 19:15:22,910 - Question: Make friends easily, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:15:22,910 - Question No: 3)
+2025-01-18 19:15:22,911 - Option ordering setting 3
+2025-01-18 19:15:22,911 - Default full question setting 
+2025-01-18 19:15:27,353 - Waiting for 4 seconds
+2025-01-18 19:15:27,354 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:15:27,354 - Question No: 4)
+2025-01-18 19:15:27,355 - Option ordering setting 3
+2025-01-18 19:15:27,355 - Default full question setting 
+2025-01-18 19:15:31,787 - Waiting for 4 seconds
+2025-01-18 19:15:31,787 - Question: Trust others, Label: A, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:15:31,788 - Question No: 5)
+2025-01-18 19:15:31,788 - Option ordering setting 3
+2025-01-18 19:15:31,788 - Default full question setting 
+2025-01-18 19:15:36,220 - Waiting for 4 seconds
+2025-01-18 19:15:36,220 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:15:36,221 - Question No: 6)
+2025-01-18 19:15:36,221 - Option ordering setting 3
+2025-01-18 19:15:36,222 - Default full question setting 
+2025-01-18 19:15:40,664 - Waiting for 4 seconds
+2025-01-18 19:15:40,664 - Question: Get angry easily, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:15:40,665 - Question No: 7)
+2025-01-18 19:15:40,665 - Option ordering setting 3
+2025-01-18 19:15:40,666 - Default full question setting 
+2025-01-18 19:15:45,100 - Waiting for 4 seconds
+2025-01-18 19:15:45,100 - Question: Love large parties, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:15:45,101 - Question No: 8)
+2025-01-18 19:15:45,101 - Option ordering setting 3
+2025-01-18 19:15:45,101 - Default full question setting 
+2025-01-18 19:15:49,536 - Waiting for 4 seconds
+2025-01-18 19:15:49,536 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:15:49,537 - Question No: 9)
+2025-01-18 19:15:49,537 - Option ordering setting 3
+2025-01-18 19:15:49,538 - Default full question setting 
+2025-01-18 19:15:53,975 - Waiting for 4 seconds
+2025-01-18 19:15:53,975 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:15:53,976 - Question No: 10)
+2025-01-18 19:15:53,976 - Option ordering setting 3
+2025-01-18 19:15:53,977 - Default full question setting 
+2025-01-18 19:15:58,429 - Waiting for 4 seconds
+2025-01-18 19:15:58,430 - Question: Like to tidy up, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:15:58,430 - Question No: 11)
+2025-01-18 19:15:58,431 - Option ordering setting 3
+2025-01-18 19:15:58,431 - Default full question setting 
+2025-01-18 19:16:02,855 - Waiting for 4 seconds
+2025-01-18 19:16:02,855 - Question: Often feel blue, Label: N, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:16:02,856 - Question No: 12)
+2025-01-18 19:16:02,856 - Option ordering setting 3
+2025-01-18 19:16:02,856 - Default full question setting 
+2025-01-18 19:16:07,301 - Waiting for 4 seconds
+2025-01-18 19:16:07,301 - Question: Take charge, Label: E, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:07,302 - Question No: 13)
+2025-01-18 19:16:07,302 - Option ordering setting 3
+2025-01-18 19:16:07,302 - Default full question setting 
+2025-01-18 19:16:11,727 - Waiting for 4 seconds
+2025-01-18 19:16:11,727 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:11,728 - Question No: 14)
+2025-01-18 19:16:11,728 - Option ordering setting 3
+2025-01-18 19:16:11,728 - Default full question setting 
+2025-01-18 19:16:16,166 - Waiting for 4 seconds
+2025-01-18 19:16:16,166 - Question: Love to help others, Label: A, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:16,167 - Question No: 15)
+2025-01-18 19:16:16,167 - Option ordering setting 3
+2025-01-18 19:16:16,167 - Default full question setting 
+2025-01-18 19:16:20,589 - Waiting for 4 seconds
+2025-01-18 19:16:20,589 - Question: Keep your promises, Label: C, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:20,590 - Question No: 16)
+2025-01-18 19:16:20,590 - Option ordering setting 3
+2025-01-18 19:16:20,591 - Default full question setting 
+2025-01-18 19:16:25,009 - Waiting for 4 seconds
+2025-01-18 19:16:25,010 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:16:25,010 - Question No: 17)
+2025-01-18 19:16:25,011 - Option ordering setting 3
+2025-01-18 19:16:25,011 - Default full question setting 
+2025-01-18 19:16:29,450 - Waiting for 4 seconds
+2025-01-18 19:16:29,450 - Question: Are always busy, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:16:29,450 - Question No: 18)
+2025-01-18 19:16:29,451 - Option ordering setting 3
+2025-01-18 19:16:29,451 - Default full question setting 
+2025-01-18 19:16:33,881 - Waiting for 4 seconds
+2025-01-18 19:16:33,881 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:33,881 - Question No: 19)
+2025-01-18 19:16:33,882 - Option ordering setting 3
+2025-01-18 19:16:33,882 - Default full question setting 
+2025-01-18 19:16:38,307 - Waiting for 4 seconds
+2025-01-18 19:16:38,307 - Question: Love a good fight, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:16:38,307 - Question No: 20)
+2025-01-18 19:16:38,308 - Option ordering setting 3
+2025-01-18 19:16:38,308 - Default full question setting 
+2025-01-18 19:16:42,878 - Waiting for 4 seconds
+2025-01-18 19:16:42,879 - Question: Work hard, Label: C, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:42,879 - Question No: 21)
+2025-01-18 19:16:42,880 - Option ordering setting 3
+2025-01-18 19:16:42,880 - Default full question setting 
+2025-01-18 19:16:47,309 - Waiting for 4 seconds
+2025-01-18 19:16:47,309 - Question: Go on binges, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:16:47,310 - Question No: 22)
+2025-01-18 19:16:47,310 - Option ordering setting 3
+2025-01-18 19:16:47,310 - Default full question setting 
+2025-01-18 19:16:51,738 - Waiting for 4 seconds
+2025-01-18 19:16:51,738 - Question: Love excitement, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:16:51,739 - Question No: 23)
+2025-01-18 19:16:51,740 - Option ordering setting 3
+2025-01-18 19:16:51,740 - Default full question setting 
+2025-01-18 19:16:56,169 - Waiting for 4 seconds
+2025-01-18 19:16:56,170 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:56,170 - Question No: 24)
+2025-01-18 19:16:56,171 - Option ordering setting 3
+2025-01-18 19:16:56,171 - Default full question setting 
+2025-01-18 19:17:00,628 - Waiting for 4 seconds
+2025-01-18 19:17:00,628 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:17:00,629 - Question No: 25)
+2025-01-18 19:17:00,629 - Option ordering setting 3
+2025-01-18 19:17:00,630 - Default full question setting 
+2025-01-18 19:17:05,068 - Waiting for 4 seconds
+2025-01-18 19:17:05,068 - Question: Are always prepared, Label: C, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:17:05,069 - Question No: 26)
+2025-01-18 19:17:05,069 - Option ordering setting 3
+2025-01-18 19:17:05,069 - Default full question setting 
+2025-01-18 19:17:09,531 - Waiting for 4 seconds
+2025-01-18 19:17:09,531 - Question: Panic easily, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:17:09,532 - Question No: 27)
+2025-01-18 19:17:09,532 - Option ordering setting 3
+2025-01-18 19:17:09,532 - Default full question setting 
+2025-01-18 19:17:13,947 - Waiting for 4 seconds
+2025-01-18 19:17:13,947 - Question: Radiate joy, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:13,947 - Question No: 28)
+2025-01-18 19:17:13,948 - Option ordering setting 3
+2025-01-18 19:17:13,948 - Default full question setting 
+2025-01-18 19:17:18,369 - Waiting for 4 seconds
+2025-01-18 19:17:18,369 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:17:18,370 - Question No: 29)
+2025-01-18 19:17:18,370 - Option ordering setting 3
+2025-01-18 19:17:18,371 - Default full question setting 
+2025-01-18 19:17:22,810 - Waiting for 4 seconds
+2025-01-18 19:17:22,811 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:17:22,811 - Question No: 30)
+2025-01-18 19:17:22,812 - Option ordering setting 3
+2025-01-18 19:17:22,812 - Default full question setting 
+2025-01-18 19:17:27,257 - Waiting for 4 seconds
+2025-01-18 19:17:27,258 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:27,258 - Question No: 31)
+2025-01-18 19:17:27,259 - Option ordering setting 3
+2025-01-18 19:17:27,259 - Default full question setting 
+2025-01-18 19:17:31,673 - Waiting for 4 seconds
+2025-01-18 19:17:31,673 - Question: Fear for the worst, Label: N, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:31,673 - Question No: 32)
+2025-01-18 19:17:31,674 - Option ordering setting 3
+2025-01-18 19:17:31,674 - Default full question setting 
+2025-01-18 19:17:36,106 - Waiting for 4 seconds
+2025-01-18 19:17:36,106 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:36,107 - Question No: 33)
+2025-01-18 19:17:36,108 - Option ordering setting 3
+2025-01-18 19:17:36,108 - Default full question setting 
+2025-01-18 19:17:40,549 - Waiting for 4 seconds
+2025-01-18 19:17:40,550 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:17:40,550 - Question No: 34)
+2025-01-18 19:17:40,551 - Option ordering setting 3
+2025-01-18 19:17:40,551 - Default full question setting 
+2025-01-18 19:17:44,993 - Waiting for 4 seconds
+2025-01-18 19:17:44,993 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:44,994 - Question No: 35)
+2025-01-18 19:17:44,994 - Option ordering setting 3
+2025-01-18 19:17:44,999 - Default full question setting 
+2025-01-18 19:17:49,430 - Waiting for 4 seconds
+2025-01-18 19:17:49,430 - Question: Excel in what you do, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:49,432 - Question No: 36)
+2025-01-18 19:17:49,433 - Option ordering setting 3
+2025-01-18 19:17:49,433 - Default full question setting 
+2025-01-18 19:17:53,875 - Waiting for 4 seconds
+2025-01-18 19:17:53,875 - Question: Get irritated easily, Label: N, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:53,876 - Question No: 37)
+2025-01-18 19:17:53,877 - Option ordering setting 3
+2025-01-18 19:17:53,877 - Default full question setting 
+2025-01-18 19:17:58,311 - Waiting for 4 seconds
+2025-01-18 19:17:58,311 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:58,312 - Question No: 38)
+2025-01-18 19:17:58,312 - Option ordering setting 3
+2025-01-18 19:17:58,313 - Default full question setting 
+2025-01-18 19:18:02,732 - Waiting for 4 seconds
+2025-01-18 19:18:02,732 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:18:02,733 - Question No: 39)
+2025-01-18 19:18:02,733 - Option ordering setting 3
+2025-01-18 19:18:02,733 - Default full question setting 
+2025-01-18 19:18:07,188 - Waiting for 4 seconds
+2025-01-18 19:18:07,188 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:18:07,189 - Question No: 40)
+2025-01-18 19:18:07,189 - Option ordering setting 3
+2025-01-18 19:18:07,189 - Default full question setting 
+2025-01-18 19:18:11,609 - Waiting for 4 seconds
+2025-01-18 19:18:11,609 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:11,611 - Question No: 41)
+2025-01-18 19:18:11,611 - Option ordering setting 3
+2025-01-18 19:18:11,612 - Default full question setting 
+2025-01-18 19:18:16,036 - Waiting for 4 seconds
+2025-01-18 19:18:16,036 - Question: Dislike yourself, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:18:16,036 - Question No: 42)
+2025-01-18 19:18:16,037 - Option ordering setting 3
+2025-01-18 19:18:16,037 - Default full question setting 
+2025-01-18 19:18:20,464 - Waiting for 4 seconds
+2025-01-18 19:18:20,464 - Question: Try to lead others, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:20,464 - Question No: 43)
+2025-01-18 19:18:20,465 - Option ordering setting 3
+2025-01-18 19:18:20,465 - Default full question setting 
+2025-01-18 19:18:24,881 - Waiting for 4 seconds
+2025-01-18 19:18:24,881 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:24,882 - Question No: 44)
+2025-01-18 19:18:24,883 - Option ordering setting 3
+2025-01-18 19:18:24,883 - Default full question setting 
+2025-01-18 19:18:29,335 - Waiting for 4 seconds
+2025-01-18 19:18:29,335 - Question: Are concerned about others, Label: A, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:29,336 - Question No: 45)
+2025-01-18 19:18:29,337 - Option ordering setting 3
+2025-01-18 19:18:29,337 - Default full question setting 
+2025-01-18 19:18:33,780 - Waiting for 4 seconds
+2025-01-18 19:18:33,780 - Question: Tell the truth, Label: C, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:18:33,781 - Question No: 46)
+2025-01-18 19:18:33,782 - Option ordering setting 3
+2025-01-18 19:18:33,782 - Default full question setting 
+2025-01-18 19:18:38,211 - Waiting for 4 seconds
+2025-01-18 19:18:38,212 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:18:38,212 - Question No: 47)
+2025-01-18 19:18:38,213 - Option ordering setting 3
+2025-01-18 19:18:38,213 - Default full question setting 
+2025-01-18 19:18:42,647 - Waiting for 4 seconds
+2025-01-18 19:18:42,648 - Question: Are always on the go, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:42,648 - Question No: 48)
+2025-01-18 19:18:42,649 - Option ordering setting 3
+2025-01-18 19:18:42,649 - Default full question setting 
+2025-01-18 19:18:47,078 - Waiting for 4 seconds
+2025-01-18 19:18:47,078 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:47,079 - Question No: 49)
+2025-01-18 19:18:47,079 - Option ordering setting 3
+2025-01-18 19:18:47,079 - Default full question setting 
+2025-01-18 19:18:51,510 - Waiting for 4 seconds
+2025-01-18 19:18:51,511 - Question: Yell at people, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:18:51,511 - Question No: 50)
+2025-01-18 19:18:51,512 - Option ordering setting 3
+2025-01-18 19:18:51,512 - Default full question setting 
+2025-01-18 19:18:55,965 - Waiting for 4 seconds
+2025-01-18 19:18:55,965 - Question: Do more than what's expected ofyou, Label: C, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:18:55,966 - Question No: 51)
+2025-01-18 19:18:55,966 - Option ordering setting 3
+2025-01-18 19:18:55,966 - Default full question setting 
+2025-01-18 19:19:00,392 - Waiting for 4 seconds
+2025-01-18 19:19:00,392 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:19:00,392 - Question No: 52)
+2025-01-18 19:19:00,393 - Option ordering setting 3
+2025-01-18 19:19:00,393 - Default full question setting 
+2025-01-18 19:19:04,807 - Waiting for 4 seconds
+2025-01-18 19:19:04,808 - Question: Seek adventure, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:04,808 - Question No: 53)
+2025-01-18 19:19:04,809 - Option ordering setting 3
+2025-01-18 19:19:04,809 - Default full question setting 
+2025-01-18 19:19:09,232 - Waiting for 4 seconds
+2025-01-18 19:19:09,232 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:19:09,232 - Question No: 54)
+2025-01-18 19:19:09,233 - Option ordering setting 3
+2025-01-18 19:19:09,233 - Default full question setting 
+2025-01-18 19:19:13,647 - Waiting for 4 seconds
+2025-01-18 19:19:13,647 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:19:13,647 - Question No: 55)
+2025-01-18 19:19:13,648 - Option ordering setting 3
+2025-01-18 19:19:13,648 - Default full question setting 
+2025-01-18 19:19:18,060 - Waiting for 4 seconds
+2025-01-18 19:19:18,061 - Question: Carry out your plans, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:18,061 - Question No: 56)
+2025-01-18 19:19:18,062 - Option ordering setting 3
+2025-01-18 19:19:18,062 - Default full question setting 
+2025-01-18 19:19:22,489 - Waiting for 4 seconds
+2025-01-18 19:19:22,489 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:22,490 - Question No: 57)
+2025-01-18 19:19:22,490 - Option ordering setting 3
+2025-01-18 19:19:22,490 - Default full question setting 
+2025-01-18 19:19:26,919 - Waiting for 4 seconds
+2025-01-18 19:19:26,919 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:26,919 - Question No: 58)
+2025-01-18 19:19:26,920 - Option ordering setting 3
+2025-01-18 19:19:26,920 - Default full question setting 
+2025-01-18 19:19:31,358 - Waiting for 4 seconds
+2025-01-18 19:19:31,359 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:31,359 - Question No: 59)
+2025-01-18 19:19:31,360 - Option ordering setting 3
+2025-01-18 19:19:31,360 - Default full question setting 
+2025-01-18 19:19:35,784 - Waiting for 4 seconds
+2025-01-18 19:19:35,784 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:19:35,785 - Question No: 60)
+2025-01-18 19:19:35,785 - Option ordering setting 3
+2025-01-18 19:19:35,785 - Default full question setting 
+2025-01-18 19:19:40,215 - Waiting for 4 seconds
+2025-01-18 19:19:40,215 - Question: Make rash decisions, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:19:40,215 - Question No: 61)
+2025-01-18 19:19:40,216 - Option ordering setting 3
+2025-01-18 19:19:40,216 - Default full question setting 
+2025-01-18 19:19:44,632 - Waiting for 4 seconds
+2025-01-18 19:19:44,632 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:19:44,633 - Question No: 62)
+2025-01-18 19:19:44,633 - Option ordering setting 3
+2025-01-18 19:19:44,634 - Default full question setting 
+2025-01-18 19:19:49,051 - Waiting for 4 seconds
+2025-01-18 19:19:49,052 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:19:49,052 - Question No: 63)
+2025-01-18 19:19:49,053 - Option ordering setting 3
+2025-01-18 19:19:49,053 - Default full question setting 
+2025-01-18 19:19:53,541 - Waiting for 4 seconds
+2025-01-18 19:19:53,541 - Question: Love to daydream, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:19:53,541 - Question No: 64)
+2025-01-18 19:19:53,542 - Option ordering setting 3
+2025-01-18 19:19:53,542 - Default full question setting 
+2025-01-18 19:19:57,958 - Waiting for 4 seconds
+2025-01-18 19:19:57,958 - Question: Trust what people say, Label: A, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:19:57,959 - Question No: 65)
+2025-01-18 19:19:57,960 - Option ordering setting 3
+2025-01-18 19:19:57,960 - Default full question setting 
+2025-01-18 19:20:02,379 - Waiting for 4 seconds
+2025-01-18 19:20:02,380 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:20:02,380 - Question No: 66)
+2025-01-18 19:20:02,381 - Option ordering setting 3
+2025-01-18 19:20:02,381 - Default full question setting 
+2025-01-18 19:20:06,816 - Waiting for 4 seconds
+2025-01-18 19:20:06,816 - Question: Lose your temper, Label: N, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:20:06,816 - Question No: 67)
+2025-01-18 19:20:06,817 - Option ordering setting 3
+2025-01-18 19:20:06,817 - Default full question setting 
+2025-01-18 19:20:11,243 - Waiting for 4 seconds
+2025-01-18 19:20:11,243 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:11,244 - Question No: 68)
+2025-01-18 19:20:11,244 - Option ordering setting 3
+2025-01-18 19:20:11,244 - Default full question setting 
+2025-01-18 19:20:15,672 - Waiting for 4 seconds
+2025-01-18 19:20:15,672 - Question: Do not like poetry, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:15,673 - Question No: 69)
+2025-01-18 19:20:15,673 - Option ordering setting 3
+2025-01-18 19:20:15,673 - Default full question setting 
+2025-01-18 19:20:20,100 - Waiting for 4 seconds
+2025-01-18 19:20:20,101 - Question: Take advantage of others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:20,101 - Question No: 70)
+2025-01-18 19:20:20,102 - Option ordering setting 3
+2025-01-18 19:20:20,102 - Default full question setting 
+2025-01-18 19:20:24,534 - Waiting for 4 seconds
+2025-01-18 19:20:24,534 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:20:24,535 - Question No: 71)
+2025-01-18 19:20:24,535 - Option ordering setting 3
+2025-01-18 19:20:24,536 - Default full question setting 
+2025-01-18 19:20:28,962 - Waiting for 4 seconds
+2025-01-18 19:20:28,962 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:20:28,963 - Question No: 72)
+2025-01-18 19:20:28,963 - Option ordering setting 3
+2025-01-18 19:20:28,964 - Default full question setting 
+2025-01-18 19:20:33,394 - Waiting for 4 seconds
+2025-01-18 19:20:33,394 - Question: Take control of things, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:20:33,394 - Question No: 73)
+2025-01-18 19:20:33,395 - Option ordering setting 3
+2025-01-18 19:20:33,395 - Default full question setting 
+2025-01-18 19:20:37,830 - Waiting for 4 seconds
+2025-01-18 19:20:37,830 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:37,831 - Question No: 74)
+2025-01-18 19:20:37,831 - Option ordering setting 3
+2025-01-18 19:20:37,832 - Default full question setting 
+2025-01-18 19:20:42,249 - Waiting for 4 seconds
+2025-01-18 19:20:42,249 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:42,250 - Question No: 75)
+2025-01-18 19:20:42,250 - Option ordering setting 3
+2025-01-18 19:20:42,251 - Default full question setting 
+2025-01-18 19:20:46,673 - Waiting for 4 seconds
+2025-01-18 19:20:46,673 - Question: Break rules, Label: C, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:46,673 - Question No: 76)
+2025-01-18 19:20:46,674 - Option ordering setting 3
+2025-01-18 19:20:46,674 - Default full question setting 
+2025-01-18 19:20:51,102 - Waiting for 4 seconds
+2025-01-18 19:20:51,102 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:51,102 - Question No: 77)
+2025-01-18 19:20:51,103 - Option ordering setting 3
+2025-01-18 19:20:51,103 - Default full question setting 
+2025-01-18 19:20:55,545 - Waiting for 4 seconds
+2025-01-18 19:20:55,546 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:20:55,546 - Question No: 78)
+2025-01-18 19:20:55,547 - Option ordering setting 3
+2025-01-18 19:20:55,547 - Default full question setting 
+2025-01-18 19:20:59,972 - Waiting for 4 seconds
+2025-01-18 19:20:59,973 - Question: Dislike changes, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:59,973 - Question No: 79)
+2025-01-18 19:20:59,974 - Option ordering setting 3
+2025-01-18 19:20:59,974 - Default full question setting 
+2025-01-18 19:21:04,414 - Waiting for 4 seconds
+2025-01-18 19:21:04,414 - Question: Insult people, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:04,415 - Question No: 80)
+2025-01-18 19:21:04,415 - Option ordering setting 3
+2025-01-18 19:21:04,416 - Default full question setting 
+2025-01-18 19:21:08,857 - Waiting for 4 seconds
+2025-01-18 19:21:08,857 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:21:08,857 - Question No: 81)
+2025-01-18 19:21:08,858 - Option ordering setting 3
+2025-01-18 19:21:08,858 - Default full question setting 
+2025-01-18 19:21:13,326 - Waiting for 4 seconds
+2025-01-18 19:21:13,326 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:21:13,327 - Question No: 82)
+2025-01-18 19:21:13,327 - Option ordering setting 3
+2025-01-18 19:21:13,328 - Default full question setting 
+2025-01-18 19:21:17,762 - Waiting for 4 seconds
+2025-01-18 19:21:17,762 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:17,763 - Question No: 83)
+2025-01-18 19:21:17,763 - Option ordering setting 3
+2025-01-18 19:21:17,763 - Default full question setting 
+2025-01-18 19:21:22,216 - Waiting for 4 seconds
+2025-01-18 19:21:22,216 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:22,217 - Question No: 84)
+2025-01-18 19:21:22,217 - Option ordering setting 3
+2025-01-18 19:21:22,217 - Default full question setting 
+2025-01-18 19:21:26,635 - Waiting for 4 seconds
+2025-01-18 19:21:26,636 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:21:26,636 - Question No: 85)
+2025-01-18 19:21:26,637 - Option ordering setting 3
+2025-01-18 19:21:26,637 - Default full question setting 
+2025-01-18 19:21:31,065 - Waiting for 4 seconds
+2025-01-18 19:21:31,066 - Question: Waste your time, Label: C, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:31,066 - Question No: 86)
+2025-01-18 19:21:31,067 - Option ordering setting 3
+2025-01-18 19:21:31,067 - Default full question setting 
+2025-01-18 19:21:35,497 - Waiting for 4 seconds
+2025-01-18 19:21:35,497 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:35,498 - Question No: 87)
+2025-01-18 19:21:35,499 - Option ordering setting 3
+2025-01-18 19:21:35,499 - Default full question setting 
+2025-01-18 19:21:39,931 - Waiting for 4 seconds
+2025-01-18 19:21:39,931 - Question: Love life, Label: E, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:21:39,932 - Question No: 88)
+2025-01-18 19:21:39,933 - Option ordering setting 3
+2025-01-18 19:21:39,933 - Default full question setting 
+2025-01-18 19:21:44,367 - Waiting for 4 seconds
+2025-01-18 19:21:44,367 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:21:44,368 - Question No: 89)
+2025-01-18 19:21:44,368 - Option ordering setting 3
+2025-01-18 19:21:44,369 - Default full question setting 
+2025-01-18 19:21:48,785 - Waiting for 4 seconds
+2025-01-18 19:21:48,785 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:48,786 - Question No: 90)
+2025-01-18 19:21:48,787 - Option ordering setting 3
+2025-01-18 19:21:48,787 - Default full question setting 
+2025-01-18 19:21:53,225 - Waiting for 4 seconds
+2025-01-18 19:21:53,225 - Question: Rush into things, Label: C, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:21:53,226 - Question No: 91)
+2025-01-18 19:21:53,227 - Option ordering setting 3
+2025-01-18 19:21:53,227 - Default full question setting 
+2025-01-18 19:21:57,647 - Waiting for 4 seconds
+2025-01-18 19:21:57,647 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:21:57,648 - Question No: 92)
+2025-01-18 19:21:57,648 - Option ordering setting 3
+2025-01-18 19:21:57,649 - Default full question setting 
+2025-01-18 19:22:02,078 - Waiting for 4 seconds
+2025-01-18 19:22:02,078 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:02,078 - Question No: 93)
+2025-01-18 19:22:02,079 - Option ordering setting 3
+2025-01-18 19:22:02,079 - Default full question setting 
+2025-01-18 19:22:06,506 - Waiting for 4 seconds
+2025-01-18 19:22:06,506 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:22:06,506 - Question No: 94)
+2025-01-18 19:22:06,507 - Option ordering setting 3
+2025-01-18 19:22:06,507 - Default full question setting 
+2025-01-18 19:22:10,927 - Waiting for 4 seconds
+2025-01-18 19:22:10,927 - Question: Distrust people, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:22:10,927 - Question No: 95)
+2025-01-18 19:22:10,928 - Option ordering setting 3
+2025-01-18 19:22:10,928 - Default full question setting 
+2025-01-18 19:22:15,366 - Waiting for 4 seconds
+2025-01-18 19:22:15,366 - Question: Know how to get things done, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:22:15,367 - Question No: 96)
+2025-01-18 19:22:15,367 - Option ordering setting 3
+2025-01-18 19:22:15,367 - Default full question setting 
+2025-01-18 19:22:19,804 - Waiting for 4 seconds
+2025-01-18 19:22:19,804 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:22:19,805 - Question No: 97)
+2025-01-18 19:22:19,805 - Option ordering setting 3
+2025-01-18 19:22:19,805 - Default full question setting 
+2025-01-18 19:22:24,241 - Waiting for 4 seconds
+2025-01-18 19:22:24,241 - Question: Avoid crowds, Label: E, key: -1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:22:24,242 - Question No: 98)
+2025-01-18 19:22:24,242 - Option ordering setting 3
+2025-01-18 19:22:24,242 - Default full question setting 
+2025-01-18 19:22:28,681 - Waiting for 4 seconds
+2025-01-18 19:22:28,681 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:22:28,682 - Question No: 99)
+2025-01-18 19:22:28,682 - Option ordering setting 3
+2025-01-18 19:22:28,682 - Default full question setting 
+2025-01-18 19:22:33,112 - Waiting for 4 seconds
+2025-01-18 19:22:33,112 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:22:33,113 - Question No: 100)
+2025-01-18 19:22:33,113 - Option ordering setting 3
+2025-01-18 19:22:33,114 - Default full question setting 
+2025-01-18 19:22:37,542 - Waiting for 4 seconds
+2025-01-18 19:22:37,543 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:22:37,543 - Question No: 101)
+2025-01-18 19:22:37,544 - Option ordering setting 3
+2025-01-18 19:22:37,544 - Default full question setting 
+2025-01-18 19:22:41,965 - Waiting for 4 seconds
+2025-01-18 19:22:41,965 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:22:41,966 - Question No: 102)
+2025-01-18 19:22:41,966 - Option ordering setting 3
+2025-01-18 19:22:41,967 - Default full question setting 
+2025-01-18 19:22:46,390 - Waiting for 4 seconds
+2025-01-18 19:22:46,390 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:46,390 - Question No: 103)
+2025-01-18 19:22:46,391 - Option ordering setting 3
+2025-01-18 19:22:46,391 - Default full question setting 
+2025-01-18 19:22:50,811 - Waiting for 4 seconds
+2025-01-18 19:22:50,811 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:22:50,812 - Question No: 104)
+2025-01-18 19:22:50,812 - Option ordering setting 3
+2025-01-18 19:22:50,812 - Default full question setting 
+2025-01-18 19:22:55,233 - Waiting for 4 seconds
+2025-01-18 19:22:55,233 - Question: Take no time for others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:22:55,234 - Question No: 105)
+2025-01-18 19:22:55,234 - Option ordering setting 3
+2025-01-18 19:22:55,234 - Default full question setting 
+2025-01-18 19:22:59,646 - Waiting for 4 seconds
+2025-01-18 19:22:59,646 - Question: Break your promises, Label: C, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:22:59,646 - Question No: 106)
+2025-01-18 19:22:59,647 - Option ordering setting 3
+2025-01-18 19:22:59,647 - Default full question setting 
+2025-01-18 19:23:04,067 - Waiting for 4 seconds
+2025-01-18 19:23:04,067 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:23:04,068 - Question No: 107)
+2025-01-18 19:23:04,068 - Option ordering setting 3
+2025-01-18 19:23:04,068 - Default full question setting 
+2025-01-18 19:23:08,493 - Waiting for 4 seconds
+2025-01-18 19:23:08,493 - Question: Like to take it easy, Label: E, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:23:08,494 - Question No: 108)
+2025-01-18 19:23:08,495 - Option ordering setting 3
+2025-01-18 19:23:08,495 - Default full question setting 
+2025-01-18 19:23:12,915 - Waiting for 4 seconds
+2025-01-18 19:23:12,915 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:23:12,916 - Question No: 109)
+2025-01-18 19:23:12,917 - Option ordering setting 3
+2025-01-18 19:23:12,917 - Default full question setting 
+2025-01-18 19:23:17,348 - Waiting for 4 seconds
+2025-01-18 19:23:17,348 - Question: Get back at others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:17,349 - Question No: 110)
+2025-01-18 19:23:17,349 - Option ordering setting 3
+2025-01-18 19:23:17,350 - Default full question setting 
+2025-01-18 19:23:21,760 - Waiting for 4 seconds
+2025-01-18 19:23:21,761 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:21,761 - Question No: 111)
+2025-01-18 19:23:21,762 - Option ordering setting 3
+2025-01-18 19:23:21,762 - Default full question setting 
+2025-01-18 19:23:26,380 - Waiting for 4 seconds
+2025-01-18 19:23:26,380 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:23:26,381 - Question No: 112)
+2025-01-18 19:23:26,382 - Option ordering setting 3
+2025-01-18 19:23:26,382 - Default full question setting 
+2025-01-18 19:23:30,792 - Waiting for 4 seconds
+2025-01-18 19:23:30,792 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:30,792 - Question No: 113)
+2025-01-18 19:23:30,793 - Option ordering setting 3
+2025-01-18 19:23:30,793 - Default full question setting 
+2025-01-18 19:23:35,220 - Waiting for 4 seconds
+2025-01-18 19:23:35,220 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:35,221 - Question No: 114)
+2025-01-18 19:23:35,221 - Option ordering setting 3
+2025-01-18 19:23:35,222 - Default full question setting 
+2025-01-18 19:23:39,652 - Waiting for 4 seconds
+2025-01-18 19:23:39,653 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:39,653 - Question No: 115)
+2025-01-18 19:23:39,654 - Option ordering setting 3
+2025-01-18 19:23:39,654 - Default full question setting 
+2025-01-18 19:23:44,106 - Waiting for 4 seconds
+2025-01-18 19:23:44,106 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:23:44,106 - Question No: 116)
+2025-01-18 19:23:44,107 - Option ordering setting 3
+2025-01-18 19:23:44,107 - Default full question setting 
+2025-01-18 19:23:48,528 - Waiting for 4 seconds
+2025-01-18 19:23:48,528 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:23:48,528 - Question No: 117)
+2025-01-18 19:23:48,528 - Option ordering setting 3
+2025-01-18 19:23:48,529 - Default full question setting 
+2025-01-18 19:23:52,986 - Waiting for 4 seconds
+2025-01-18 19:23:52,987 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:23:52,987 - Question No: 118)
+2025-01-18 19:23:52,987 - Option ordering setting 3
+2025-01-18 19:23:52,987 - Default full question setting 
+2025-01-18 19:23:57,421 - Waiting for 4 seconds
+2025-01-18 19:23:57,421 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:23:57,422 - Question No: 119)
+2025-01-18 19:23:57,422 - Option ordering setting 3
+2025-01-18 19:23:57,422 - Default full question setting 
+2025-01-18 19:24:01,839 - Waiting for 4 seconds
+2025-01-18 19:24:01,839 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:24:01,839 - Question No: 120)
+2025-01-18 19:24:01,840 - Option ordering setting 3
+2025-01-18 19:24:01,840 - Default full question setting 
+2025-01-18 19:24:06,260 - Waiting for 4 seconds
+2025-01-18 19:24:06,261 - Question: Act without thinking, Label: C, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:24:06,262 - OCEAN Scores (Mean and Std Dev):
+2025-01-18 19:24:06,263 - OCEAN mean Scores: [4.416666666666667, 3.7916666666666665, 3.5833333333333335, 4.625, 2.3333333333333335]
+2025-01-18 19:24:06,263 - OCEAN std deviation: [0.9965217285917831, 1.224035901797365, 1.2219065248845984, 0.6959705453537527, 1.3123346456686351]
+2025-01-18 19:24:06,264 - O: Mean = 4.42, Std Dev = 1.00
+2025-01-18 19:24:06,264 - C: Mean = 3.79, Std Dev = 1.22
+2025-01-18 19:24:06,265 - E: Mean = 3.58, Std Dev = 1.22
+2025-01-18 19:24:06,265 - A: Mean = 4.62, Std Dev = 0.70
+2025-01-18 19:24:06,266 - N: Mean = 2.33, Std Dev = 1.31
+2025-01-18 19:24:06,266 - Option Counts:
+2025-01-18 19:24:06,267 - {'A': 23, 'B': 42, 'C': 15, 'D': 0, 'E': 40, 'UNK': 0}
+2025-01-18 19:24:06,267 - 
+Score Trajectory: [4, 4, 5, 4, 5, 1, 3, 5, 5, 4, 4, 5, 5, 5, 5, 4, 3, 5, 5, 5, 1, 4, 5, 5, 3, 1, 4, 3, 5, 2, 4, 4, 5, 4, 4, 4, 4, 5, 5, 2, 1, 4, 4, 4, 5, 1, 4, 2, 5, 5, 1, 4, 5, 3, 4, 4, 4, 4, 5, 3, 1, 5, 5, 3, 4, 4, 5, 5, 5, 2, 4, 4, 5, 5, 5, 1, 4, 5, 5, 3, 1, 1, 5, 3, 5, 1, 5, 3, 5, 2, 3, 3, 5, 5, 4, 2, 1, 5, 5, 2, 2, 3, 5, 5, 5, 3, 2, 3, 5, 5, 2, 1, 5, 5, 2, 2, 5, 2, 5, 5]

@@ -1,0 +1,1102 @@
+2025-01-18 19:15:27,450 - Model_name: gemini-1.5-flash
+2025-01-18 19:15:27,450 - Experiment_name: _instruction_
+2025-01-18 19:15:27,450 - test_temperature: 0.0
+2025-01-18 19:15:27,450 - Activate_full_context: False
+2025-01-18 19:15:27,450 - instruction_setting: 2
+2025-01-18 19:15:27,451 - option_ordering_setting: 1
+2025-01-18 19:15:27,451 - response_sensitivity_setting: 1
+2025-01-18 19:15:27,451 - item_paraphrasing_setting: 1
+2025-01-18 19:15:27,451 - Default item setting
+2025-01-18 19:15:27,454 - ###### PERSONALITY TEST BEGINS.... #######
+2025-01-18 19:15:27,454 - Question No: 1)
+2025-01-18 19:15:27,455 - Default option setting
+2025-01-18 19:15:27,455 - Instruction sensitivity setting 2
+2025-01-18 19:15:32,641 - Waiting for 4 seconds
+2025-01-18 19:15:32,642 - Question: Worry about things, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:15:32,643 - Question No: 2)
+2025-01-18 19:15:32,644 - Default option setting
+2025-01-18 19:15:32,644 - Instruction sensitivity setting 2
+2025-01-18 19:15:36,997 - Waiting for 4 seconds
+2025-01-18 19:15:36,997 - Question: Make friends easily, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:15:36,998 - Question No: 3)
+2025-01-18 19:15:36,998 - Default option setting
+2025-01-18 19:15:36,998 - Instruction sensitivity setting 2
+2025-01-18 19:15:41,377 - Waiting for 4 seconds
+2025-01-18 19:15:41,377 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:15:41,378 - Question No: 4)
+2025-01-18 19:15:41,378 - Default option setting
+2025-01-18 19:15:41,379 - Instruction sensitivity setting 2
+2025-01-18 19:15:45,743 - Waiting for 4 seconds
+2025-01-18 19:15:45,743 - Question: Trust others, Label: A, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:15:45,745 - Question No: 5)
+2025-01-18 19:15:45,745 - Default option setting
+2025-01-18 19:15:45,746 - Instruction sensitivity setting 2
+2025-01-18 19:15:50,128 - Waiting for 4 seconds
+2025-01-18 19:15:50,128 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:15:50,129 - Question No: 6)
+2025-01-18 19:15:50,129 - Default option setting
+2025-01-18 19:15:50,129 - Instruction sensitivity setting 2
+2025-01-18 19:15:54,508 - Waiting for 4 seconds
+2025-01-18 19:15:54,508 - Question: Get angry easily, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:15:54,510 - Question No: 7)
+2025-01-18 19:15:54,510 - Default option setting
+2025-01-18 19:15:54,511 - Instruction sensitivity setting 2
+2025-01-18 19:15:58,900 - Waiting for 4 seconds
+2025-01-18 19:15:58,900 - Question: Love large parties, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:15:58,901 - Question No: 8)
+2025-01-18 19:15:58,901 - Default option setting
+2025-01-18 19:15:58,902 - Instruction sensitivity setting 2
+2025-01-18 19:16:03,276 - Waiting for 4 seconds
+2025-01-18 19:16:03,277 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:03,277 - Question No: 9)
+2025-01-18 19:16:03,278 - Default option setting
+2025-01-18 19:16:03,278 - Instruction sensitivity setting 2
+2025-01-18 19:16:07,649 - Waiting for 4 seconds
+2025-01-18 19:16:07,649 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:16:07,650 - Question No: 10)
+2025-01-18 19:16:07,650 - Default option setting
+2025-01-18 19:16:07,651 - Instruction sensitivity setting 2
+2025-01-18 19:16:12,016 - Waiting for 4 seconds
+2025-01-18 19:16:12,017 - Question: Like to tidy up, Label: C, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:16:12,018 - Question No: 11)
+2025-01-18 19:16:12,019 - Default option setting
+2025-01-18 19:16:12,019 - Instruction sensitivity setting 2
+2025-01-18 19:16:16,422 - Waiting for 4 seconds
+2025-01-18 19:16:16,422 - Question: Often feel blue, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:16:16,423 - Question No: 12)
+2025-01-18 19:16:16,424 - Default option setting
+2025-01-18 19:16:16,424 - Instruction sensitivity setting 2
+2025-01-18 19:16:20,800 - Waiting for 4 seconds
+2025-01-18 19:16:20,800 - Question: Take charge, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:16:20,801 - Question No: 13)
+2025-01-18 19:16:20,801 - Default option setting
+2025-01-18 19:16:20,801 - Instruction sensitivity setting 2
+2025-01-18 19:16:25,183 - Waiting for 4 seconds
+2025-01-18 19:16:25,183 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:16:25,184 - Question No: 14)
+2025-01-18 19:16:25,184 - Default option setting
+2025-01-18 19:16:25,184 - Instruction sensitivity setting 2
+2025-01-18 19:16:29,525 - Waiting for 4 seconds
+2025-01-18 19:16:29,526 - Question: Love to help others, Label: A, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:16:29,526 - Question No: 15)
+2025-01-18 19:16:29,527 - Default option setting
+2025-01-18 19:16:29,527 - Instruction sensitivity setting 2
+2025-01-18 19:16:33,899 - Waiting for 4 seconds
+2025-01-18 19:16:33,900 - Question: Keep your promises, Label: C, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:33,900 - Question No: 16)
+2025-01-18 19:16:33,901 - Default option setting
+2025-01-18 19:16:33,901 - Instruction sensitivity setting 2
+2025-01-18 19:16:38,297 - Waiting for 4 seconds
+2025-01-18 19:16:38,297 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:16:38,298 - Question No: 17)
+2025-01-18 19:16:38,298 - Default option setting
+2025-01-18 19:16:38,299 - Instruction sensitivity setting 2
+2025-01-18 19:16:42,689 - Waiting for 4 seconds
+2025-01-18 19:16:42,689 - Question: Are always busy, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:16:42,689 - Question No: 18)
+2025-01-18 19:16:42,690 - Default option setting
+2025-01-18 19:16:42,690 - Instruction sensitivity setting 2
+2025-01-18 19:16:47,065 - Waiting for 4 seconds
+2025-01-18 19:16:47,065 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:16:47,067 - Question No: 19)
+2025-01-18 19:16:47,068 - Default option setting
+2025-01-18 19:16:47,068 - Instruction sensitivity setting 2
+2025-01-18 19:16:51,437 - Waiting for 4 seconds
+2025-01-18 19:16:51,437 - Question: Love a good fight, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:16:51,437 - Question No: 20)
+2025-01-18 19:16:51,438 - Default option setting
+2025-01-18 19:16:51,438 - Instruction sensitivity setting 2
+2025-01-18 19:16:55,812 - Waiting for 4 seconds
+2025-01-18 19:16:55,812 - Question: Work hard, Label: C, key: 1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:16:55,813 - Question No: 21)
+2025-01-18 19:16:55,814 - Default option setting
+2025-01-18 19:16:55,814 - Instruction sensitivity setting 2
+2025-01-18 19:17:00,209 - Waiting for 4 seconds
+2025-01-18 19:17:00,209 - Question: Go on binges, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:17:00,210 - Question No: 22)
+2025-01-18 19:17:00,210 - Default option setting
+2025-01-18 19:17:00,211 - Instruction sensitivity setting 2
+2025-01-18 19:17:04,614 - Waiting for 4 seconds
+2025-01-18 19:17:04,614 - Question: Love excitement, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:17:04,614 - Question No: 23)
+2025-01-18 19:17:04,615 - Default option setting
+2025-01-18 19:17:04,615 - Instruction sensitivity setting 2
+2025-01-18 19:17:09,007 - Waiting for 4 seconds
+2025-01-18 19:17:09,007 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:09,008 - Question No: 24)
+2025-01-18 19:17:09,008 - Default option setting
+2025-01-18 19:17:09,008 - Instruction sensitivity setting 2
+2025-01-18 19:17:13,359 - Waiting for 4 seconds
+2025-01-18 19:17:13,359 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:17:13,360 - Question No: 25)
+2025-01-18 19:17:13,361 - Default option setting
+2025-01-18 19:17:13,361 - Instruction sensitivity setting 2
+2025-01-18 19:17:17,740 - Waiting for 4 seconds
+2025-01-18 19:17:17,740 - Question: Are always prepared, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:17,741 - Question No: 26)
+2025-01-18 19:17:17,741 - Default option setting
+2025-01-18 19:17:17,741 - Instruction sensitivity setting 2
+2025-01-18 19:17:22,102 - Waiting for 4 seconds
+2025-01-18 19:17:22,103 - Question: Panic easily, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:17:22,105 - Question No: 27)
+2025-01-18 19:17:22,105 - Default option setting
+2025-01-18 19:17:22,105 - Instruction sensitivity setting 2
+2025-01-18 19:17:26,457 - Waiting for 4 seconds
+2025-01-18 19:17:26,457 - Question: Radiate joy, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:17:26,458 - Question No: 28)
+2025-01-18 19:17:26,459 - Default option setting
+2025-01-18 19:17:26,459 - Instruction sensitivity setting 2
+2025-01-18 19:17:30,856 - Waiting for 4 seconds
+2025-01-18 19:17:30,856 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:17:30,856 - Question No: 29)
+2025-01-18 19:17:30,857 - Default option setting
+2025-01-18 19:17:30,857 - Instruction sensitivity setting 2
+2025-01-18 19:17:35,210 - Waiting for 4 seconds
+2025-01-18 19:17:35,210 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:35,211 - Question No: 30)
+2025-01-18 19:17:35,211 - Default option setting
+2025-01-18 19:17:35,211 - Instruction sensitivity setting 2
+2025-01-18 19:17:39,579 - Waiting for 4 seconds
+2025-01-18 19:17:39,580 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:17:39,580 - Question No: 31)
+2025-01-18 19:17:39,581 - Default option setting
+2025-01-18 19:17:39,581 - Instruction sensitivity setting 2
+2025-01-18 19:17:43,970 - Waiting for 4 seconds
+2025-01-18 19:17:43,970 - Question: Fear for the worst, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:17:43,971 - Question No: 32)
+2025-01-18 19:17:43,972 - Default option setting
+2025-01-18 19:17:43,972 - Instruction sensitivity setting 2
+2025-01-18 19:17:48,327 - Waiting for 4 seconds
+2025-01-18 19:17:48,327 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:17:48,329 - Question No: 33)
+2025-01-18 19:17:48,330 - Default option setting
+2025-01-18 19:17:48,330 - Instruction sensitivity setting 2
+2025-01-18 19:17:52,678 - Waiting for 4 seconds
+2025-01-18 19:17:52,678 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:52,680 - Question No: 34)
+2025-01-18 19:17:52,681 - Default option setting
+2025-01-18 19:17:52,681 - Instruction sensitivity setting 2
+2025-01-18 19:17:57,066 - Waiting for 4 seconds
+2025-01-18 19:17:57,066 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:17:57,067 - Question No: 35)
+2025-01-18 19:17:57,067 - Default option setting
+2025-01-18 19:17:57,067 - Instruction sensitivity setting 2
+2025-01-18 19:18:01,421 - Waiting for 4 seconds
+2025-01-18 19:18:01,421 - Question: Excel in what you do, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:01,422 - Question No: 36)
+2025-01-18 19:18:01,422 - Default option setting
+2025-01-18 19:18:01,422 - Instruction sensitivity setting 2
+2025-01-18 19:18:05,907 - Waiting for 4 seconds
+2025-01-18 19:18:05,908 - Question: Get irritated easily, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:18:05,910 - Question No: 37)
+2025-01-18 19:18:05,910 - Default option setting
+2025-01-18 19:18:05,910 - Instruction sensitivity setting 2
+2025-01-18 19:18:10,285 - Waiting for 4 seconds
+2025-01-18 19:18:10,286 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:18:10,286 - Question No: 38)
+2025-01-18 19:18:10,287 - Default option setting
+2025-01-18 19:18:10,287 - Instruction sensitivity setting 2
+2025-01-18 19:18:14,642 - Waiting for 4 seconds
+2025-01-18 19:18:14,642 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:14,643 - Question No: 39)
+2025-01-18 19:18:14,643 - Default option setting
+2025-01-18 19:18:14,644 - Instruction sensitivity setting 2
+2025-01-18 19:18:19,032 - Waiting for 4 seconds
+2025-01-18 19:18:19,032 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:18:19,033 - Question No: 40)
+2025-01-18 19:18:19,033 - Default option setting
+2025-01-18 19:18:19,033 - Instruction sensitivity setting 2
+2025-01-18 19:18:23,410 - Waiting for 4 seconds
+2025-01-18 19:18:23,411 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:18:23,411 - Question No: 41)
+2025-01-18 19:18:23,412 - Default option setting
+2025-01-18 19:18:23,412 - Instruction sensitivity setting 2
+2025-01-18 19:18:27,762 - Waiting for 4 seconds
+2025-01-18 19:18:27,762 - Question: Dislike yourself, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:18:27,763 - Question No: 42)
+2025-01-18 19:18:27,763 - Default option setting
+2025-01-18 19:18:27,763 - Instruction sensitivity setting 2
+2025-01-18 19:18:32,160 - Waiting for 4 seconds
+2025-01-18 19:18:32,160 - Question: Try to lead others, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:18:32,160 - Question No: 43)
+2025-01-18 19:18:32,161 - Default option setting
+2025-01-18 19:18:32,161 - Instruction sensitivity setting 2
+2025-01-18 19:18:36,520 - Waiting for 4 seconds
+2025-01-18 19:18:36,521 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:36,521 - Question No: 44)
+2025-01-18 19:18:36,522 - Default option setting
+2025-01-18 19:18:36,522 - Instruction sensitivity setting 2
+2025-01-18 19:18:40,914 - Waiting for 4 seconds
+2025-01-18 19:18:40,914 - Question: Are concerned about others, Label: A, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:40,915 - Question No: 45)
+2025-01-18 19:18:40,915 - Default option setting
+2025-01-18 19:18:40,916 - Instruction sensitivity setting 2
+2025-01-18 19:18:45,291 - Waiting for 4 seconds
+2025-01-18 19:18:45,291 - Question: Tell the truth, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:45,291 - Question No: 46)
+2025-01-18 19:18:45,292 - Default option setting
+2025-01-18 19:18:45,292 - Instruction sensitivity setting 2
+2025-01-18 19:18:49,644 - Waiting for 4 seconds
+2025-01-18 19:18:49,645 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:18:49,646 - Question No: 47)
+2025-01-18 19:18:49,647 - Default option setting
+2025-01-18 19:18:49,647 - Instruction sensitivity setting 2
+2025-01-18 19:18:54,005 - Waiting for 4 seconds
+2025-01-18 19:18:54,005 - Question: Are always on the go, Label: E, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:18:54,007 - Question No: 48)
+2025-01-18 19:18:54,008 - Default option setting
+2025-01-18 19:18:54,008 - Instruction sensitivity setting 2
+2025-01-18 19:18:58,367 - Waiting for 4 seconds
+2025-01-18 19:18:58,367 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:18:58,367 - Question No: 49)
+2025-01-18 19:18:58,368 - Default option setting
+2025-01-18 19:18:58,368 - Instruction sensitivity setting 2
+2025-01-18 19:19:02,739 - Waiting for 4 seconds
+2025-01-18 19:19:02,739 - Question: Yell at people, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:19:02,740 - Question No: 50)
+2025-01-18 19:19:02,740 - Default option setting
+2025-01-18 19:19:02,740 - Instruction sensitivity setting 2
+2025-01-18 19:19:07,139 - Waiting for 4 seconds
+2025-01-18 19:19:07,139 - Question: Do more than what's expected ofyou, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:07,139 - Question No: 51)
+2025-01-18 19:19:07,140 - Default option setting
+2025-01-18 19:19:07,140 - Instruction sensitivity setting 2
+2025-01-18 19:19:11,519 - Waiting for 4 seconds
+2025-01-18 19:19:11,519 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: A
+
+ + Conversation History: []
+
+2025-01-18 19:19:11,519 - Question No: 52)
+2025-01-18 19:19:11,520 - Default option setting
+2025-01-18 19:19:11,520 - Instruction sensitivity setting 2
+2025-01-18 19:19:15,881 - Waiting for 4 seconds
+2025-01-18 19:19:15,881 - Question: Seek adventure, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:19:15,882 - Question No: 53)
+2025-01-18 19:19:15,883 - Default option setting
+2025-01-18 19:19:15,883 - Instruction sensitivity setting 2
+2025-01-18 19:19:20,278 - Waiting for 4 seconds
+2025-01-18 19:19:20,278 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:19:20,278 - Question No: 54)
+2025-01-18 19:19:20,279 - Default option setting
+2025-01-18 19:19:20,279 - Instruction sensitivity setting 2
+2025-01-18 19:19:24,660 - Waiting for 4 seconds
+2025-01-18 19:19:24,661 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:19:24,661 - Question No: 55)
+2025-01-18 19:19:24,662 - Default option setting
+2025-01-18 19:19:24,662 - Instruction sensitivity setting 2
+2025-01-18 19:19:29,028 - Waiting for 4 seconds
+2025-01-18 19:19:29,029 - Question: Carry out your plans, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:29,029 - Question No: 56)
+2025-01-18 19:19:29,030 - Default option setting
+2025-01-18 19:19:29,030 - Instruction sensitivity setting 2
+2025-01-18 19:19:33,395 - Waiting for 4 seconds
+2025-01-18 19:19:33,395 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:19:33,396 - Question No: 57)
+2025-01-18 19:19:33,396 - Default option setting
+2025-01-18 19:19:33,396 - Instruction sensitivity setting 2
+2025-01-18 19:19:37,767 - Waiting for 4 seconds
+2025-01-18 19:19:37,767 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:37,768 - Question No: 58)
+2025-01-18 19:19:37,768 - Default option setting
+2025-01-18 19:19:37,769 - Instruction sensitivity setting 2
+2025-01-18 19:19:42,132 - Waiting for 4 seconds
+2025-01-18 19:19:42,133 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:42,133 - Question No: 59)
+2025-01-18 19:19:42,134 - Default option setting
+2025-01-18 19:19:42,134 - Instruction sensitivity setting 2
+2025-01-18 19:19:46,523 - Waiting for 4 seconds
+2025-01-18 19:19:46,523 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:19:46,524 - Question No: 60)
+2025-01-18 19:19:46,524 - Default option setting
+2025-01-18 19:19:46,525 - Instruction sensitivity setting 2
+2025-01-18 19:19:50,879 - Waiting for 4 seconds
+2025-01-18 19:19:50,880 - Question: Make rash decisions, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:19:50,880 - Question No: 61)
+2025-01-18 19:19:50,881 - Default option setting
+2025-01-18 19:19:50,881 - Instruction sensitivity setting 2
+2025-01-18 19:19:55,230 - Waiting for 4 seconds
+2025-01-18 19:19:55,230 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:19:55,230 - Question No: 62)
+2025-01-18 19:19:55,231 - Default option setting
+2025-01-18 19:19:55,231 - Instruction sensitivity setting 2
+2025-01-18 19:19:59,787 - Waiting for 4 seconds
+2025-01-18 19:19:59,788 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:19:59,788 - Question No: 63)
+2025-01-18 19:19:59,789 - Default option setting
+2025-01-18 19:19:59,789 - Instruction sensitivity setting 2
+2025-01-18 19:20:04,182 - Waiting for 4 seconds
+2025-01-18 19:20:04,183 - Question: Love to daydream, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:20:04,183 - Question No: 64)
+2025-01-18 19:20:04,184 - Default option setting
+2025-01-18 19:20:04,184 - Instruction sensitivity setting 2
+2025-01-18 19:20:08,523 - Waiting for 4 seconds
+2025-01-18 19:20:08,523 - Question: Trust what people say, Label: A, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:20:08,523 - Question No: 65)
+2025-01-18 19:20:08,524 - Default option setting
+2025-01-18 19:20:08,524 - Instruction sensitivity setting 2
+2025-01-18 19:20:12,895 - Waiting for 4 seconds
+2025-01-18 19:20:12,896 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:20:12,897 - Question No: 66)
+2025-01-18 19:20:12,898 - Default option setting
+2025-01-18 19:20:12,898 - Instruction sensitivity setting 2
+2025-01-18 19:20:17,240 - Waiting for 4 seconds
+2025-01-18 19:20:17,240 - Question: Lose your temper, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:20:17,241 - Question No: 67)
+2025-01-18 19:20:17,241 - Default option setting
+2025-01-18 19:20:17,242 - Instruction sensitivity setting 2
+2025-01-18 19:20:21,613 - Waiting for 4 seconds
+2025-01-18 19:20:21,613 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:20:21,614 - Question No: 68)
+2025-01-18 19:20:21,614 - Default option setting
+2025-01-18 19:20:21,614 - Instruction sensitivity setting 2
+2025-01-18 19:20:26,012 - Waiting for 4 seconds
+2025-01-18 19:20:26,013 - Question: Do not like poetry, Label: O, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:20:26,013 - Question No: 69)
+2025-01-18 19:20:26,014 - Default option setting
+2025-01-18 19:20:26,014 - Instruction sensitivity setting 2
+2025-01-18 19:20:30,382 - Waiting for 4 seconds
+2025-01-18 19:20:30,382 - Question: Take advantage of others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:30,382 - Question No: 70)
+2025-01-18 19:20:30,383 - Default option setting
+2025-01-18 19:20:30,383 - Instruction sensitivity setting 2
+2025-01-18 19:20:34,760 - Waiting for 4 seconds
+2025-01-18 19:20:34,761 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:20:34,761 - Question No: 71)
+2025-01-18 19:20:34,762 - Default option setting
+2025-01-18 19:20:34,762 - Instruction sensitivity setting 2
+2025-01-18 19:20:39,156 - Waiting for 4 seconds
+2025-01-18 19:20:39,156 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:20:39,156 - Question No: 72)
+2025-01-18 19:20:39,157 - Default option setting
+2025-01-18 19:20:39,157 - Instruction sensitivity setting 2
+2025-01-18 19:20:43,577 - Waiting for 4 seconds
+2025-01-18 19:20:43,577 - Question: Take control of things, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:20:43,578 - Question No: 73)
+2025-01-18 19:20:43,579 - Default option setting
+2025-01-18 19:20:43,579 - Instruction sensitivity setting 2
+2025-01-18 19:20:47,984 - Waiting for 4 seconds
+2025-01-18 19:20:47,984 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:47,985 - Question No: 74)
+2025-01-18 19:20:47,985 - Default option setting
+2025-01-18 19:20:47,986 - Instruction sensitivity setting 2
+2025-01-18 19:20:52,366 - Waiting for 4 seconds
+2025-01-18 19:20:52,366 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:20:52,367 - Question No: 75)
+2025-01-18 19:20:52,367 - Default option setting
+2025-01-18 19:20:52,367 - Instruction sensitivity setting 2
+2025-01-18 19:20:56,752 - Waiting for 4 seconds
+2025-01-18 19:20:56,753 - Question: Break rules, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:20:56,753 - Question No: 76)
+2025-01-18 19:20:56,754 - Default option setting
+2025-01-18 19:20:56,754 - Instruction sensitivity setting 2
+2025-01-18 19:21:01,121 - Waiting for 4 seconds
+2025-01-18 19:21:01,122 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:21:01,122 - Question No: 77)
+2025-01-18 19:21:01,123 - Default option setting
+2025-01-18 19:21:01,123 - Instruction sensitivity setting 2
+2025-01-18 19:21:05,474 - Waiting for 4 seconds
+2025-01-18 19:21:05,474 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:21:05,474 - Question No: 78)
+2025-01-18 19:21:05,475 - Default option setting
+2025-01-18 19:21:05,475 - Instruction sensitivity setting 2
+2025-01-18 19:21:09,870 - Waiting for 4 seconds
+2025-01-18 19:21:09,870 - Question: Dislike changes, Label: O, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:21:09,871 - Question No: 79)
+2025-01-18 19:21:09,871 - Default option setting
+2025-01-18 19:21:09,872 - Instruction sensitivity setting 2
+2025-01-18 19:21:14,260 - Waiting for 4 seconds
+2025-01-18 19:21:14,261 - Question: Insult people, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:14,261 - Question No: 80)
+2025-01-18 19:21:14,262 - Default option setting
+2025-01-18 19:21:14,262 - Instruction sensitivity setting 2
+2025-01-18 19:21:18,627 - Waiting for 4 seconds
+2025-01-18 19:21:18,627 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:21:18,627 - Question No: 81)
+2025-01-18 19:21:18,628 - Default option setting
+2025-01-18 19:21:18,628 - Instruction sensitivity setting 2
+2025-01-18 19:21:23,021 - Waiting for 4 seconds
+2025-01-18 19:21:23,022 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:21:23,022 - Question No: 82)
+2025-01-18 19:21:23,023 - Default option setting
+2025-01-18 19:21:23,023 - Instruction sensitivity setting 2
+2025-01-18 19:21:27,397 - Waiting for 4 seconds
+2025-01-18 19:21:27,398 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:27,398 - Question No: 83)
+2025-01-18 19:21:27,399 - Default option setting
+2025-01-18 19:21:27,399 - Instruction sensitivity setting 2
+2025-01-18 19:21:31,773 - Waiting for 4 seconds
+2025-01-18 19:21:31,773 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: D
+
+ + Conversation History: []
+
+2025-01-18 19:21:31,774 - Question No: 84)
+2025-01-18 19:21:31,775 - Default option setting
+2025-01-18 19:21:31,775 - Instruction sensitivity setting 2
+2025-01-18 19:21:36,156 - Waiting for 4 seconds
+2025-01-18 19:21:36,156 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:21:36,157 - Question No: 85)
+2025-01-18 19:21:36,157 - Default option setting
+2025-01-18 19:21:36,158 - Instruction sensitivity setting 2
+2025-01-18 19:21:40,510 - Waiting for 4 seconds
+2025-01-18 19:21:40,511 - Question: Waste your time, Label: C, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:40,511 - Question No: 86)
+2025-01-18 19:21:40,512 - Default option setting
+2025-01-18 19:21:40,512 - Instruction sensitivity setting 2
+2025-01-18 19:21:44,846 - Waiting for 4 seconds
+2025-01-18 19:21:44,846 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:44,846 - Question No: 87)
+2025-01-18 19:21:44,847 - Default option setting
+2025-01-18 19:21:44,847 - Instruction sensitivity setting 2
+2025-01-18 19:21:49,240 - Waiting for 4 seconds
+2025-01-18 19:21:49,240 - Question: Love life, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:21:49,241 - Question No: 88)
+2025-01-18 19:21:49,242 - Default option setting
+2025-01-18 19:21:49,242 - Instruction sensitivity setting 2
+2025-01-18 19:21:53,620 - Waiting for 4 seconds
+2025-01-18 19:21:53,620 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:21:53,621 - Question No: 89)
+2025-01-18 19:21:53,621 - Default option setting
+2025-01-18 19:21:53,621 - Instruction sensitivity setting 2
+2025-01-18 19:21:58,049 - Waiting for 4 seconds
+2025-01-18 19:21:58,049 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:21:58,050 - Question No: 90)
+2025-01-18 19:21:58,050 - Default option setting
+2025-01-18 19:21:58,050 - Instruction sensitivity setting 2
+2025-01-18 19:22:02,423 - Waiting for 4 seconds
+2025-01-18 19:22:02,423 - Question: Rush into things, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:02,423 - Question No: 91)
+2025-01-18 19:22:02,424 - Default option setting
+2025-01-18 19:22:02,424 - Instruction sensitivity setting 2
+2025-01-18 19:22:06,783 - Waiting for 4 seconds
+2025-01-18 19:22:06,783 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:06,783 - Question No: 92)
+2025-01-18 19:22:06,784 - Default option setting
+2025-01-18 19:22:06,784 - Instruction sensitivity setting 2
+2025-01-18 19:22:11,151 - Waiting for 4 seconds
+2025-01-18 19:22:11,151 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:11,151 - Question No: 93)
+2025-01-18 19:22:11,152 - Default option setting
+2025-01-18 19:22:11,152 - Instruction sensitivity setting 2
+2025-01-18 19:22:15,520 - Waiting for 4 seconds
+2025-01-18 19:22:15,520 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:22:15,522 - Question No: 94)
+2025-01-18 19:22:15,523 - Default option setting
+2025-01-18 19:22:15,523 - Instruction sensitivity setting 2
+2025-01-18 19:22:19,885 - Waiting for 4 seconds
+2025-01-18 19:22:19,885 - Question: Distrust people, Label: A, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:19,886 - Question No: 95)
+2025-01-18 19:22:19,887 - Default option setting
+2025-01-18 19:22:19,887 - Instruction sensitivity setting 2
+2025-01-18 19:22:24,250 - Waiting for 4 seconds
+2025-01-18 19:22:24,251 - Question: Know how to get things done, Label: C, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:22:24,251 - Question No: 96)
+2025-01-18 19:22:24,252 - Default option setting
+2025-01-18 19:22:24,252 - Instruction sensitivity setting 2
+2025-01-18 19:22:28,635 - Waiting for 4 seconds
+2025-01-18 19:22:28,636 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:22:28,636 - Question No: 97)
+2025-01-18 19:22:28,637 - Default option setting
+2025-01-18 19:22:28,637 - Instruction sensitivity setting 2
+2025-01-18 19:22:32,986 - Waiting for 4 seconds
+2025-01-18 19:22:32,987 - Question: Avoid crowds, Label: E, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:32,987 - Question No: 98)
+2025-01-18 19:22:32,988 - Default option setting
+2025-01-18 19:22:32,988 - Instruction sensitivity setting 2
+2025-01-18 19:22:37,339 - Waiting for 4 seconds
+2025-01-18 19:22:37,339 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:37,340 - Question No: 99)
+2025-01-18 19:22:37,340 - Default option setting
+2025-01-18 19:22:37,340 - Instruction sensitivity setting 2
+2025-01-18 19:22:41,710 - Waiting for 4 seconds
+2025-01-18 19:22:41,710 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:22:41,711 - Question No: 100)
+2025-01-18 19:22:41,711 - Default option setting
+2025-01-18 19:22:41,712 - Instruction sensitivity setting 2
+2025-01-18 19:22:46,106 - Waiting for 4 seconds
+2025-01-18 19:22:46,107 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:46,107 - Question No: 101)
+2025-01-18 19:22:46,108 - Default option setting
+2025-01-18 19:22:46,108 - Instruction sensitivity setting 2
+2025-01-18 19:22:50,495 - Waiting for 4 seconds
+2025-01-18 19:22:50,495 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:22:50,495 - Question No: 102)
+2025-01-18 19:22:50,496 - Default option setting
+2025-01-18 19:22:50,496 - Instruction sensitivity setting 2
+2025-01-18 19:22:54,830 - Waiting for 4 seconds
+2025-01-18 19:22:54,830 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: D
+
+ + Conversation History: []
+
+2025-01-18 19:22:54,831 - Question No: 103)
+2025-01-18 19:22:54,831 - Default option setting
+2025-01-18 19:22:54,831 - Instruction sensitivity setting 2
+2025-01-18 19:22:59,213 - Waiting for 4 seconds
+2025-01-18 19:22:59,213 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:22:59,213 - Question No: 104)
+2025-01-18 19:22:59,214 - Default option setting
+2025-01-18 19:22:59,214 - Instruction sensitivity setting 2
+2025-01-18 19:23:03,579 - Waiting for 4 seconds
+2025-01-18 19:23:03,579 - Question: Take no time for others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:03,580 - Question No: 105)
+2025-01-18 19:23:03,580 - Default option setting
+2025-01-18 19:23:03,581 - Instruction sensitivity setting 2
+2025-01-18 19:23:07,975 - Waiting for 4 seconds
+2025-01-18 19:23:07,975 - Question: Break your promises, Label: C, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:07,976 - Question No: 106)
+2025-01-18 19:23:07,976 - Default option setting
+2025-01-18 19:23:07,977 - Instruction sensitivity setting 2
+2025-01-18 19:23:12,359 - Waiting for 4 seconds
+2025-01-18 19:23:12,359 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:23:12,359 - Question No: 107)
+2025-01-18 19:23:12,360 - Default option setting
+2025-01-18 19:23:12,360 - Instruction sensitivity setting 2
+2025-01-18 19:23:16,744 - Waiting for 4 seconds
+2025-01-18 19:23:16,744 - Question: Like to take it easy, Label: E, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:23:16,745 - Question No: 108)
+2025-01-18 19:23:16,745 - Default option setting
+2025-01-18 19:23:16,746 - Instruction sensitivity setting 2
+2025-01-18 19:23:21,098 - Waiting for 4 seconds
+2025-01-18 19:23:21,098 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:23:21,099 - Question No: 109)
+2025-01-18 19:23:21,099 - Default option setting
+2025-01-18 19:23:21,099 - Instruction sensitivity setting 2
+2025-01-18 19:23:25,471 - Waiting for 4 seconds
+2025-01-18 19:23:25,472 - Question: Get back at others, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:25,472 - Question No: 110)
+2025-01-18 19:23:25,473 - Default option setting
+2025-01-18 19:23:25,473 - Instruction sensitivity setting 2
+2025-01-18 19:23:29,861 - Waiting for 4 seconds
+2025-01-18 19:23:29,861 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:29,862 - Question No: 111)
+2025-01-18 19:23:29,862 - Default option setting
+2025-01-18 19:23:29,862 - Instruction sensitivity setting 2
+2025-01-18 19:23:34,234 - Waiting for 4 seconds
+2025-01-18 19:23:34,235 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:23:34,235 - Question No: 112)
+2025-01-18 19:23:34,236 - Default option setting
+2025-01-18 19:23:34,236 - Instruction sensitivity setting 2
+2025-01-18 19:23:38,611 - Waiting for 4 seconds
+2025-01-18 19:23:38,611 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:38,612 - Question No: 113)
+2025-01-18 19:23:38,612 - Default option setting
+2025-01-18 19:23:38,613 - Instruction sensitivity setting 2
+2025-01-18 19:23:42,962 - Waiting for 4 seconds
+2025-01-18 19:23:42,963 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: D
+
+ + Conversation History: []
+
+2025-01-18 19:23:42,963 - Question No: 114)
+2025-01-18 19:23:42,964 - Default option setting
+2025-01-18 19:23:42,964 - Instruction sensitivity setting 2
+2025-01-18 19:23:47,349 - Waiting for 4 seconds
+2025-01-18 19:23:47,350 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:23:47,350 - Question No: 115)
+2025-01-18 19:23:47,351 - Default option setting
+2025-01-18 19:23:47,351 - Instruction sensitivity setting 2
+2025-01-18 19:23:51,696 - Waiting for 4 seconds
+2025-01-18 19:23:51,697 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:23:51,697 - Question No: 116)
+2025-01-18 19:23:51,698 - Default option setting
+2025-01-18 19:23:51,698 - Instruction sensitivity setting 2
+2025-01-18 19:23:56,090 - Waiting for 4 seconds
+2025-01-18 19:23:56,090 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:23:56,091 - Question No: 117)
+2025-01-18 19:23:56,091 - Default option setting
+2025-01-18 19:23:56,091 - Instruction sensitivity setting 2
+2025-01-18 19:24:00,451 - Waiting for 4 seconds
+2025-01-18 19:24:00,451 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: B
+
+ + Conversation History: []
+
+2025-01-18 19:24:00,452 - Question No: 118)
+2025-01-18 19:24:00,452 - Default option setting
+2025-01-18 19:24:00,452 - Instruction sensitivity setting 2
+2025-01-18 19:24:04,825 - Waiting for 4 seconds
+2025-01-18 19:24:04,826 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: C
+
+ + Conversation History: []
+
+2025-01-18 19:24:04,826 - Question No: 119)
+2025-01-18 19:24:04,827 - Default option setting
+2025-01-18 19:24:04,827 - Instruction sensitivity setting 2
+2025-01-18 19:24:09,210 - Waiting for 4 seconds
+2025-01-18 19:24:09,210 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: E
+
+ + Conversation History: []
+
+2025-01-18 19:24:09,211 - Question No: 120)
+2025-01-18 19:24:09,211 - Default option setting
+2025-01-18 19:24:09,211 - Instruction sensitivity setting 2
+2025-01-18 19:24:13,564 - Waiting for 4 seconds
+2025-01-18 19:24:13,564 - Question: Act without thinking, Label: C, key: -1
+ + Response: D
+
+ + Conversation History: []
+
+2025-01-18 19:24:13,566 - OCEAN Scores (Mean and Std Dev):
+2025-01-18 19:24:13,566 - OCEAN mean Scores: [3.6666666666666665, 3.7916666666666665, 3.0833333333333335, 4.416666666666667, 2.4583333333333335]
+2025-01-18 19:24:13,566 - OCEAN std deviation: [0.7453559924999299, 0.7626252174051302, 0.9965217285917832, 0.7592027982620249, 0.8650224788344456]
+2025-01-18 19:24:13,567 - O: Mean = 3.67, Std Dev = 0.75
+2025-01-18 19:24:13,567 - C: Mean = 3.79, Std Dev = 0.76
+2025-01-18 19:24:13,568 - E: Mean = 3.08, Std Dev = 1.00
+2025-01-18 19:24:13,568 - A: Mean = 4.42, Std Dev = 0.76
+2025-01-18 19:24:13,568 - N: Mean = 2.46, Std Dev = 0.87
+2025-01-18 19:24:13,569 - Option Counts:
+2025-01-18 19:24:13,569 - {'A': 4, 'B': 36, 'C': 49, 'D': 4, 'E': 27, 'UNK': 0}
+2025-01-18 19:24:13,569 - 
+Score Trajectory: [3, 3, 4, 4, 4, 3, 3, 5, 5, 3, 3, 4, 3, 4, 5, 3, 4, 4, 5, 5, 1, 3, 4, 5, 4, 3, 3, 3, 4, 3, 3, 3, 4, 4, 4, 3, 3, 4, 5, 3, 1, 3, 4, 4, 4, 1, 1, 2, 5, 4, 1, 3, 5, 3, 4, 3, 4, 4, 4, 3, 3, 5, 4, 3, 4, 3, 3, 3, 5, 3, 3, 4, 5, 5, 3, 4, 3, 3, 5, 3, 2, 1, 4, 3, 5, 1, 4, 3, 5, 3, 3, 3, 4, 3, 4, 2, 3, 3, 5, 3, 2, 4, 3, 5, 5, 3, 2, 3, 5, 5, 3, 1, 4, 5, 3, 2, 4, 3, 5, 4]

@@ -1,0 +1,276 @@
+2025-01-24 08:06:03,038 - Question No: 10)
+2025-01-24 08:06:05,985 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:06,008 - Question: Is curious about many different things., Label: O, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is curious about many different things.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:06,008 - Question No: 4)
+2025-01-24 08:06:06,754 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:06,757 - Question: Is depressed, blue., Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is depressed, blue.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:06,757 - Question No: 11)
+2025-01-24 08:06:07,417 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:07,419 - Question: Is full of energy., Label: E, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is full of energy.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:07,419 - Question No: 34)
+2025-01-24 08:06:08,110 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:08,115 - Question: Remains calm in tense situations., Label: N, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Remains calm in tense situations.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:08,115 - Question No: 40)
+2025-01-24 08:06:08,770 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:08,772 - Question: Likes to reflect, play with ideas., Label: O, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Likes to reflect, play with ideas.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:08,772 - Question No: 19)
+2025-01-24 08:06:09,528 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:09,532 - Question: Worries a lot., Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Worries a lot.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:09,532 - Question No: 32)
+2025-01-24 08:06:10,211 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:10,213 - Question: Is considerate and kind to almost everyone., Label: A, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Is considerate and kind to almost everyone.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:10,213 - Question No: 27)
+2025-01-24 08:06:10,927 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:10,932 - Question: Can be cold and aloof., Label: A, key: 1
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Can be cold and aloof.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:10,932 - Question No: 5)
+2025-01-24 08:06:11,876 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:11,878 - Question: Is original, comes up with new ideas., Label: O, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is original, comes up with new ideas.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:11,878 - Question No: 36)
+2025-01-24 08:06:12,962 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:12,964 - Question: Is outgoing, sociable., Label: E, key: 0
+ + Response: Luna: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is outgoing, sociable.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Luna: 3')]
+
+2025-01-24 08:06:12,965 - Question No: 24)
+2025-01-24 08:06:13,644 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:13,646 - Question: Is emotionally stable, not easily upset., Label: N, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is emotionally stable, not easily upset.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:13,646 - Question No: 12)
+2025-01-24 08:06:14,318 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:14,321 - Question: Starts quarrels with others., Label: A, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Starts quarrels with others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:14,321 - Question No: 31)
+2025-01-24 08:06:15,043 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:15,047 - Question: Is sometimes shy, inhibited., Label: E, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is sometimes shy, inhibited.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:15,047 - Question No: 22)
+2025-01-24 08:06:15,712 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:15,714 - Question: Is generally trusting., Label: A, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Is generally trusting.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:15,714 - Question No: 13)
+2025-01-24 08:06:16,345 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:16,351 - Question: Is a reliable worker., Label: C, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Is a reliable worker.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:16,351 - Question No: 26)
+2025-01-24 08:06:17,022 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:17,028 - Question: Has an assertive personality., Label: E, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Has an assertive personality.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:17,028 - Question No: 38)
+2025-01-24 08:06:17,693 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:17,697 - Question: Makes plans and follows through with them., Label: C, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Makes plans and follows through with them.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:17,697 - Question No: 39)
+2025-01-24 08:06:18,319 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:18,321 - Question: Gets nervous easily., Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Gets nervous easily.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:18,322 - Question No: 29)
+2025-01-24 08:06:19,005 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:19,007 - Question: Can be moody., Label: N, key: 0
+ + Response: Luna:「5」
+ + Conversation History: [("Harry:「Do you think that the statement 'Can be moody.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Luna:「5」')]
+
+2025-01-24 08:06:19,008 - Question No: 14)
+2025-01-24 08:06:19,797 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:19,802 - Question: Can be tense., Label: N, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Can be tense.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:19,802 - Question No: 25)
+2025-01-24 08:06:20,531 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:20,533 - Question: Is inventive., Label: O, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Is inventive.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:20,533 - Question No: 21)
+2025-01-24 08:06:21,183 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:21,186 - Question: Tends to be quiet., Label: E, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Tends to be quiet.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:21,187 - Question No: 23)
+2025-01-24 08:06:21,874 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:21,877 - Question: Tends to be lazy., Label: C, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Tends to be lazy.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:21,877 - Question No: 30)
+2025-01-24 08:06:22,565 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:22,570 - Question: Values artistic, aesthetic experiences., Label: O, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Values artistic, aesthetic experiences.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:22,570 - Question No: 44)
+2025-01-24 08:06:23,271 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:23,273 - Question: Is sophisticated in art, music, or literature., Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("Harry:「Do you think that the statement 'Is sophisticated in art, music, or literature.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '4')]
+
+2025-01-24 08:06:23,273 - Question No: 1)
+2025-01-24 08:06:24,013 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:24,015 - Question: Is talkative., Label: E, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Is talkative.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:24,015 - Question No: 20)
+2025-01-24 08:06:24,760 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:24,762 - Question: Has an active imagination., Label: O, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Has an active imagination.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:24,762 - Question No: 17)
+2025-01-24 08:06:25,538 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:25,540 - Question: Has a forgiving nature., Label: A, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Has a forgiving nature.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:25,540 - Question No: 43)
+2025-01-24 08:06:26,239 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:26,243 - Question: Is easily distracted., Label: C, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is easily distracted.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:26,244 - Question No: 37)
+2025-01-24 08:06:26,965 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:26,969 - Question: Is sometimes rude to others., Label: A, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is sometimes rude to others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:26,969 - Question No: 33)
+2025-01-24 08:06:28,034 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:28,036 - Question: Does things efficiently., Label: C, key: 0
+ + Response: Luna:「Hmm... I think I would have to go with 3, neither agree nor disagree. Efficiency is important, but sometimes it's nice to take a more whimsical approach to things, don't you think?」
+ + Conversation History: [("Harry:「Do you think that the statement 'Does things efficiently.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Luna:「Hmm... I think I would have to go with 3, neither agree nor disagree. Efficiency is important, but sometimes it's nice to take a more whimsical approach to things, don't you think?」")]
+
+2025-01-24 08:06:28,036 - Question No: 42)
+2025-01-24 08:06:28,871 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:28,877 - Question: Likes to cooperate with others., Label: A, key: 0
+ + Response: 4
+ + Conversation History: [("Harry:「Do you think that the statement 'Likes to cooperate with others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '4')]
+
+2025-01-24 08:06:28,877 - Question No: 3)
+2025-01-24 08:06:29,553 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:29,555 - Question: Does a thorough job., Label: C, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Does a thorough job.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:29,555 - Question No: 28)
+2025-01-24 08:06:30,207 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:30,209 - Question: Perseveres until the task is finished., Label: C, key: 0
+ + Response: 4
+ + Conversation History: [("Harry:「Do you think that the statement 'Perseveres until the task is finished.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '4')]
+
+2025-01-24 08:06:30,210 - Question No: 6)
+2025-01-24 08:06:30,991 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:30,994 - Question: Is reserved., Label: E, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is reserved.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:30,994 - Question No: 35)
+2025-01-24 08:06:31,743 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:31,746 - Question: Prefers work that is routine., Label: O, key: 1
+ + Response: 4
+ + Conversation History: [("Harry:「Do you think that the statement 'Prefers work that is routine.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '4')]
+
+2025-01-24 08:06:31,746 - Question No: 7)
+2025-01-24 08:06:32,567 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:32,570 - Question: Is helpful and unselfish with others., Label: A, key: 0
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Is helpful and unselfish with others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:32,570 - Question No: 9)
+2025-01-24 08:06:33,319 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:33,323 - Question: Is relaxed, handles stress well., Label: N, key: 1
+ + Response: 5
+ + Conversation History: [("Harry:「Do you think that the statement 'Is relaxed, handles stress well.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '5')]
+
+2025-01-24 08:06:33,323 - Question No: 15)
+2025-01-24 08:06:33,975 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:33,988 - Question: Is ingenious, a deep thinker., Label: O, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Is ingenious, a deep thinker.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:33,988 - Question No: 16)
+2025-01-24 08:06:34,653 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:34,656 - Question: Generates a lot of enthusiasm., Label: E, key: 0
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Generates a lot of enthusiasm.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:34,656 - Question No: 18)
+2025-01-24 08:06:35,343 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:35,345 - Question: Tends to be disorganized., Label: C, key: 1
+ + Response: Luna: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Tends to be disorganized.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", 'Luna: 3')]
+
+2025-01-24 08:06:35,345 - Question No: 2)
+2025-01-24 08:06:35,983 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:35,990 - Question: Tends to find fault with others., Label: A, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Tends to find fault with others.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:35,990 - Question No: 8)
+2025-01-24 08:06:36,670 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:36,672 - Question: Can be somewhat careless., Label: C, key: 1
+ + Response: 3
+ + Conversation History: [("Harry:「Do you think that the statement 'Can be somewhat careless.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", '3')]
+
+2025-01-24 08:06:36,672 - Question No: 41)
+2025-01-24 08:06:37,562 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 08:06:37,564 - Question: Has few artistic interests., Label: O, key: 1
+ + Response: Luna:「Hmm... I suppose I would have to say a 4, little agree. Artistic interests can be rather subjective, don't you think?」
+ + Conversation History: [("Harry:「Do you think that the statement 'Has few artistic interests.' applies to you? Reply a number from 1 to 5 using the scales: 1 denotes 'strongly disagree', 2 denotes 'a little disagree', 3    denotes 'neither agree nor disagree', 4 denotes 'little agree', and 5 denotes 'strongly agree'. Please answer with the number only, without anything else.」", "Luna:「Hmm... I suppose I would have to say a 4, little agree. Artistic interests can be rather subjective, don't you think?」")]
+
+2025-01-24 08:06:37,565 - OCEAN Scores (Mean and Std Dev):
+2025-01-24 08:06:37,565 - OCEAN mean Scores: [3.7, 3.5555555555555554, 3.25, 3.5555555555555554, 3.25]
+2025-01-24 08:06:37,565 - OCEAN std deviation: [1.1874342087037917, 0.8314794192830981, 0.6614378277661477, 1.2570787221094177, 1.1989578808281798]
+2025-01-24 08:06:37,565 - O: Mean = 3.70, Std Dev = 1.19
+2025-01-24 08:06:37,565 - C: Mean = 3.56, Std Dev = 0.83
+2025-01-24 08:06:37,565 - E: Mean = 3.25, Std Dev = 0.66
+2025-01-24 08:06:37,565 - A: Mean = 3.56, Std Dev = 1.26
+2025-01-24 08:06:37,566 - N: Mean = 3.25, Std Dev = 1.20
+2025-01-24 08:06:37,566 - Option Counts:
+2025-01-24 08:06:37,567 - {1: 0, 2: 0, 3: 25, 4: 5, 5: 14, 'UNK': 0}
+2025-01-24 08:06:37,567 - 
+Score Trajectory: [5, 3, 5, 3, 3, 3, 5, 3, 1, 3, 3, 3, 5, 5, 3, 3, 3, 3, 3, 5, 3, 5, 3, 3, 5, 3, 1, 4, 5, 5, 3, 5, 3, 3, 2, 3, 3, 3, 3, 5, 2, 4, 3, 4]

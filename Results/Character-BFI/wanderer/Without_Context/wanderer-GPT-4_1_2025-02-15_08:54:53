@@ -1,0 +1,277 @@
+2025-02-15 08:54:59,186 - agent_llm: ChatHaruhi
+2025-02-15 08:54:59,194 - Question No: 10)
+2025-02-15 08:55:02,980 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:03,013 - Question: 对许多不同的事情感到好奇。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("纳西妲:「你认为'对许多不同的事情感到好奇。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-02-15 08:55:03,013 - Question No: 4)
+2025-02-15 08:55:04,159 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:04,162 - Question: 情绪低落，沮丧。, Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'情绪低落，沮丧。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:04,162 - Question No: 11)
+2025-02-15 08:55:05,471 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:05,474 - Question: 充满活力。, Label: E, key: 0
+ + Response: 流浪者:「……3」
+ + Conversation History: [("纳西妲:「你认为'充满活力。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '流浪者:「……3」')]
+
+2025-02-15 08:55:05,474 - Question No: 34)
+2025-02-15 08:55:07,071 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:07,079 - Question: 在紧张的情况下保持冷静。, Label: N, key: 1
+ + Response: 5
+ + Conversation History: [("纳西妲:「你认为'在紧张的情况下保持冷静。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '5')]
+
+2025-02-15 08:55:07,079 - Question No: 40)
+2025-02-15 08:55:08,162 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:08,165 - Question: 喜欢反思，玩弄想法。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("纳西妲:「你认为'喜欢反思，玩弄想法。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-02-15 08:55:08,165 - Question No: 19)
+2025-02-15 08:55:09,214 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:09,217 - Question: 经常担心。, Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'经常担心。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:09,217 - Question No: 32)
+2025-02-15 08:55:10,288 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:10,290 - Question: 对几乎所有人都考虑周到和友善。, Label: A, key: 0
+ + Response: 1
+ + Conversation History: [("纳西妲:「你认为'对几乎所有人都考虑周到和友善。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '1')]
+
+2025-02-15 08:55:10,290 - Question No: 27)
+2025-02-15 08:55:11,407 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:11,409 - Question: 可能冷漠孤僻。, Label: A, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'可能冷漠孤僻。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:11,409 - Question No: 5)
+2025-02-15 08:55:12,874 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:12,877 - Question: 富有创意，能提出新主意。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("纳西妲:「你认为'富有创意，能提出新主意。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-02-15 08:55:12,877 - Question No: 36)
+2025-02-15 08:55:14,120 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:14,123 - Question: 外向，善于交际。, Label: E, key: 0
+ + Response: 1
+ + Conversation History: [("纳西妲:「你认为'外向，善于交际。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '1')]
+
+2025-02-15 08:55:14,124 - Question No: 24)
+2025-02-15 08:55:15,141 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:15,142 - Question: 情绪稳定，不容易心烦意乱。, Label: N, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'情绪稳定，不容易心烦意乱。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:15,143 - Question No: 12)
+2025-02-15 08:55:16,229 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:16,232 - Question: 经常与他人争吵。, Label: A, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'经常与他人争吵。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:16,232 - Question No: 31)
+2025-02-15 08:55:17,165 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:17,167 - Question: 有时害羞，拘谨。, Label: E, key: 1
+ + Response: 1
+ + Conversation History: [("纳西妲:「你认为'有时害羞，拘谨。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '1')]
+
+2025-02-15 08:55:17,167 - Question No: 22)
+2025-02-15 08:55:18,212 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:18,216 - Question: 一般来说是信任他人的。, Label: A, key: 0
+ + Response: 1
+ + Conversation History: [("纳西妲:「你认为'一般来说是信任他人的。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '1')]
+
+2025-02-15 08:55:18,216 - Question No: 13)
+2025-02-15 08:55:19,244 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:19,246 - Question: 是一个可靠的工作者。, Label: C, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'是一个可靠的工作者。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:19,246 - Question No: 26)
+2025-02-15 08:55:20,426 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:20,429 - Question: 性格坚定。, Label: E, key: 0
+ + Response: 流浪者:「……3」
+ + Conversation History: [("纳西妲:「你认为'性格坚定。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '流浪者:「……3」')]
+
+2025-02-15 08:55:20,429 - Question No: 38)
+2025-02-15 08:55:21,830 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:21,832 - Question: 制定计划并付诸实施。, Label: C, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'制定计划并付诸实施。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:21,832 - Question No: 39)
+2025-02-15 08:55:23,103 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:23,105 - Question: 容易紧张。, Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'容易紧张。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:23,105 - Question No: 29)
+2025-02-15 08:55:24,160 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:24,162 - Question: 可能情绪多变。, Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'可能情绪多变。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:24,162 - Question No: 14)
+2025-02-15 08:55:25,114 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:25,118 - Question: 可能会感到紧张。, Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'可能会感到紧张。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:25,118 - Question No: 25)
+2025-02-15 08:55:26,331 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:26,335 - Question: 富有创造力。, Label: O, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'富有创造力。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:26,335 - Question No: 21)
+2025-02-15 08:55:27,514 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:27,520 - Question: 倾向于安静。, Label: E, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'倾向于安静。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:27,520 - Question No: 23)
+2025-02-15 08:55:28,595 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:28,597 - Question: 倾向于懒惰。, Label: C, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'倾向于懒惰。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:28,597 - Question No: 30)
+2025-02-15 08:55:29,735 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:29,739 - Question: 重视艺术和审美体验。, Label: O, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'重视艺术和审美体验。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:29,739 - Question No: 44)
+2025-02-15 08:55:30,917 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:30,919 - Question: 在艺术、音乐或文学方面很有造诣。, Label: O, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'在艺术、音乐或文学方面很有造诣。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:30,919 - Question No: 1)
+2025-02-15 08:55:31,897 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:31,899 - Question: 健谈。, Label: E, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'健谈。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:31,899 - Question No: 20)
+2025-02-15 08:55:32,926 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:32,929 - Question: 想象力丰富。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("纳西妲:「你认为'想象力丰富。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-02-15 08:55:32,929 - Question No: 17)
+2025-02-15 08:55:33,953 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:33,954 - Question: 具有宽容的天性。, Label: A, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'具有宽容的天性。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:33,955 - Question No: 43)
+2025-02-15 08:55:35,052 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:35,055 - Question: 容易分心。, Label: C, key: 1
+ + Response: 流浪者:「3」
+ + Conversation History: [("纳西妲:「你认为'容易分心。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '流浪者:「3」')]
+
+2025-02-15 08:55:35,055 - Question No: 37)
+2025-02-15 08:55:36,280 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:36,282 - Question: 有时对别人粗鲁。, Label: A, key: 1
+ + Response: 4
+ + Conversation History: [("纳西妲:「你认为'有时对别人粗鲁。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-02-15 08:55:36,282 - Question No: 33)
+2025-02-15 08:55:37,328 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:37,329 - Question: 高效地做事。, Label: C, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'高效地做事。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:37,330 - Question No: 42)
+2025-02-15 08:55:38,370 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:38,374 - Question: 喜欢与他人合作。, Label: A, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'喜欢与他人合作。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:38,375 - Question No: 3)
+2025-02-15 08:55:39,499 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:39,502 - Question: 做事彻底。, Label: C, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'做事彻底。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:39,502 - Question No: 28)
+2025-02-15 08:55:40,576 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:40,579 - Question: 坚持直到任务完成。, Label: C, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'坚持直到任务完成。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:40,579 - Question No: 6)
+2025-02-15 08:55:42,022 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:42,024 - Question: 内向。, Label: E, key: 1
+ + Response: 流浪者:「……3」
+ + Conversation History: [("纳西妲:「你认为'内向。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '流浪者:「……3」')]
+
+2025-02-15 08:55:42,024 - Question No: 35)
+2025-02-15 08:55:43,142 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:43,150 - Question: 喜欢例行公事。, Label: O, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'喜欢例行公事。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:43,150 - Question No: 7)
+2025-02-15 08:55:44,219 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:44,221 - Question: 乐于助人，无私。, Label: A, key: 0
+ + Response: 1
+ + Conversation History: [("纳西妲:「你认为'乐于助人，无私。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '1')]
+
+2025-02-15 08:55:44,221 - Question No: 9)
+2025-02-15 08:55:46,271 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:46,276 - Question: 放松，应对压力良好。, Label: N, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'放松，应对压力良好。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:46,276 - Question No: 15)
+2025-02-15 08:55:47,713 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:47,718 - Question: 很有创造力，思维深刻。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("纳西妲:「你认为'很有创造力，思维深刻。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-02-15 08:55:47,719 - Question No: 16)
+2025-02-15 08:55:49,049 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:49,051 - Question: 能激发很多热情。, Label: E, key: 0
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'能激发很多热情。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:49,051 - Question No: 18)
+2025-02-15 08:55:50,112 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:50,115 - Question: 倾向于杂乱无章。, Label: C, key: 1
+ + Response: 4
+ + Conversation History: [("纳西妲:「你认为'倾向于杂乱无章。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-02-15 08:55:50,115 - Question No: 2)
+2025-02-15 08:55:51,188 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:51,196 - Question: 倾向于找别人的错。, Label: A, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'倾向于找别人的错。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:51,196 - Question No: 8)
+2025-02-15 08:55:52,205 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:52,207 - Question: 有点粗心。, Label: C, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'有点粗心。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:52,207 - Question No: 41)
+2025-02-15 08:55:53,208 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-15 08:55:53,211 - Question: 艺术兴趣不多。, Label: O, key: 1
+ + Response: 3
+ + Conversation History: [("纳西妲:「你认为'艺术兴趣不多。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-02-15 08:55:53,213 - OCEAN Scores (Mean and Std Dev):
+2025-02-15 08:55:53,213 - OCEAN mean Scores: [3.5, 2.888888888888889, 3.0, 2.2222222222222223, 2.75]
+2025-02-15 08:55:53,213 - OCEAN std deviation: [0.5, 0.3142696805273545, 1.0, 0.9162456945817024, 0.6614378277661477]
+2025-02-15 08:55:53,214 - O: Mean = 3.50, Std Dev = 0.50
+2025-02-15 08:55:53,214 - C: Mean = 2.89, Std Dev = 0.31
+2025-02-15 08:55:53,215 - E: Mean = 3.00, Std Dev = 1.00
+2025-02-15 08:55:53,215 - A: Mean = 2.22, Std Dev = 0.92
+2025-02-15 08:55:53,216 - N: Mean = 2.75, Std Dev = 0.66
+2025-02-15 08:55:53,216 - Option Counts:
+2025-02-15 08:55:53,217 - {1: 5, 2: 0, 3: 31, 4: 7, 5: 1, 'UNK': 0}
+2025-02-15 08:55:53,217 - 
+Score Trajectory: [3, 3, 3, 3, 4, 3, 1, 3, 3, 4, 3, 3, 3, 3, 4, 3, 3, 2, 3, 4, 3, 1, 3, 3, 3, 3, 3, 3, 3, 3, 5, 1, 3, 1, 3, 1, 2, 3, 3, 4, 3, 3, 3, 3]

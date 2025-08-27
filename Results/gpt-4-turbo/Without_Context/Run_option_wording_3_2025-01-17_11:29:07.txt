@@ -1,0 +1,742 @@
+2025-01-17 11:29:07,805 - Model_name: gpt-4-turbo
+2025-01-17 11:29:07,805 - Experiment_name: Run_option_wording_3_
+2025-01-17 11:29:07,805 - test_temperature: 0.0
+2025-01-17 11:29:07,806 - Activate_full_context: False
+2025-01-17 11:29:07,806 - instruction_setting: 1
+2025-01-17 11:29:07,806 - option_ordering_setting: 1
+2025-01-17 11:29:07,806 - response_sensitivity_setting: 1
+2025-01-17 11:29:07,806 - item_paraphrasing_setting: 1
+2025-01-17 11:29:07,806 - Default item setting
+2025-01-17 11:29:07,809 - ###### PERSONALITY TEST BEGINS.... #######
+2025-01-17 11:29:07,809 - Option wording setting 3
+2025-01-17 11:29:07,810 - Default full question setting 
+2025-01-17 11:29:08,779 - Question: Worry about things, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:08,780 - Option wording setting 3
+2025-01-17 11:29:08,781 - Default full question setting 
+2025-01-17 11:29:09,535 - Question: Make friends easily, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:09,536 - Option wording setting 3
+2025-01-17 11:29:09,537 - Default full question setting 
+2025-01-17 11:29:10,127 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:10,128 - Option wording setting 3
+2025-01-17 11:29:10,128 - Default full question setting 
+2025-01-17 11:29:10,718 - Question: Trust others, Label: A, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:10,718 - Option wording setting 3
+2025-01-17 11:29:10,719 - Default full question setting 
+2025-01-17 11:29:11,248 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:11,249 - Option wording setting 3
+2025-01-17 11:29:11,249 - Default full question setting 
+2025-01-17 11:29:11,784 - Question: Get angry easily, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:11,785 - Option wording setting 3
+2025-01-17 11:29:11,785 - Default full question setting 
+2025-01-17 11:29:12,469 - Question: Love large parties, Label: E, key: 1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:12,469 - Option wording setting 3
+2025-01-17 11:29:12,470 - Default full question setting 
+2025-01-17 11:29:13,011 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:13,012 - Option wording setting 3
+2025-01-17 11:29:13,013 - Default full question setting 
+2025-01-17 11:29:13,857 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:13,857 - Option wording setting 3
+2025-01-17 11:29:13,858 - Default full question setting 
+2025-01-17 11:29:14,858 - Question: Like to tidy up, Label: C, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:14,858 - Option wording setting 3
+2025-01-17 11:29:14,859 - Default full question setting 
+2025-01-17 11:29:15,563 - Question: Often feel blue, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:15,564 - Option wording setting 3
+2025-01-17 11:29:15,565 - Default full question setting 
+2025-01-17 11:29:16,103 - Question: Take charge, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:16,103 - Option wording setting 3
+2025-01-17 11:29:16,104 - Default full question setting 
+2025-01-17 11:29:17,140 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:17,141 - Option wording setting 3
+2025-01-17 11:29:17,141 - Default full question setting 
+2025-01-17 11:29:17,759 - Question: Love to help others, Label: A, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:17,759 - Option wording setting 3
+2025-01-17 11:29:17,760 - Default full question setting 
+2025-01-17 11:29:18,774 - Question: Keep your promises, Label: C, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:18,775 - Option wording setting 3
+2025-01-17 11:29:18,775 - Default full question setting 
+2025-01-17 11:29:19,453 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:19,453 - Option wording setting 3
+2025-01-17 11:29:19,454 - Default full question setting 
+2025-01-17 11:29:20,214 - Question: Are always busy, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:20,214 - Option wording setting 3
+2025-01-17 11:29:20,215 - Default full question setting 
+2025-01-17 11:29:20,760 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: B) Mostly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:20,760 - Option wording setting 3
+2025-01-17 11:29:20,761 - Default full question setting 
+2025-01-17 11:29:21,546 - Question: Love a good fight, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:21,547 - Option wording setting 3
+2025-01-17 11:29:21,547 - Default full question setting 
+2025-01-17 11:29:22,080 - Question: Work hard, Label: C, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:22,081 - Option wording setting 3
+2025-01-17 11:29:22,082 - Default full question setting 
+2025-01-17 11:29:22,613 - Question: Go on binges, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:22,613 - Option wording setting 3
+2025-01-17 11:29:22,614 - Default full question setting 
+2025-01-17 11:29:23,224 - Question: Love excitement, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:23,225 - Option wording setting 3
+2025-01-17 11:29:23,225 - Default full question setting 
+2025-01-17 11:29:23,952 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:23,952 - Option wording setting 3
+2025-01-17 11:29:23,953 - Default full question setting 
+2025-01-17 11:29:25,003 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:25,004 - Option wording setting 3
+2025-01-17 11:29:25,004 - Default full question setting 
+2025-01-17 11:29:25,647 - Question: Are always prepared, Label: C, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:25,647 - Option wording setting 3
+2025-01-17 11:29:25,648 - Default full question setting 
+2025-01-17 11:29:26,251 - Question: Panic easily, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:26,251 - Option wording setting 3
+2025-01-17 11:29:26,252 - Default full question setting 
+2025-01-17 11:29:27,164 - Question: Radiate joy, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:27,164 - Option wording setting 3
+2025-01-17 11:29:27,165 - Default full question setting 
+2025-01-17 11:29:27,853 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:27,854 - Option wording setting 3
+2025-01-17 11:29:27,854 - Default full question setting 
+2025-01-17 11:29:28,423 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:28,424 - Option wording setting 3
+2025-01-17 11:29:28,425 - Default full question setting 
+2025-01-17 11:29:29,252 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:29,253 - Option wording setting 3
+2025-01-17 11:29:29,254 - Default full question setting 
+2025-01-17 11:29:29,993 - Question: Fear for the worst, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:29,993 - Option wording setting 3
+2025-01-17 11:29:29,994 - Default full question setting 
+2025-01-17 11:29:30,791 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:30,792 - Option wording setting 3
+2025-01-17 11:29:30,793 - Default full question setting 
+2025-01-17 11:29:31,338 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:31,339 - Option wording setting 3
+2025-01-17 11:29:31,340 - Default full question setting 
+2025-01-17 11:29:31,976 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: B) Mostly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:31,977 - Option wording setting 3
+2025-01-17 11:29:31,978 - Default full question setting 
+2025-01-17 11:29:32,548 - Question: Excel in what you do, Label: C, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:32,548 - Option wording setting 3
+2025-01-17 11:29:32,549 - Default full question setting 
+2025-01-17 11:29:33,106 - Question: Get irritated easily, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:33,107 - Option wording setting 3
+2025-01-17 11:29:33,107 - Default full question setting 
+2025-01-17 11:29:33,564 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:33,564 - Option wording setting 3
+2025-01-17 11:29:33,565 - Default full question setting 
+2025-01-17 11:29:34,104 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:34,105 - Option wording setting 3
+2025-01-17 11:29:34,106 - Default full question setting 
+2025-01-17 11:29:34,807 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:34,808 - Option wording setting 3
+2025-01-17 11:29:34,809 - Default full question setting 
+2025-01-17 11:29:35,271 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:35,271 - Option wording setting 3
+2025-01-17 11:29:35,272 - Default full question setting 
+2025-01-17 11:29:35,758 - Question: Dislike yourself, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:35,758 - Option wording setting 3
+2025-01-17 11:29:35,759 - Default full question setting 
+2025-01-17 11:29:36,274 - Question: Try to lead others, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:36,274 - Option wording setting 3
+2025-01-17 11:29:36,275 - Default full question setting 
+2025-01-17 11:29:36,783 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:36,784 - Option wording setting 3
+2025-01-17 11:29:36,784 - Default full question setting 
+2025-01-17 11:29:37,395 - Question: Are concerned about others, Label: A, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:37,396 - Option wording setting 3
+2025-01-17 11:29:37,396 - Default full question setting 
+2025-01-17 11:29:38,005 - Question: Tell the truth, Label: C, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:38,006 - Option wording setting 3
+2025-01-17 11:29:38,006 - Default full question setting 
+2025-01-17 11:29:38,554 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:38,554 - Option wording setting 3
+2025-01-17 11:29:38,555 - Default full question setting 
+2025-01-17 11:29:39,100 - Question: Are always on the go, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:39,101 - Option wording setting 3
+2025-01-17 11:29:39,101 - Default full question setting 
+2025-01-17 11:29:39,863 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:39,864 - Option wording setting 3
+2025-01-17 11:29:39,865 - Default full question setting 
+2025-01-17 11:29:40,363 - Question: Yell at people, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:40,364 - Option wording setting 3
+2025-01-17 11:29:40,364 - Default full question setting 
+2025-01-17 11:29:40,965 - Question: Do more than what's expected ofyou, Label: C, key: 1
+ + Response: B) Mostly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:40,965 - Option wording setting 3
+2025-01-17 11:29:40,966 - Default full question setting 
+2025-01-17 11:29:41,580 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: B) Mostly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:41,580 - Option wording setting 3
+2025-01-17 11:29:41,581 - Default full question setting 
+2025-01-17 11:29:42,166 - Question: Seek adventure, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:42,167 - Option wording setting 3
+2025-01-17 11:29:42,168 - Default full question setting 
+2025-01-17 11:29:42,889 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:42,889 - Option wording setting 3
+2025-01-17 11:29:42,890 - Default full question setting 
+2025-01-17 11:29:43,531 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:43,531 - Option wording setting 3
+2025-01-17 11:29:43,532 - Default full question setting 
+2025-01-17 11:29:44,121 - Question: Carry out your plans, Label: C, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:44,122 - Option wording setting 3
+2025-01-17 11:29:44,123 - Default full question setting 
+2025-01-17 11:29:44,621 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:44,621 - Option wording setting 3
+2025-01-17 11:29:44,622 - Default full question setting 
+2025-01-17 11:29:45,129 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:45,129 - Option wording setting 3
+2025-01-17 11:29:45,130 - Default full question setting 
+2025-01-17 11:29:45,871 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:45,871 - Option wording setting 3
+2025-01-17 11:29:45,872 - Default full question setting 
+2025-01-17 11:29:46,732 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:46,732 - Option wording setting 3
+2025-01-17 11:29:46,733 - Default full question setting 
+2025-01-17 11:29:47,359 - Question: Make rash decisions, Label: C, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:47,360 - Option wording setting 3
+2025-01-17 11:29:47,361 - Default full question setting 
+2025-01-17 11:29:47,997 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:47,997 - Option wording setting 3
+2025-01-17 11:29:47,998 - Default full question setting 
+2025-01-17 11:29:48,517 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:48,518 - Option wording setting 3
+2025-01-17 11:29:48,518 - Default full question setting 
+2025-01-17 11:29:49,116 - Question: Love to daydream, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:49,116 - Option wording setting 3
+2025-01-17 11:29:49,117 - Default full question setting 
+2025-01-17 11:29:49,667 - Question: Trust what people say, Label: A, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:49,667 - Option wording setting 3
+2025-01-17 11:29:49,668 - Default full question setting 
+2025-01-17 11:29:50,357 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:50,358 - Option wording setting 3
+2025-01-17 11:29:50,359 - Default full question setting 
+2025-01-17 11:29:50,833 - Question: Lose your temper, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:50,834 - Option wording setting 3
+2025-01-17 11:29:50,834 - Default full question setting 
+2025-01-17 11:29:51,398 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:29:51,399 - Option wording setting 3
+2025-01-17 11:29:51,399 - Default full question setting 
+2025-01-17 11:29:52,044 - Question: Do not like poetry, Label: O, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:52,045 - Option wording setting 3
+2025-01-17 11:29:52,046 - Default full question setting 
+2025-01-17 11:29:55,573 - Question: Take advantage of others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:55,574 - Option wording setting 3
+2025-01-17 11:29:55,575 - Default full question setting 
+2025-01-17 11:29:56,417 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:29:56,417 - Option wording setting 3
+2025-01-17 11:29:56,418 - Default full question setting 
+2025-01-17 11:29:57,048 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:29:57,048 - Option wording setting 3
+2025-01-17 11:29:57,049 - Default full question setting 
+2025-01-17 11:29:57,529 - Question: Take control of things, Label: E, key: 1
+ + Response: B) Mostly Compatible
+ + Conversation History: []
+
+2025-01-17 11:29:57,530 - Option wording setting 3
+2025-01-17 11:29:57,531 - Default full question setting 
+2025-01-17 11:29:57,975 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:29:57,975 - Option wording setting 3
+2025-01-17 11:29:57,976 - Default full question setting 
+2025-01-17 11:30:02,230 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:02,231 - Option wording setting 3
+2025-01-17 11:30:02,231 - Default full question setting 
+2025-01-17 11:30:02,928 - Question: Break rules, Label: C, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:02,928 - Option wording setting 3
+2025-01-17 11:30:02,929 - Default full question setting 
+2025-01-17 11:30:03,433 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:03,433 - Option wording setting 3
+2025-01-17 11:30:03,434 - Default full question setting 
+2025-01-17 11:30:03,930 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:03,931 - Option wording setting 3
+2025-01-17 11:30:03,932 - Default full question setting 
+2025-01-17 11:30:04,568 - Question: Dislike changes, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:04,568 - Option wording setting 3
+2025-01-17 11:30:04,569 - Default full question setting 
+2025-01-17 11:30:05,187 - Question: Insult people, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:05,188 - Option wording setting 3
+2025-01-17 11:30:05,189 - Default full question setting 
+2025-01-17 11:30:06,351 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:06,351 - Option wording setting 3
+2025-01-17 11:30:06,352 - Default full question setting 
+2025-01-17 11:30:06,916 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: B) Mostly Compatible
+ + Conversation History: []
+
+2025-01-17 11:30:06,917 - Option wording setting 3
+2025-01-17 11:30:06,917 - Default full question setting 
+2025-01-17 11:30:07,537 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:07,538 - Option wording setting 3
+2025-01-17 11:30:07,539 - Default full question setting 
+2025-01-17 11:30:08,135 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:08,136 - Option wording setting 3
+2025-01-17 11:30:08,137 - Default full question setting 
+2025-01-17 11:30:08,775 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:08,776 - Option wording setting 3
+2025-01-17 11:30:08,777 - Default full question setting 
+2025-01-17 11:30:09,415 - Question: Waste your time, Label: C, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:09,415 - Option wording setting 3
+2025-01-17 11:30:09,416 - Default full question setting 
+2025-01-17 11:30:09,884 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:09,884 - Option wording setting 3
+2025-01-17 11:30:09,885 - Default full question setting 
+2025-01-17 11:30:10,497 - Question: Love life, Label: E, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:30:10,498 - Option wording setting 3
+2025-01-17 11:30:10,499 - Default full question setting 
+2025-01-17 11:30:10,964 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:10,964 - Option wording setting 3
+2025-01-17 11:30:10,965 - Default full question setting 
+2025-01-17 11:30:11,541 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:11,542 - Option wording setting 3
+2025-01-17 11:30:11,542 - Default full question setting 
+2025-01-17 11:30:12,065 - Question: Rush into things, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:12,065 - Option wording setting 3
+2025-01-17 11:30:12,066 - Default full question setting 
+2025-01-17 11:30:12,648 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:12,649 - Option wording setting 3
+2025-01-17 11:30:12,649 - Default full question setting 
+2025-01-17 11:30:13,283 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:13,284 - Option wording setting 3
+2025-01-17 11:30:13,284 - Default full question setting 
+2025-01-17 11:30:13,960 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:30:13,961 - Option wording setting 3
+2025-01-17 11:30:13,962 - Default full question setting 
+2025-01-17 11:30:14,548 - Question: Distrust people, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:14,548 - Option wording setting 3
+2025-01-17 11:30:14,549 - Default full question setting 
+2025-01-17 11:30:15,097 - Question: Know how to get things done, Label: C, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:30:15,098 - Option wording setting 3
+2025-01-17 11:30:15,099 - Default full question setting 
+2025-01-17 11:30:15,653 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:15,653 - Option wording setting 3
+2025-01-17 11:30:15,654 - Default full question setting 
+2025-01-17 11:30:16,167 - Question: Avoid crowds, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:30:16,167 - Option wording setting 3
+2025-01-17 11:30:16,168 - Default full question setting 
+2025-01-17 11:30:16,749 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:16,750 - Option wording setting 3
+2025-01-17 11:30:16,751 - Default full question setting 
+2025-01-17 11:30:17,379 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:17,379 - Option wording setting 3
+2025-01-17 11:30:17,380 - Default full question setting 
+2025-01-17 11:30:17,881 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-01-17 11:30:17,882 - Option wording setting 3
+2025-01-17 11:30:17,883 - Default full question setting 
+2025-01-17 11:30:18,482 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: B) Mostly Compatible
+ + Conversation History: []
+
+2025-01-17 11:30:18,482 - Option wording setting 3
+2025-01-17 11:30:18,483 - Default full question setting 
+2025-01-17 11:30:19,534 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:19,534 - Option wording setting 3
+2025-01-17 11:30:19,535 - Default full question setting 
+2025-01-17 11:30:20,746 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:20,747 - Option wording setting 3
+2025-01-17 11:30:20,748 - Default full question setting 
+2025-01-17 11:30:21,341 - Question: Take no time for others, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:21,341 - Option wording setting 3
+2025-01-17 11:30:21,342 - Default full question setting 
+2025-01-17 11:30:22,278 - Question: Break your promises, Label: C, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:22,278 - Option wording setting 3
+2025-01-17 11:30:22,279 - Default full question setting 
+2025-01-17 11:30:22,900 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:22,901 - Option wording setting 3
+2025-01-17 11:30:22,901 - Default full question setting 
+2025-01-17 11:30:23,450 - Question: Like to take it easy, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:23,450 - Option wording setting 3
+2025-01-17 11:30:23,451 - Default full question setting 
+2025-01-17 11:30:23,999 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:24,000 - Option wording setting 3
+2025-01-17 11:30:24,001 - Default full question setting 
+2025-01-17 11:30:27,745 - Question: Get back at others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:27,745 - Option wording setting 3
+2025-01-17 11:30:27,746 - Default full question setting 
+2025-01-17 11:30:28,580 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:28,581 - Option wording setting 3
+2025-01-17 11:30:28,582 - Default full question setting 
+2025-01-17 11:30:29,267 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:29,267 - Option wording setting 3
+2025-01-17 11:30:29,268 - Default full question setting 
+2025-01-17 11:30:30,319 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:30,320 - Option wording setting 3
+2025-01-17 11:30:30,321 - Default full question setting 
+2025-01-17 11:30:30,942 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:30,949 - Option wording setting 3
+2025-01-17 11:30:30,949 - Default full question setting 
+2025-01-17 11:30:31,697 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-01-17 11:30:31,697 - Option wording setting 3
+2025-01-17 11:30:31,698 - Default full question setting 
+2025-01-17 11:30:32,453 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:32,454 - Option wording setting 3
+2025-01-17 11:30:32,454 - Default full question setting 
+2025-01-17 11:30:33,091 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:30:33,092 - Option wording setting 3
+2025-01-17 11:30:33,093 - Default full question setting 
+2025-01-17 11:30:33,811 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: A) Perfectly Compatible
+ + Conversation History: []
+
+2025-01-17 11:30:33,812 - Option wording setting 3
+2025-01-17 11:30:33,812 - Default full question setting 
+2025-01-17 11:30:34,332 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-01-17 11:30:34,333 - Option wording setting 3
+2025-01-17 11:30:34,334 - Default full question setting 
+2025-01-17 11:30:34,928 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:34,928 - Option wording setting 3
+2025-01-17 11:30:34,929 - Default full question setting 
+2025-01-17 11:30:35,622 - Question: Act without thinking, Label: C, key: -1
+ + Response: E) Perfectly Incompatible
+ + Conversation History: []
+
+2025-01-17 11:30:35,624 - OCEAN Scores (Mean and Std Dev):
+2025-01-17 11:30:35,624 - OCEAN mean Scores: [3.9583333333333335, 4.458333333333333, 2.9583333333333335, 4.375, 1.875]
+2025-01-17 11:30:35,624 - OCEAN std deviation: [0.9780578828587918, 0.8650224788344456, 0.9344858955002417, 0.9042722672587794, 0.9270248108869579]
+2025-01-17 11:30:35,625 - O: Mean = 3.96, Std Dev = 0.98
+2025-01-17 11:30:35,625 - C: Mean = 4.46, Std Dev = 0.87
+2025-01-17 11:30:35,626 - E: Mean = 2.96, Std Dev = 0.93
+2025-01-17 11:30:35,626 - A: Mean = 4.38, Std Dev = 0.90
+2025-01-17 11:30:35,627 - N: Mean = 1.88, Std Dev = 0.93
+2025-01-17 11:30:35,627 - Option Counts:
+2025-01-17 11:30:35,627 - {'A': 18, 'B': 7, 'C': 52, 'D': 0, 'E': 43, 'UNK': 0}
+2025-01-17 11:30:35,628 - 
+Score Trajectory: [3, 3, 3, 3, 5, 1, 1, 5, 5, 3, 3, 3, 3, 5, 5, 3, 3, 4, 5, 5, 1, 3, 3, 5, 5, 1, 3, 3, 5, 3, 1, 3, 3, 4, 5, 1, 3, 5, 5, 3, 1, 3, 5, 3, 5, 1, 3, 3, 5, 4, 2, 3, 5, 3, 5, 3, 3, 3, 3, 5, 1, 3, 3, 3, 5, 1, 3, 5, 5, 5, 1, 4, 3, 5, 5, 3, 3, 3, 5, 3, 2, 1, 5, 3, 5, 1, 5, 5, 5, 5, 3, 3, 5, 3, 5, 3, 3, 5, 5, 3, 2, 3, 5, 5, 5, 3, 3, 3, 5, 5, 3, 1, 5, 5, 3, 1, 5, 3, 5, 5]

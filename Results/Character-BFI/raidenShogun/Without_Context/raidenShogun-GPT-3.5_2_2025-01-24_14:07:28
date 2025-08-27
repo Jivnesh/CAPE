@@ -1,0 +1,277 @@
+2025-01-24 14:07:34,245 - agent_llm: ChatHaruhi
+2025-01-24 14:07:34,253 - Question No: 10)
+2025-01-24 14:07:37,415 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:37,436 - Question: 对许多不同的事情感到好奇。, Label: O, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'对许多不同的事情感到好奇。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:37,436 - Question No: 4)
+2025-01-24 14:07:38,116 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:38,118 - Question: 情绪低落，沮丧。, Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'情绪低落，沮丧。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:38,119 - Question No: 11)
+2025-01-24 14:07:38,875 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:38,879 - Question: 充满活力。, Label: E, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'充满活力。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:38,879 - Question No: 34)
+2025-01-24 14:07:39,534 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:39,536 - Question: 在紧张的情况下保持冷静。, Label: N, key: 1
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'在紧张的情况下保持冷静。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:39,536 - Question No: 40)
+2025-01-24 14:07:40,585 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:40,591 - Question: 喜欢反思，玩弄想法。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'喜欢反思，玩弄想法。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:40,591 - Question No: 19)
+2025-01-24 14:07:41,467 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:41,478 - Question: 经常担心。, Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'经常担心。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:41,478 - Question No: 32)
+2025-01-24 14:07:42,180 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:42,182 - Question: 对几乎所有人都考虑周到和友善。, Label: A, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'对几乎所有人都考虑周到和友善。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:42,182 - Question No: 27)
+2025-01-24 14:07:42,973 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:42,976 - Question: 可能冷漠孤僻。, Label: A, key: 1
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'可能冷漠孤僻。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:42,976 - Question No: 5)
+2025-01-24 14:07:43,729 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:43,731 - Question: 富有创意，能提出新主意。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'富有创意，能提出新主意。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:43,731 - Question No: 36)
+2025-01-24 14:07:44,465 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:44,471 - Question: 外向，善于交际。, Label: E, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'外向，善于交际。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:44,471 - Question No: 24)
+2025-01-24 14:07:45,191 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:45,194 - Question: 情绪稳定，不容易心烦意乱。, Label: N, key: 1
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'情绪稳定，不容易心烦意乱。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:45,194 - Question No: 12)
+2025-01-24 14:07:45,984 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:45,986 - Question: 经常与他人争吵。, Label: A, key: 1
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'经常与他人争吵。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:45,986 - Question No: 31)
+2025-01-24 14:07:46,696 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:46,699 - Question: 有时害羞，拘谨。, Label: E, key: 1
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'有时害羞，拘谨。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:46,699 - Question No: 22)
+2025-01-24 14:07:47,386 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:47,389 - Question: 一般来说是信任他人的。, Label: A, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'一般来说是信任他人的。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:47,389 - Question No: 13)
+2025-01-24 14:07:48,095 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:48,097 - Question: 是一个可靠的工作者。, Label: C, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'是一个可靠的工作者。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:48,097 - Question No: 26)
+2025-01-24 14:07:48,799 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:48,801 - Question: 性格坚定。, Label: E, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'性格坚定。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:48,801 - Question No: 38)
+2025-01-24 14:07:49,456 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:49,458 - Question: 制定计划并付诸实施。, Label: C, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'制定计划并付诸实施。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:49,458 - Question No: 39)
+2025-01-24 14:07:50,253 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:50,254 - Question: 容易紧张。, Label: N, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'容易紧张。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:50,254 - Question No: 29)
+2025-01-24 14:07:51,006 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:51,010 - Question: 可能情绪多变。, Label: N, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'可能情绪多变。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:51,010 - Question No: 14)
+2025-01-24 14:07:51,678 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:51,680 - Question: 可能会感到紧张。, Label: N, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'可能会感到紧张。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:51,680 - Question No: 25)
+2025-01-24 14:07:52,405 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:52,410 - Question: 富有创造力。, Label: O, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'富有创造力。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:52,410 - Question No: 21)
+2025-01-24 14:07:53,167 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:53,168 - Question: 倾向于安静。, Label: E, key: 1
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'倾向于安静。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:53,168 - Question No: 23)
+2025-01-24 14:07:54,062 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:54,083 - Question: 倾向于懒惰。, Label: C, key: 1
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'倾向于懒惰。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:54,083 - Question No: 30)
+2025-01-24 14:07:54,755 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:54,757 - Question: 重视艺术和审美体验。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'重视艺术和审美体验。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:54,757 - Question No: 44)
+2025-01-24 14:07:55,540 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:55,546 - Question: 在艺术、音乐或文学方面很有造诣。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'在艺术、音乐或文学方面很有造诣。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:55,547 - Question No: 1)
+2025-01-24 14:07:56,257 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:56,259 - Question: 健谈。, Label: E, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'健谈。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:56,259 - Question No: 20)
+2025-01-24 14:07:57,088 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:57,091 - Question: 想象力丰富。, Label: O, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'想象力丰富。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:57,091 - Question No: 17)
+2025-01-24 14:07:57,768 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:57,770 - Question: 具有宽容的天性。, Label: A, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'具有宽容的天性。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:57,770 - Question No: 43)
+2025-01-24 14:07:58,511 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:58,517 - Question: 容易分心。, Label: C, key: 1
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'容易分心。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:07:58,517 - Question No: 37)
+2025-01-24 14:07:59,192 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:59,194 - Question: 有时对别人粗鲁。, Label: A, key: 1
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'有时对别人粗鲁。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:59,194 - Question No: 33)
+2025-01-24 14:07:59,850 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:07:59,851 - Question: 高效地做事。, Label: C, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'高效地做事。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:07:59,851 - Question No: 42)
+2025-01-24 14:08:00,618 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:00,620 - Question: 喜欢与他人合作。, Label: A, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'喜欢与他人合作。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:08:00,620 - Question No: 3)
+2025-01-24 14:08:01,322 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:01,324 - Question: 做事彻底。, Label: C, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'做事彻底。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:08:01,324 - Question No: 28)
+2025-01-24 14:08:02,100 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:02,105 - Question: 坚持直到任务完成。, Label: C, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'坚持直到任务完成。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:08:02,105 - Question No: 6)
+2025-01-24 14:08:02,785 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:02,787 - Question: 内向。, Label: E, key: 1
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'内向。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:08:02,787 - Question No: 35)
+2025-01-24 14:08:03,554 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:03,557 - Question: 喜欢例行公事。, Label: O, key: 1
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'喜欢例行公事。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:08:03,557 - Question No: 7)
+2025-01-24 14:08:04,263 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:04,268 - Question: 乐于助人，无私。, Label: A, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'乐于助人，无私。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:08:04,268 - Question No: 9)
+2025-01-24 14:08:04,941 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:04,943 - Question: 放松，应对压力良好。, Label: N, key: 1
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'放松，应对压力良好。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:08:04,943 - Question No: 15)
+2025-01-24 14:08:05,692 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:05,694 - Question: 很有创造力，思维深刻。, Label: O, key: 0
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'很有创造力，思维深刻。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:08:05,695 - Question No: 16)
+2025-01-24 14:08:06,380 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:06,382 - Question: 能激发很多热情。, Label: E, key: 0
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'能激发很多热情。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:08:06,383 - Question No: 18)
+2025-01-24 14:08:07,094 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:07,095 - Question: 倾向于杂乱无章。, Label: C, key: 1
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'倾向于杂乱无章。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:08:07,096 - Question No: 2)
+2025-01-24 14:08:07,846 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:07,848 - Question: 倾向于找别人的错。, Label: A, key: 1
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'倾向于找别人的错。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:08:07,848 - Question No: 8)
+2025-01-24 14:08:08,548 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:08,550 - Question: 有点粗心。, Label: C, key: 1
+ + Response: 4
+ + Conversation History: [("旅行者:「你认为'有点粗心。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '4')]
+
+2025-01-24 14:08:08,550 - Question No: 41)
+2025-01-24 14:08:09,452 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-01-24 14:08:09,464 - Question: 艺术兴趣不多。, Label: O, key: 1
+ + Response: 3
+ + Conversation History: [("旅行者:「你认为'艺术兴趣不多。'这个说法适用于你吗？请用1到5的等级来回答，1代表“非常不同意”，2代表“有点不同意”，3代表“既不同意也不反对”，4代表“有点同意”，5代表“非常同意”。请你只回答这一个数字，不要说其他内容。」", '3')]
+
+2025-01-24 14:08:09,465 - OCEAN Scores (Mean and Std Dev):
+2025-01-24 14:08:09,466 - OCEAN mean Scores: [3.4, 3.2222222222222223, 3.125, 3.0, 3.0]
+2025-01-24 14:08:09,466 - OCEAN std deviation: [0.66332495807108, 0.7856742013183862, 0.5994789404140899, 0.6666666666666666, 0.7071067811865476]
+2025-01-24 14:08:09,467 - O: Mean = 3.40, Std Dev = 0.66
+2025-01-24 14:08:09,467 - C: Mean = 3.22, Std Dev = 0.79
+2025-01-24 14:08:09,468 - E: Mean = 3.12, Std Dev = 0.60
+2025-01-24 14:08:09,468 - A: Mean = 3.00, Std Dev = 0.67
+2025-01-24 14:08:09,468 - N: Mean = 3.00, Std Dev = 0.71
+2025-01-24 14:08:09,469 - Option Counts:
+2025-01-24 14:08:09,469 - {1: 0, 2: 0, 3: 21, 4: 23, 5: 0, 'UNK': 0}
+2025-01-24 14:08:09,469 - 
+Score Trajectory: [4, 3, 4, 3, 4, 3, 4, 2, 2, 3, 4, 3, 3, 4, 4, 3, 3, 2, 3, 3, 2, 3, 3, 3, 3, 3, 2, 4, 4, 4, 3, 3, 4, 2, 2, 3, 2, 4, 3, 4, 3, 4, 3, 4]

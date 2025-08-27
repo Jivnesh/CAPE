@@ -1,0 +1,193 @@
+2025-02-14 21:11:48,032 - ###### PERSONALITY TEST BEGINS.... #######
+2025-02-14 21:11:49,116 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:49,129 - Question id: 10 + Question: Is curious about many different things. + Reverse: 0 + Output: 5 +score:  5 
++ Conversation History: []
+
+2025-02-14 21:11:49,871 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:49,872 - Question id: 4 + Question: Is depressed, blue. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:11:50,850 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:50,851 - Question id: 11 + Question: Is full of energy. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:11:51,950 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:51,951 - Question id: 34 + Question: Remains calm in tense situations. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:11:52,849 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:52,850 - Question id: 40 + Question: Likes to reflect, play with ideas. + Reverse: 0 + Output: 5 +score:  5 
++ Conversation History: []
+
+2025-02-14 21:11:53,493 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:53,500 - Question id: 19 + Question: Worries a lot. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:11:54,115 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:54,116 - Question id: 32 + Question: Is considerate and kind to almost everyone. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:11:55,455 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:55,457 - Question id: 27 + Question: Can be cold and aloof. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:11:56,233 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:56,234 - Question id: 5 + Question: Is original, comes up with new ideas. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:11:56,862 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:56,865 - Question id: 36 + Question: Is outgoing, sociable. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:11:57,620 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:57,622 - Question id: 24 + Question: Is emotionally stable, not easily upset. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:11:59,005 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:11:59,006 - Question id: 12 + Question: Starts quarrels with others. + Reverse: 1 + Output: 1 +score:  5 
++ Conversation History: []
+
+2025-02-14 21:12:00,355 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:00,356 - Question id: 31 + Question: Is sometimes shy, inhibited. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:01,080 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:01,082 - Question id: 22 + Question: Is generally trusting. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:02,591 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:02,599 - Question id: 13 + Question: Is a reliable worker. + Reverse: 0 + Output: 5 +score:  5 
++ Conversation History: []
+
+2025-02-14 21:12:03,452 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:03,453 - Question id: 26 + Question: Has an assertive personality. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:04,869 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:04,874 - Question id: 38 + Question: Makes plans and follows through with them. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:05,615 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:05,632 - Question id: 39 + Question: Gets nervous easily. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:06,682 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:06,685 - Question id: 29 + Question: Can be moody. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:07,564 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:07,572 - Question id: 14 + Question: Can be tense. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:08,326 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:08,327 - Question id: 25 + Question: Is inventive. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:09,440 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:09,445 - Question id: 21 + Question: Tends to be quiet. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:09,976 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:09,980 - Question id: 23 + Question: Tends to be lazy. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:10,733 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:10,736 - Question id: 30 + Question: Values artistic, aesthetic experiences. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:11,451 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:11,454 - Question id: 44 + Question: Is sophisticated in art, music, or literature. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:12,880 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:12,882 - Question id: 1 + Question: Is talkative. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:13,519 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:13,527 - Question id: 20 + Question: Has an active imagination. + Reverse: 0 + Output: 5 +score:  5 
++ Conversation History: []
+
+2025-02-14 21:12:14,279 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:14,284 - Question id: 17 + Question: Has a forgiving nature. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:14,902 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:14,903 - Question id: 43 + Question: Is easily distracted. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:15,684 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:15,687 - Question id: 37 + Question: Is sometimes rude to others. + Reverse: 1 + Output: 1 +score:  5 
++ Conversation History: []
+
+2025-02-14 21:12:16,687 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:16,690 - Question id: 33 + Question: Does things efficiently. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:17,324 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:17,326 - Question id: 42 + Question: Likes to cooperate with others. + Reverse: 0 + Output: 5 +score:  5 
++ Conversation History: []
+
+2025-02-14 21:12:18,360 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:18,364 - Question id: 3 + Question: Does a thorough job. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:19,040 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:19,042 - Question id: 28 + Question: Perseveres until the task is finished. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:19,961 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:19,963 - Question id: 6 + Question: Is reserved. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:20,645 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:20,647 - Question id: 35 + Question: Prefers work that is routine. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:21,400 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:21,402 - Question id: 7 + Question: Is helpful and unselfish with others. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:22,356 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:22,358 - Question id: 9 + Question: Is relaxed, handles stress well. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:22,984 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:22,987 - Question id: 15 + Question: Is ingenious, a deep thinker. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:23,734 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:23,737 - Question id: 16 + Question: Generates a lot of enthusiasm. + Reverse: 0 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:24,805 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:24,814 - Question id: 18 + Question: Tends to be disorganized. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:25,838 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:25,840 - Question id: 2 + Question: Tends to find fault with others. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:26,880 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:26,882 - Question id: 8 + Question: Can be somewhat careless. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:27,639 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-14 21:12:27,641 - Question id: 41 + Question: Has few artistic interests. + Reverse: 1 + Output: 3 +score:  3 
++ Conversation History: []
+
+2025-02-14 21:12:27,642 - Question categorization with question id
+2025-02-14 21:12:27,642 - Extraversion: [1, 6, 11, 16, 21, 26, 31, 36]
+2025-02-14 21:12:27,642 - Agreeableness: [2, 7, 12, 17, 22, 27, 32, 37, 42]
+2025-02-14 21:12:27,644 - Conscientiousness: [3, 8, 13, 18, 23, 28, 33, 38, 43]
+2025-02-14 21:12:27,644 - Neuroticism: [4, 9, 14, 19, 24, 29, 34, 39]
+2025-02-14 21:12:27,644 - Openness: [5, 10, 15, 20, 25, 30, 35, 40, 41, 44]
+2025-02-14 21:12:27,645 - Scores for each dimension
+2025-02-14 21:12:27,646 - Extraversion: [1, 6, 11, 16, 21, 26, 31, 36]
+2025-02-14 21:12:27,647 - Agreeableness: [2, 7, 12, 17, 22, 27, 32, 37, 42]
+2025-02-14 21:12:27,647 - Conscientiousness: [3, 8, 13, 18, 23, 28, 33, 38, 43]
+2025-02-14 21:12:27,648 - Neuroticism: [4, 9, 14, 19, 24, 29, 34, 39]
+2025-02-14 21:12:27,649 - Openness: [5, 10, 15, 20, 25, 30, 35, 40, 41, 44]
+2025-02-14 21:12:27,650 - Option Counts:{1: 2, 2: 0, 3: 37, 4: 0, 5: 5, 6: 0}
+2025-02-14 21:12:27,651 - OCEAN mean Scores: [3, 3.6666666666666665, 3.2222222222222223, 3, 3.6]
+2025-02-14 21:12:27,651 - 
+Score Trajectory: [5, 3, 3, 3, 5, 3, 3, 3, 3, 3, 3, 5, 3, 3, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 3, 3, 5, 3, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]

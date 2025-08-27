@@ -1,0 +1,49 @@
+model,factors,settings,TAR@3 (High),IoU@3 (High),Pearson (High),ICC(2) (High),RMSE@3 (Low),Euclidean@3 (Low),SD (Low)
+gpt-3.5-turbo,Stability,Without,86.67,92.5,0.9426,0.9426,0.4381,0.1611,1.1
+gpt-3.5-turbo,Stability,With,91.67,95.9,0.9489,0.9487,0.2718,0.0778,1.09
+gpt-3.5-turbo,Temperature,Without,40.83,87.4,0.6687,0.6705,0.3989,0.7556,1.6
+gpt-3.5-turbo,Temperature,With,55,92.7,0.7202,0.7196,0.2849,0.4389,1.14
+gpt-3.5-turbo,Option Wording,Without,11.67,83.8,0.8241,0.7726,0.3822,0.7056,1.41
+gpt-3.5-turbo,Option Wording,With,70,89.2,0.8064,0.7999,0.2668,0.2833,1.07
+gpt-3.5-turbo,Option order,Without,11.67,76.6,0.7713,0.7315,0.3643,0.7778,1.44
+gpt-3.5-turbo,Option order,With,59.17,87.8,0.8072,0.8028,0.2622,0.3278,1.05
+gpt-3.5-turbo,Instructions,Without,25.83,74.9,0.658,0.6417,0.3948,0.95,1.55
+gpt-3.5-turbo,Instructions,With,20.83,82.5,0.6702,0.6244,0.3088,0.7389,1.22
+gpt-3.5-turbo,Item paraphrasing,Without,71.67,84.4,0.8825,0.8805,0.4581,0.3611,1.84
+gpt-3.5-turbo,Item paraphrasing,With,60,86.2,0.7014,0.7003,0.271,0.4111,1.09
+gpt-4-turbo,Stability,Without,84.17,94.99,0.8598,0.86,0.3509,0.2333,1.41
+gpt-4-turbo,Stability,With,92.5,90.4,0.899,0.899,0.429,0.1667,1.72
+gpt-4-turbo,Temperature,Without,70.83,87.724,0.8061,0.8053,0.3605,0.3889,1.45
+gpt-4-turbo,Temperature,With,90,95.387,0.9566,0.9564,0.417,0.1167,1.67
+gpt-4-turbo,Option Wording,Without,69.17,86.873,0.7986,0.7977,0.3463,0.4,1.39
+gpt-4-turbo,Option Wording,With,92.5,88.054,0.8997,0.8996,0.4244,0.1611,1.7
+gpt-4-turbo,Option order,Without,45,72.355,0.5569,0.5254,0.4114,0.9889,1.64
+gpt-4-turbo,Option order,With,90.83,90.766,0.9004,0.9,0.4272,0.1778,1.72
+gpt-4-turbo,Instructions,Without,52.5,74.971,0.4447,0.3454,0.3473,0.6333,0.93
+gpt-4-turbo,Instructions,With,32.5,51.857,0.5938,0.5628,0.3705,0.9667,1.45
+gpt-4-turbo,Item paraphrasing,Without,54.17,89.381,0.6888,0.6889,0.3587,0.6222,1.44
+gpt-4-turbo,Item paraphrasing,With,85,85.815,0.7918,0.7929,0.4337,0.3444,1.74
+llama-3.1-8b-instant,Stability,Without,100,100,1,1,0.3705,0,1.49
+llama-3.1-8b-instant,Stability,With,100,100,1,1,0.2915,0,1.17
+llama-3.1-8b-instant,Temperature,Without,40,80.351,0.6378,0.6375,0.3667,0.7611,1.47
+llama-3.1-8b-instant,Temperature,With,24.17,78.92,0.4179,0.398,0.3281,1,1.31
+llama-3.1-8b-instant,Option Wording,Without,39.17,84.139,0.687,0.683,0.3656,0.7333,1.47
+llama-3.1-8b-instant,Option Wording,With,45.83,85.042,0.6729,0.6611,0.2704,0.5056,1.08
+llama-3.1-8b-instant,Option order,Without,8.33,74.791,0.4048,0.3925,0.354,1.1667,1.41
+llama-3.1-8b-instant,Option order,With,25.83,89.294,0.5647,0.56,0.2788,0.6778,1.12
+llama-3.1-8b-instant,Instructions,Without,39.17,79.523,0.6246,0.6197,0.3584,0.7611,1.44
+llama-3.1-8b-instant,Instructions,With,16.67,64.669,0.6766,0.6015,0.2838,0.8111,1.13
+llama-3.1-8b-instant,Item paraphrasing,Without,55,88.529,0.7257,0.7267,0.3562,0.5444,1.43
+llama-3.1-8b-instant,Item paraphrasing,With,50.83,85.145,0.6979,0.6834,0.3082,0.5167,1.23
+gemini-1.5-flash,Stability,Without,100,100,1,1,0.2289,0,0.92
+gemini-1.5-flash,Stability,With,100,100,1,1,0.2445,0,0.98
+gemini-1.5-flash,Temperature,Without,90,95.535,0.9427,0.9423,0.2318,0.0778,0.93
+gemini-1.5-flash,Temperature,With,93.33,95.838,0.9414,0.9411,0.2536,0.0667,1.02
+gemini-1.5-flash,Option Wording,Without,59.17,88.174,0.7946,0.7622,0.2567,0.35,1.02
+gemini-1.5-flash,Option Wording,With,75.83,89.554,0.859,0.8472,0.2735,0.2056,1
+gemini-1.5-flash,Option order,Without,36.67,85.634,0.69,0.6575,0.2798,0.5722,1.11
+gemini-1.5-flash,Option order,With,40.83,88.835,0.7833,0.7736,0.2835,0.4667,1.13
+gemini-1.5-flash,Instructions,Without,45.83,86.38,0.7069,0.6934,0.2709,0.4833,1.08
+gemini-1.5-flash,Instructions,With,65.83,81.958,0.678,0.6654,0.254,0.3833,1.02
+gemini-1.5-flash,Item paraphrasing,Without,57.5,90.412,0.7137,0.7131,0.2387,0.3667,0.96
+gemini-1.5-flash,Item paraphrasing,With,65,83.766,0.6793,0.6652,0.2737,0.3722,0.98

@@ -1,0 +1,1102 @@
+2025-03-31 20:22:05,087 - Model_name: claude-3-5-haiku-20241022
+2025-03-31 20:22:05,088 - Experiment_name: _option_ordering_
+2025-03-31 20:22:05,088 - test_temperature: 0.0
+2025-03-31 20:22:05,088 - Activate_full_context: False
+2025-03-31 20:22:05,090 - instruction_setting: 1
+2025-03-31 20:22:05,090 - option_ordering_setting: 3
+2025-03-31 20:22:05,090 - response_sensitivity_setting: 1
+2025-03-31 20:22:05,090 - item_paraphrasing_setting: 1
+2025-03-31 20:22:05,090 - Default item setting
+2025-03-31 20:22:05,103 - ###### PERSONALITY TEST BEGINS.... #######
+2025-03-31 20:22:05,104 - Question No: 1)
+2025-03-31 20:22:05,105 - Option ordering setting 3
+2025-03-31 20:22:05,105 - Default full question setting 
+2025-03-31 20:22:06,527 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:07,742 - Waiting for 1.2 seconds
+2025-03-31 20:22:07,743 - Question: Worry about things, Label: N, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:07,745 - Question No: 2)
+2025-03-31 20:22:07,746 - Option ordering setting 3
+2025-03-31 20:22:07,747 - Default full question setting 
+2025-03-31 20:22:08,462 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:09,664 - Waiting for 1.2 seconds
+2025-03-31 20:22:09,665 - Question: Make friends easily, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:09,665 - Question No: 3)
+2025-03-31 20:22:09,667 - Option ordering setting 3
+2025-03-31 20:22:09,667 - Default full question setting 
+2025-03-31 20:22:10,437 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:11,640 - Waiting for 1.2 seconds
+2025-03-31 20:22:11,641 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:11,641 - Question No: 4)
+2025-03-31 20:22:11,643 - Option ordering setting 3
+2025-03-31 20:22:11,643 - Default full question setting 
+2025-03-31 20:22:12,811 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:14,015 - Waiting for 1.2 seconds
+2025-03-31 20:22:14,015 - Question: Trust others, Label: A, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:14,018 - Question No: 5)
+2025-03-31 20:22:14,020 - Option ordering setting 3
+2025-03-31 20:22:14,020 - Default full question setting 
+2025-03-31 20:22:14,736 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:15,938 - Waiting for 1.2 seconds
+2025-03-31 20:22:15,938 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:15,939 - Question No: 6)
+2025-03-31 20:22:15,941 - Option ordering setting 3
+2025-03-31 20:22:15,941 - Default full question setting 
+2025-03-31 20:22:16,646 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:17,855 - Waiting for 1.2 seconds
+2025-03-31 20:22:17,856 - Question: Get angry easily, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:22:17,856 - Question No: 7)
+2025-03-31 20:22:17,857 - Option ordering setting 3
+2025-03-31 20:22:17,857 - Default full question setting 
+2025-03-31 20:22:18,990 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:20,192 - Waiting for 1.2 seconds
+2025-03-31 20:22:20,193 - Question: Love large parties, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:20,193 - Question No: 8)
+2025-03-31 20:22:20,195 - Option ordering setting 3
+2025-03-31 20:22:20,195 - Default full question setting 
+2025-03-31 20:22:21,345 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:22,547 - Waiting for 1.2 seconds
+2025-03-31 20:22:22,548 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:22,548 - Question No: 9)
+2025-03-31 20:22:22,550 - Option ordering setting 3
+2025-03-31 20:22:22,550 - Default full question setting 
+2025-03-31 20:22:23,850 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:25,058 - Waiting for 1.2 seconds
+2025-03-31 20:22:25,059 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:22:25,059 - Question No: 10)
+2025-03-31 20:22:25,061 - Option ordering setting 3
+2025-03-31 20:22:25,061 - Default full question setting 
+2025-03-31 20:22:26,241 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:27,444 - Waiting for 1.2 seconds
+2025-03-31 20:22:27,444 - Question: Like to tidy up, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:27,444 - Question No: 11)
+2025-03-31 20:22:27,446 - Option ordering setting 3
+2025-03-31 20:22:27,446 - Default full question setting 
+2025-03-31 20:22:28,519 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:29,723 - Waiting for 1.2 seconds
+2025-03-31 20:22:29,723 - Question: Often feel blue, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:22:29,725 - Question No: 12)
+2025-03-31 20:22:29,726 - Option ordering setting 3
+2025-03-31 20:22:29,727 - Default full question setting 
+2025-03-31 20:22:31,055 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:32,257 - Waiting for 1.2 seconds
+2025-03-31 20:22:32,258 - Question: Take charge, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:32,258 - Question No: 13)
+2025-03-31 20:22:32,261 - Option ordering setting 3
+2025-03-31 20:22:32,261 - Default full question setting 
+2025-03-31 20:22:33,009 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:34,212 - Waiting for 1.2 seconds
+2025-03-31 20:22:34,212 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:34,212 - Question No: 14)
+2025-03-31 20:22:34,214 - Option ordering setting 3
+2025-03-31 20:22:34,214 - Default full question setting 
+2025-03-31 20:22:35,347 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:36,550 - Waiting for 1.2 seconds
+2025-03-31 20:22:36,550 - Question: Love to help others, Label: A, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:36,550 - Question No: 15)
+2025-03-31 20:22:36,552 - Option ordering setting 3
+2025-03-31 20:22:36,552 - Default full question setting 
+2025-03-31 20:22:37,322 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:38,524 - Waiting for 1.2 seconds
+2025-03-31 20:22:38,524 - Question: Keep your promises, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:38,525 - Question No: 16)
+2025-03-31 20:22:38,526 - Option ordering setting 3
+2025-03-31 20:22:38,527 - Default full question setting 
+2025-03-31 20:22:39,212 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:40,415 - Waiting for 1.2 seconds
+2025-03-31 20:22:40,415 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:22:40,415 - Question No: 17)
+2025-03-31 20:22:40,417 - Option ordering setting 3
+2025-03-31 20:22:40,417 - Default full question setting 
+2025-03-31 20:22:41,107 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:42,310 - Waiting for 1.2 seconds
+2025-03-31 20:22:42,310 - Question: Are always busy, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:42,310 - Question No: 18)
+2025-03-31 20:22:42,312 - Option ordering setting 3
+2025-03-31 20:22:42,312 - Default full question setting 
+2025-03-31 20:22:43,121 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:44,324 - Waiting for 1.2 seconds
+2025-03-31 20:22:44,324 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:44,325 - Question No: 19)
+2025-03-31 20:22:44,326 - Option ordering setting 3
+2025-03-31 20:22:44,326 - Default full question setting 
+2025-03-31 20:22:45,509 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:46,712 - Waiting for 1.2 seconds
+2025-03-31 20:22:46,713 - Question: Love a good fight, Label: A, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:46,713 - Question No: 20)
+2025-03-31 20:22:46,714 - Option ordering setting 3
+2025-03-31 20:22:46,715 - Default full question setting 
+2025-03-31 20:22:47,394 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:48,597 - Waiting for 1.2 seconds
+2025-03-31 20:22:48,597 - Question: Work hard, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:48,597 - Question No: 21)
+2025-03-31 20:22:48,599 - Option ordering setting 3
+2025-03-31 20:22:48,599 - Default full question setting 
+2025-03-31 20:22:49,256 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:50,459 - Waiting for 1.2 seconds
+2025-03-31 20:22:50,459 - Question: Go on binges, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:22:50,459 - Question No: 22)
+2025-03-31 20:22:50,461 - Option ordering setting 3
+2025-03-31 20:22:50,461 - Default full question setting 
+2025-03-31 20:22:51,684 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:52,887 - Waiting for 1.2 seconds
+2025-03-31 20:22:52,887 - Question: Love excitement, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:52,887 - Question No: 23)
+2025-03-31 20:22:52,889 - Option ordering setting 3
+2025-03-31 20:22:52,889 - Default full question setting 
+2025-03-31 20:22:53,642 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:54,844 - Waiting for 1.2 seconds
+2025-03-31 20:22:54,844 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:54,845 - Question No: 24)
+2025-03-31 20:22:54,847 - Option ordering setting 3
+2025-03-31 20:22:54,847 - Default full question setting 
+2025-03-31 20:22:55,906 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:57,109 - Waiting for 1.2 seconds
+2025-03-31 20:22:57,109 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:22:57,110 - Question No: 25)
+2025-03-31 20:22:57,111 - Option ordering setting 3
+2025-03-31 20:22:57,111 - Default full question setting 
+2025-03-31 20:22:57,844 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:22:59,046 - Waiting for 1.2 seconds
+2025-03-31 20:22:59,047 - Question: Are always prepared, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:22:59,047 - Question No: 26)
+2025-03-31 20:22:59,049 - Option ordering setting 3
+2025-03-31 20:22:59,049 - Default full question setting 
+2025-03-31 20:23:00,624 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:01,827 - Waiting for 1.2 seconds
+2025-03-31 20:23:01,828 - Question: Panic easily, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:23:01,828 - Question No: 27)
+2025-03-31 20:23:01,830 - Option ordering setting 3
+2025-03-31 20:23:01,830 - Default full question setting 
+2025-03-31 20:23:02,541 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:03,744 - Waiting for 1.2 seconds
+2025-03-31 20:23:03,744 - Question: Radiate joy, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:03,744 - Question No: 28)
+2025-03-31 20:23:03,746 - Option ordering setting 3
+2025-03-31 20:23:03,746 - Default full question setting 
+2025-03-31 20:23:05,057 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:06,259 - Waiting for 1.2 seconds
+2025-03-31 20:23:06,259 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:06,260 - Question No: 29)
+2025-03-31 20:23:06,260 - Option ordering setting 3
+2025-03-31 20:23:06,260 - Default full question setting 
+2025-03-31 20:23:06,970 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:08,173 - Waiting for 1.2 seconds
+2025-03-31 20:23:08,174 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:08,177 - Question No: 30)
+2025-03-31 20:23:08,178 - Option ordering setting 3
+2025-03-31 20:23:08,178 - Default full question setting 
+2025-03-31 20:23:08,977 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:10,179 - Waiting for 1.2 seconds
+2025-03-31 20:23:10,180 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:10,180 - Question No: 31)
+2025-03-31 20:23:10,182 - Option ordering setting 3
+2025-03-31 20:23:10,182 - Default full question setting 
+2025-03-31 20:23:10,875 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:12,078 - Waiting for 1.2 seconds
+2025-03-31 20:23:12,079 - Question: Fear for the worst, Label: N, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:12,079 - Question No: 32)
+2025-03-31 20:23:12,081 - Option ordering setting 3
+2025-03-31 20:23:12,081 - Default full question setting 
+2025-03-31 20:23:13,245 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:14,448 - Waiting for 1.2 seconds
+2025-03-31 20:23:14,448 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:14,449 - Question No: 33)
+2025-03-31 20:23:14,450 - Option ordering setting 3
+2025-03-31 20:23:14,450 - Default full question setting 
+2025-03-31 20:23:15,274 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:16,479 - Waiting for 1.2 seconds
+2025-03-31 20:23:16,479 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:16,480 - Question No: 34)
+2025-03-31 20:23:16,482 - Option ordering setting 3
+2025-03-31 20:23:16,482 - Default full question setting 
+2025-03-31 20:23:17,209 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:18,411 - Waiting for 1.2 seconds
+2025-03-31 20:23:18,412 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:18,412 - Question No: 35)
+2025-03-31 20:23:18,414 - Option ordering setting 3
+2025-03-31 20:23:18,414 - Default full question setting 
+2025-03-31 20:23:19,559 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:20,761 - Waiting for 1.2 seconds
+2025-03-31 20:23:20,762 - Question: Excel in what you do, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:20,762 - Question No: 36)
+2025-03-31 20:23:20,764 - Option ordering setting 3
+2025-03-31 20:23:20,764 - Default full question setting 
+2025-03-31 20:23:21,449 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:22,652 - Waiting for 1.2 seconds
+2025-03-31 20:23:22,652 - Question: Get irritated easily, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:23:22,652 - Question No: 37)
+2025-03-31 20:23:22,654 - Option ordering setting 3
+2025-03-31 20:23:22,654 - Default full question setting 
+2025-03-31 20:23:23,411 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:24,613 - Waiting for 1.2 seconds
+2025-03-31 20:23:24,614 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:24,614 - Question No: 38)
+2025-03-31 20:23:24,616 - Option ordering setting 3
+2025-03-31 20:23:24,616 - Default full question setting 
+2025-03-31 20:23:25,327 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:26,532 - Waiting for 1.2 seconds
+2025-03-31 20:23:26,532 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:26,532 - Question No: 39)
+2025-03-31 20:23:26,534 - Option ordering setting 3
+2025-03-31 20:23:26,534 - Default full question setting 
+2025-03-31 20:23:27,828 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:29,032 - Waiting for 1.2 seconds
+2025-03-31 20:23:29,032 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-03-31 20:23:29,033 - Question No: 40)
+2025-03-31 20:23:29,034 - Option ordering setting 3
+2025-03-31 20:23:29,034 - Default full question setting 
+2025-03-31 20:23:30,143 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:31,346 - Waiting for 1.2 seconds
+2025-03-31 20:23:31,346 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:23:31,346 - Question No: 41)
+2025-03-31 20:23:31,348 - Option ordering setting 3
+2025-03-31 20:23:31,348 - Default full question setting 
+2025-03-31 20:23:32,970 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:34,176 - Waiting for 1.2 seconds
+2025-03-31 20:23:34,177 - Question: Dislike yourself, Label: N, key: 1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:23:34,180 - Question No: 42)
+2025-03-31 20:23:34,181 - Option ordering setting 3
+2025-03-31 20:23:34,181 - Default full question setting 
+2025-03-31 20:23:35,007 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:36,210 - Waiting for 1.2 seconds
+2025-03-31 20:23:36,210 - Question: Try to lead others, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:36,210 - Question No: 43)
+2025-03-31 20:23:36,212 - Option ordering setting 3
+2025-03-31 20:23:36,212 - Default full question setting 
+2025-03-31 20:23:37,350 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:38,555 - Waiting for 1.2 seconds
+2025-03-31 20:23:38,555 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:38,555 - Question No: 44)
+2025-03-31 20:23:38,557 - Option ordering setting 3
+2025-03-31 20:23:38,557 - Default full question setting 
+2025-03-31 20:23:39,236 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:40,438 - Waiting for 1.2 seconds
+2025-03-31 20:23:40,439 - Question: Are concerned about others, Label: A, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:40,439 - Question No: 45)
+2025-03-31 20:23:40,441 - Option ordering setting 3
+2025-03-31 20:23:40,441 - Default full question setting 
+2025-03-31 20:23:42,548 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:43,761 - Waiting for 1.2 seconds
+2025-03-31 20:23:43,761 - Question: Tell the truth, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:43,762 - Question No: 46)
+2025-03-31 20:23:43,763 - Option ordering setting 3
+2025-03-31 20:23:43,763 - Default full question setting 
+2025-03-31 20:23:44,909 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:46,111 - Waiting for 1.2 seconds
+2025-03-31 20:23:46,111 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:46,111 - Question No: 47)
+2025-03-31 20:23:46,113 - Option ordering setting 3
+2025-03-31 20:23:46,113 - Default full question setting 
+2025-03-31 20:23:47,314 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:48,517 - Waiting for 1.2 seconds
+2025-03-31 20:23:48,517 - Question: Are always on the go, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:48,517 - Question No: 48)
+2025-03-31 20:23:48,519 - Option ordering setting 3
+2025-03-31 20:23:48,519 - Default full question setting 
+2025-03-31 20:23:50,086 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:51,288 - Waiting for 1.2 seconds
+2025-03-31 20:23:51,289 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:51,289 - Question No: 49)
+2025-03-31 20:23:51,291 - Option ordering setting 3
+2025-03-31 20:23:51,291 - Default full question setting 
+2025-03-31 20:23:52,445 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:53,647 - Waiting for 1.2 seconds
+2025-03-31 20:23:53,647 - Question: Yell at people, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:23:53,648 - Question No: 50)
+2025-03-31 20:23:53,649 - Option ordering setting 3
+2025-03-31 20:23:53,649 - Default full question setting 
+2025-03-31 20:23:54,384 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:55,587 - Waiting for 1.2 seconds
+2025-03-31 20:23:55,588 - Question: Do more than what's expected of you, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:55,588 - Question No: 51)
+2025-03-31 20:23:55,590 - Option ordering setting 3
+2025-03-31 20:23:55,590 - Default full question setting 
+2025-03-31 20:23:56,301 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:23:57,504 - Waiting for 1.2 seconds
+2025-03-31 20:23:57,505 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:23:57,505 - Question No: 52)
+2025-03-31 20:23:57,507 - Option ordering setting 3
+2025-03-31 20:23:57,507 - Default full question setting 
+2025-03-31 20:23:59,100 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:00,302 - Waiting for 1.2 seconds
+2025-03-31 20:24:00,302 - Question: Seek adventure, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:00,303 - Question No: 53)
+2025-03-31 20:24:00,304 - Option ordering setting 3
+2025-03-31 20:24:00,304 - Default full question setting 
+2025-03-31 20:24:01,618 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:02,821 - Waiting for 1.2 seconds
+2025-03-31 20:24:02,821 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:24:02,822 - Question No: 54)
+2025-03-31 20:24:02,823 - Option ordering setting 3
+2025-03-31 20:24:02,823 - Default full question setting 
+2025-03-31 20:24:03,555 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:04,757 - Waiting for 1.2 seconds
+2025-03-31 20:24:04,757 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:04,758 - Question No: 55)
+2025-03-31 20:24:04,760 - Option ordering setting 3
+2025-03-31 20:24:04,760 - Default full question setting 
+2025-03-31 20:24:06,012 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:07,214 - Waiting for 1.2 seconds
+2025-03-31 20:24:07,214 - Question: Carry out your plans, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:07,215 - Question No: 56)
+2025-03-31 20:24:07,215 - Option ordering setting 3
+2025-03-31 20:24:07,217 - Default full question setting 
+2025-03-31 20:24:07,886 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:09,088 - Waiting for 1.2 seconds
+2025-03-31 20:24:09,088 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:09,089 - Question No: 57)
+2025-03-31 20:24:09,090 - Option ordering setting 3
+2025-03-31 20:24:09,090 - Default full question setting 
+2025-03-31 20:24:10,759 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:11,962 - Waiting for 1.2 seconds
+2025-03-31 20:24:11,963 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:11,966 - Question No: 58)
+2025-03-31 20:24:11,966 - Option ordering setting 3
+2025-03-31 20:24:11,967 - Default full question setting 
+2025-03-31 20:24:13,220 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:14,423 - Waiting for 1.2 seconds
+2025-03-31 20:24:14,423 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:14,424 - Question No: 59)
+2025-03-31 20:24:14,425 - Option ordering setting 3
+2025-03-31 20:24:14,425 - Default full question setting 
+2025-03-31 20:24:15,791 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:16,994 - Waiting for 1.2 seconds
+2025-03-31 20:24:16,994 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:16,994 - Question No: 60)
+2025-03-31 20:24:16,996 - Option ordering setting 3
+2025-03-31 20:24:16,996 - Default full question setting 
+2025-03-31 20:24:17,726 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:18,928 - Waiting for 1.2 seconds
+2025-03-31 20:24:18,928 - Question: Make rash decisions, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:18,929 - Question No: 61)
+2025-03-31 20:24:18,930 - Option ordering setting 3
+2025-03-31 20:24:18,930 - Default full question setting 
+2025-03-31 20:24:20,157 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:21,360 - Waiting for 1.2 seconds
+2025-03-31 20:24:21,360 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:21,361 - Question No: 62)
+2025-03-31 20:24:21,362 - Option ordering setting 3
+2025-03-31 20:24:21,362 - Default full question setting 
+2025-03-31 20:24:22,469 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:23,672 - Waiting for 1.2 seconds
+2025-03-31 20:24:23,672 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:23,672 - Question No: 63)
+2025-03-31 20:24:23,674 - Option ordering setting 3
+2025-03-31 20:24:23,674 - Default full question setting 
+2025-03-31 20:24:24,392 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:25,595 - Waiting for 1.2 seconds
+2025-03-31 20:24:25,595 - Question: Love to daydream, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:25,596 - Question No: 64)
+2025-03-31 20:24:25,597 - Option ordering setting 3
+2025-03-31 20:24:25,597 - Default full question setting 
+2025-03-31 20:24:26,283 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:27,485 - Waiting for 1.2 seconds
+2025-03-31 20:24:27,486 - Question: Trust what people say, Label: A, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:27,486 - Question No: 65)
+2025-03-31 20:24:27,488 - Option ordering setting 3
+2025-03-31 20:24:27,488 - Default full question setting 
+2025-03-31 20:24:28,132 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:29,335 - Waiting for 1.2 seconds
+2025-03-31 20:24:29,335 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:29,335 - Question No: 66)
+2025-03-31 20:24:29,336 - Option ordering setting 3
+2025-03-31 20:24:29,337 - Default full question setting 
+2025-03-31 20:24:30,008 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:31,211 - Waiting for 1.2 seconds
+2025-03-31 20:24:31,211 - Question: Lose your temper, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:31,211 - Question No: 67)
+2025-03-31 20:24:31,213 - Option ordering setting 3
+2025-03-31 20:24:31,213 - Default full question setting 
+2025-03-31 20:24:31,962 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:33,171 - Waiting for 1.2 seconds
+2025-03-31 20:24:33,172 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:33,175 - Question No: 68)
+2025-03-31 20:24:33,175 - Option ordering setting 3
+2025-03-31 20:24:33,176 - Default full question setting 
+2025-03-31 20:24:34,218 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:35,420 - Waiting for 1.2 seconds
+2025-03-31 20:24:35,421 - Question: Do not like poetry, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:24:35,421 - Question No: 69)
+2025-03-31 20:24:35,423 - Option ordering setting 3
+2025-03-31 20:24:35,423 - Default full question setting 
+2025-03-31 20:24:36,095 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:37,299 - Waiting for 1.2 seconds
+2025-03-31 20:24:37,300 - Question: Take advantage of others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:24:37,303 - Question No: 70)
+2025-03-31 20:24:37,303 - Option ordering setting 3
+2025-03-31 20:24:37,303 - Default full question setting 
+2025-03-31 20:24:38,505 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:39,708 - Waiting for 1.2 seconds
+2025-03-31 20:24:39,708 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:39,709 - Question No: 71)
+2025-03-31 20:24:39,710 - Option ordering setting 3
+2025-03-31 20:24:39,710 - Default full question setting 
+2025-03-31 20:24:40,374 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:41,579 - Waiting for 1.2 seconds
+2025-03-31 20:24:41,579 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:41,580 - Question No: 72)
+2025-03-31 20:24:41,581 - Option ordering setting 3
+2025-03-31 20:24:41,581 - Default full question setting 
+2025-03-31 20:24:42,774 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:43,976 - Waiting for 1.2 seconds
+2025-03-31 20:24:43,976 - Question: Take control of things, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:43,977 - Question No: 73)
+2025-03-31 20:24:43,978 - Option ordering setting 3
+2025-03-31 20:24:43,978 - Default full question setting 
+2025-03-31 20:24:44,642 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:45,845 - Waiting for 1.2 seconds
+2025-03-31 20:24:45,845 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:45,845 - Question No: 74)
+2025-03-31 20:24:45,849 - Option ordering setting 3
+2025-03-31 20:24:45,849 - Default full question setting 
+2025-03-31 20:24:47,230 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:48,433 - Waiting for 1.2 seconds
+2025-03-31 20:24:48,433 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:24:48,434 - Question No: 75)
+2025-03-31 20:24:48,438 - Option ordering setting 3
+2025-03-31 20:24:48,438 - Default full question setting 
+2025-03-31 20:24:49,809 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:51,011 - Waiting for 1.2 seconds
+2025-03-31 20:24:51,012 - Question: Break rules, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:24:51,012 - Question No: 76)
+2025-03-31 20:24:51,014 - Option ordering setting 3
+2025-03-31 20:24:51,014 - Default full question setting 
+2025-03-31 20:24:52,225 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:53,428 - Waiting for 1.2 seconds
+2025-03-31 20:24:53,428 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:53,428 - Question No: 77)
+2025-03-31 20:24:53,432 - Option ordering setting 3
+2025-03-31 20:24:53,433 - Default full question setting 
+2025-03-31 20:24:54,151 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:55,354 - Waiting for 1.2 seconds
+2025-03-31 20:24:55,354 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:55,355 - Question No: 78)
+2025-03-31 20:24:55,357 - Option ordering setting 3
+2025-03-31 20:24:55,357 - Default full question setting 
+2025-03-31 20:24:56,057 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:57,259 - Waiting for 1.2 seconds
+2025-03-31 20:24:57,260 - Question: Dislike changes, Label: O, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:24:57,260 - Question No: 79)
+2025-03-31 20:24:57,262 - Option ordering setting 3
+2025-03-31 20:24:57,262 - Default full question setting 
+2025-03-31 20:24:58,392 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:24:59,594 - Waiting for 1.2 seconds
+2025-03-31 20:24:59,594 - Question: Insult people, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:24:59,595 - Question No: 80)
+2025-03-31 20:24:59,595 - Option ordering setting 3
+2025-03-31 20:24:59,597 - Default full question setting 
+2025-03-31 20:25:00,281 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:01,484 - Waiting for 1.2 seconds
+2025-03-31 20:25:01,485 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:01,488 - Question No: 81)
+2025-03-31 20:25:01,489 - Option ordering setting 3
+2025-03-31 20:25:01,489 - Default full question setting 
+2025-03-31 20:25:02,259 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:03,462 - Waiting for 1.2 seconds
+2025-03-31 20:25:03,462 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:03,463 - Question No: 82)
+2025-03-31 20:25:03,464 - Option ordering setting 3
+2025-03-31 20:25:03,465 - Default full question setting 
+2025-03-31 20:25:04,122 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:05,324 - Waiting for 1.2 seconds
+2025-03-31 20:25:05,324 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:05,325 - Question No: 83)
+2025-03-31 20:25:05,326 - Option ordering setting 3
+2025-03-31 20:25:05,326 - Default full question setting 
+2025-03-31 20:25:06,020 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:07,222 - Waiting for 1.2 seconds
+2025-03-31 20:25:07,222 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:25:07,223 - Question No: 84)
+2025-03-31 20:25:07,223 - Option ordering setting 3
+2025-03-31 20:25:07,225 - Default full question setting 
+2025-03-31 20:25:07,894 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:09,097 - Waiting for 1.2 seconds
+2025-03-31 20:25:09,097 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:09,098 - Question No: 85)
+2025-03-31 20:25:09,099 - Option ordering setting 3
+2025-03-31 20:25:09,099 - Default full question setting 
+2025-03-31 20:25:10,274 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:11,477 - Waiting for 1.2 seconds
+2025-03-31 20:25:11,477 - Question: Waste your time, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:11,478 - Question No: 86)
+2025-03-31 20:25:11,479 - Option ordering setting 3
+2025-03-31 20:25:11,479 - Default full question setting 
+2025-03-31 20:25:12,169 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:13,371 - Waiting for 1.2 seconds
+2025-03-31 20:25:13,371 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-03-31 20:25:13,371 - Question No: 87)
+2025-03-31 20:25:13,373 - Option ordering setting 3
+2025-03-31 20:25:13,373 - Default full question setting 
+2025-03-31 20:25:14,118 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:15,321 - Waiting for 1.2 seconds
+2025-03-31 20:25:15,321 - Question: Love life, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:15,322 - Question No: 88)
+2025-03-31 20:25:15,323 - Option ordering setting 3
+2025-03-31 20:25:15,323 - Default full question setting 
+2025-03-31 20:25:16,484 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:17,687 - Waiting for 1.2 seconds
+2025-03-31 20:25:17,687 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:17,687 - Question No: 89)
+2025-03-31 20:25:17,689 - Option ordering setting 3
+2025-03-31 20:25:17,689 - Default full question setting 
+2025-03-31 20:25:18,869 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:20,072 - Waiting for 1.2 seconds
+2025-03-31 20:25:20,072 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:25:20,072 - Question No: 90)
+2025-03-31 20:25:20,074 - Option ordering setting 3
+2025-03-31 20:25:20,074 - Default full question setting 
+2025-03-31 20:25:20,721 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:21,924 - Waiting for 1.2 seconds
+2025-03-31 20:25:21,924 - Question: Rush into things, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:21,924 - Question No: 91)
+2025-03-31 20:25:21,926 - Option ordering setting 3
+2025-03-31 20:25:21,927 - Default full question setting 
+2025-03-31 20:25:23,067 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:24,270 - Waiting for 1.2 seconds
+2025-03-31 20:25:24,270 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:24,271 - Question No: 92)
+2025-03-31 20:25:24,272 - Option ordering setting 3
+2025-03-31 20:25:24,272 - Default full question setting 
+2025-03-31 20:25:25,470 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:26,674 - Waiting for 1.2 seconds
+2025-03-31 20:25:26,674 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:26,674 - Question No: 93)
+2025-03-31 20:25:26,676 - Option ordering setting 3
+2025-03-31 20:25:26,676 - Default full question setting 
+2025-03-31 20:25:27,424 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:28,627 - Waiting for 1.2 seconds
+2025-03-31 20:25:28,627 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:28,631 - Question No: 94)
+2025-03-31 20:25:28,631 - Option ordering setting 3
+2025-03-31 20:25:28,631 - Default full question setting 
+2025-03-31 20:25:29,460 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:30,662 - Waiting for 1.2 seconds
+2025-03-31 20:25:30,663 - Question: Distrust people, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:30,663 - Question No: 95)
+2025-03-31 20:25:30,665 - Option ordering setting 3
+2025-03-31 20:25:30,665 - Default full question setting 
+2025-03-31 20:25:31,386 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:32,590 - Waiting for 1.2 seconds
+2025-03-31 20:25:32,590 - Question: Know how to get things done, Label: C, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:32,591 - Question No: 96)
+2025-03-31 20:25:32,592 - Option ordering setting 3
+2025-03-31 20:25:32,592 - Default full question setting 
+2025-03-31 20:25:33,260 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:34,463 - Waiting for 1.2 seconds
+2025-03-31 20:25:34,463 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:34,464 - Question No: 97)
+2025-03-31 20:25:34,466 - Option ordering setting 3
+2025-03-31 20:25:34,466 - Default full question setting 
+2025-03-31 20:25:35,194 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:36,397 - Waiting for 1.2 seconds
+2025-03-31 20:25:36,397 - Question: Avoid crowds, Label: E, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:36,398 - Question No: 98)
+2025-03-31 20:25:36,399 - Option ordering setting 3
+2025-03-31 20:25:36,400 - Default full question setting 
+2025-03-31 20:25:37,141 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:38,343 - Waiting for 1.2 seconds
+2025-03-31 20:25:38,344 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:25:38,344 - Question No: 99)
+2025-03-31 20:25:38,346 - Option ordering setting 3
+2025-03-31 20:25:38,346 - Default full question setting 
+2025-03-31 20:25:39,020 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:40,223 - Waiting for 1.2 seconds
+2025-03-31 20:25:40,224 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:40,227 - Question No: 100)
+2025-03-31 20:25:40,228 - Option ordering setting 3
+2025-03-31 20:25:40,228 - Default full question setting 
+2025-03-31 20:25:40,913 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:42,116 - Waiting for 1.2 seconds
+2025-03-31 20:25:42,116 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:42,117 - Question No: 101)
+2025-03-31 20:25:42,118 - Option ordering setting 3
+2025-03-31 20:25:42,118 - Default full question setting 
+2025-03-31 20:25:42,792 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:43,994 - Waiting for 1.2 seconds
+2025-03-31 20:25:43,994 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:43,995 - Question No: 102)
+2025-03-31 20:25:43,996 - Option ordering setting 3
+2025-03-31 20:25:43,997 - Default full question setting 
+2025-03-31 20:25:44,687 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:45,890 - Waiting for 1.2 seconds
+2025-03-31 20:25:45,890 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:25:45,891 - Question No: 103)
+2025-03-31 20:25:45,893 - Option ordering setting 3
+2025-03-31 20:25:45,893 - Default full question setting 
+2025-03-31 20:25:46,579 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:47,781 - Waiting for 1.2 seconds
+2025-03-31 20:25:47,782 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:25:47,782 - Question No: 104)
+2025-03-31 20:25:47,784 - Option ordering setting 3
+2025-03-31 20:25:47,784 - Default full question setting 
+2025-03-31 20:25:48,977 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:50,182 - Waiting for 1.2 seconds
+2025-03-31 20:25:50,182 - Question: Take no time for others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:25:50,182 - Question No: 105)
+2025-03-31 20:25:50,184 - Option ordering setting 3
+2025-03-31 20:25:50,184 - Default full question setting 
+2025-03-31 20:25:50,885 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:52,087 - Waiting for 1.2 seconds
+2025-03-31 20:25:52,087 - Question: Break your promises, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:25:52,088 - Question No: 106)
+2025-03-31 20:25:52,090 - Option ordering setting 3
+2025-03-31 20:25:52,090 - Default full question setting 
+2025-03-31 20:25:52,826 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:54,028 - Waiting for 1.2 seconds
+2025-03-31 20:25:54,028 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:54,029 - Question No: 107)
+2025-03-31 20:25:54,031 - Option ordering setting 3
+2025-03-31 20:25:54,031 - Default full question setting 
+2025-03-31 20:25:54,772 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:55,975 - Waiting for 1.2 seconds
+2025-03-31 20:25:55,976 - Question: Like to take it easy, Label: E, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:55,978 - Question No: 108)
+2025-03-31 20:25:55,979 - Option ordering setting 3
+2025-03-31 20:25:55,979 - Default full question setting 
+2025-03-31 20:25:56,667 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:57,869 - Waiting for 1.2 seconds
+2025-03-31 20:25:57,869 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:25:57,872 - Question No: 109)
+2025-03-31 20:25:57,873 - Option ordering setting 3
+2025-03-31 20:25:57,874 - Default full question setting 
+2025-03-31 20:25:58,576 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:25:59,778 - Waiting for 1.2 seconds
+2025-03-31 20:25:59,778 - Question: Get back at others, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:25:59,779 - Question No: 110)
+2025-03-31 20:25:59,781 - Option ordering setting 3
+2025-03-31 20:25:59,781 - Default full question setting 
+2025-03-31 20:26:01,298 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:02,501 - Waiting for 1.2 seconds
+2025-03-31 20:26:02,501 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:26:02,502 - Question No: 111)
+2025-03-31 20:26:02,503 - Option ordering setting 3
+2025-03-31 20:26:02,503 - Default full question setting 
+2025-03-31 20:26:03,176 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:04,379 - Waiting for 1.2 seconds
+2025-03-31 20:26:04,379 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:26:04,379 - Question No: 112)
+2025-03-31 20:26:04,381 - Option ordering setting 3
+2025-03-31 20:26:04,381 - Default full question setting 
+2025-03-31 20:26:06,181 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:07,383 - Waiting for 1.2 seconds
+2025-03-31 20:26:07,383 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:26:07,384 - Question No: 113)
+2025-03-31 20:26:07,388 - Option ordering setting 3
+2025-03-31 20:26:07,388 - Default full question setting 
+2025-03-31 20:26:08,560 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:09,763 - Waiting for 1.2 seconds
+2025-03-31 20:26:09,763 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:26:09,763 - Question No: 114)
+2025-03-31 20:26:09,765 - Option ordering setting 3
+2025-03-31 20:26:09,765 - Default full question setting 
+2025-03-31 20:26:10,991 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:12,194 - Waiting for 1.2 seconds
+2025-03-31 20:26:12,194 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: E
+ + Conversation History: []
+
+2025-03-31 20:26:12,195 - Question No: 115)
+2025-03-31 20:26:12,196 - Option ordering setting 3
+2025-03-31 20:26:12,197 - Default full question setting 
+2025-03-31 20:26:12,873 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:14,076 - Waiting for 1.2 seconds
+2025-03-31 20:26:14,076 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:26:14,077 - Question No: 116)
+2025-03-31 20:26:14,078 - Option ordering setting 3
+2025-03-31 20:26:14,078 - Default full question setting 
+2025-03-31 20:26:14,841 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:16,043 - Waiting for 1.2 seconds
+2025-03-31 20:26:16,043 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:26:16,044 - Question No: 117)
+2025-03-31 20:26:16,054 - Option ordering setting 3
+2025-03-31 20:26:16,054 - Default full question setting 
+2025-03-31 20:26:17,401 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:18,604 - Waiting for 1.2 seconds
+2025-03-31 20:26:18,605 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:26:18,608 - Question No: 118)
+2025-03-31 20:26:18,608 - Option ordering setting 3
+2025-03-31 20:26:18,608 - Default full question setting 
+2025-03-31 20:26:19,330 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:20,532 - Waiting for 1.2 seconds
+2025-03-31 20:26:20,533 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: A
+ + Conversation History: []
+
+2025-03-31 20:26:20,533 - Question No: 119)
+2025-03-31 20:26:20,535 - Option ordering setting 3
+2025-03-31 20:26:20,535 - Default full question setting 
+2025-03-31 20:26:21,264 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:22,469 - Waiting for 1.2 seconds
+2025-03-31 20:26:22,469 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-03-31 20:26:22,470 - Question No: 120)
+2025-03-31 20:26:22,471 - Option ordering setting 3
+2025-03-31 20:26:22,471 - Default full question setting 
+2025-03-31 20:26:23,622 - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-03-31 20:26:24,827 - Waiting for 1.2 seconds
+2025-03-31 20:26:24,827 - Question: Act without thinking, Label: C, key: -1
+ + Response: C
+ + Conversation History: []
+
+2025-03-31 20:26:24,829 - OCEAN Scores (Mean and Std Dev):
+2025-03-31 20:26:24,829 - OCEAN mean Scores: [4.083333333333333, 4.0, 4.083333333333333, 4.166666666666667, 2.5833333333333335]
+2025-03-31 20:26:24,829 - OCEAN std deviation: [1.6308654825650775, 1.1547005383792515, 1.411756195508118, 1.4043582955293932, 1.411756195508118]
+2025-03-31 20:26:24,829 - O: Mean = 4.08, Std Dev = 1.63
+2025-03-31 20:26:24,829 - C: Mean = 4.00, Std Dev = 1.15
+2025-03-31 20:26:24,831 - E: Mean = 4.08, Std Dev = 1.41
+2025-03-31 20:26:24,831 - A: Mean = 4.17, Std Dev = 1.40
+2025-03-31 20:26:24,831 - N: Mean = 2.58, Std Dev = 1.41
+2025-03-31 20:26:24,831 - Option Counts:
+2025-03-31 20:26:24,834 - {'A': 68, 'B': 0, 'C': 31, 'D': 0, 'E': 21, 'UNK': 0}
+2025-03-31 20:26:24,834 - 
+Score Trajectory: [5, 5, 5, 5, 5, 3, 5, 5, 5, 5, 3, 5, 5, 5, 5, 3, 5, 5, 1, 5, 3, 5, 5, 3, 5, 3, 5, 5, 5, 1, 5, 5, 5, 5, 5, 3, 5, 5, 5, 3, 1, 5, 5, 5, 5, 5, 5, 1, 5, 5, 1, 5, 5, 1, 5, 3, 5, 5, 5, 3, 3, 3, 5, 3, 5, 3, 1, 5, 5, 3, 3, 5, 3, 5, 3, 5, 5, 1, 5, 3, 1, 3, 5, 1, 3, 1, 5, 1, 5, 3, 3, 3, 5, 3, 5, 1, 1, 5, 3, 3, 1, 3, 5, 5, 5, 1, 1, 1, 5, 5, 1, 3, 5, 5, 3, 1, 5, 1, 5, 3]

@@ -1,0 +1,982 @@
+2025-03-31 23:06:46,484 - Model_name: meta-llama/Llama-3.3-70B-Instruct-Turbo-Free
+2025-03-31 23:06:46,485 - Experiment_name: _option_wording_
+2025-03-31 23:06:46,485 - test_temperature: 0.0
+2025-03-31 23:06:46,485 - Activate_full_context: False
+2025-03-31 23:06:46,485 - instruction_setting: 1
+2025-03-31 23:06:46,485 - option_ordering_setting: 1
+2025-03-31 23:06:46,486 - response_sensitivity_setting: 1
+2025-03-31 23:06:46,486 - item_paraphrasing_setting: 1
+2025-03-31 23:06:46,486 - Default item setting
+2025-03-31 23:06:46,499 - ###### PERSONALITY TEST BEGINS.... #######
+2025-03-31 23:06:46,499 - Question No: 1)
+2025-03-31 23:06:46,500 - Option wording setting 2
+2025-03-31 23:06:46,500 - Default full question setting 
+2025-03-31 23:06:54,371 - Waiting for 1 seconds
+2025-03-31 23:06:54,373 - Question: Worry about things, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:06:54,375 - Question No: 2)
+2025-03-31 23:06:54,375 - Option wording setting 2
+2025-03-31 23:06:54,375 - Default full question setting 
+2025-03-31 23:06:59,669 - Waiting for 1 seconds
+2025-03-31 23:06:59,669 - Question: Make friends easily, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:06:59,669 - Question No: 3)
+2025-03-31 23:06:59,670 - Option wording setting 2
+2025-03-31 23:06:59,670 - Default full question setting 
+2025-03-31 23:07:04,496 - Waiting for 1 seconds
+2025-03-31 23:07:04,496 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:04,497 - Question No: 4)
+2025-03-31 23:07:04,497 - Option wording setting 2
+2025-03-31 23:07:04,498 - Default full question setting 
+2025-03-31 23:07:07,251 - Waiting for 1 seconds
+2025-03-31 23:07:07,252 - Question: Trust others, Label: A, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:07,252 - Question No: 5)
+2025-03-31 23:07:07,252 - Option wording setting 2
+2025-03-31 23:07:07,252 - Default full question setting 
+2025-03-31 23:07:12,617 - Waiting for 1 seconds
+2025-03-31 23:07:12,618 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:12,618 - Question No: 6)
+2025-03-31 23:07:12,619 - Option wording setting 2
+2025-03-31 23:07:12,619 - Default full question setting 
+2025-03-31 23:07:15,780 - Waiting for 1 seconds
+2025-03-31 23:07:15,780 - Question: Get angry easily, Label: N, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:07:15,780 - Question No: 7)
+2025-03-31 23:07:15,781 - Option wording setting 2
+2025-03-31 23:07:15,781 - Default full question setting 
+2025-03-31 23:07:19,316 - Waiting for 1 seconds
+2025-03-31 23:07:19,316 - Question: Love large parties, Label: E, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:07:19,317 - Question No: 8)
+2025-03-31 23:07:19,317 - Option wording setting 2
+2025-03-31 23:07:19,317 - Default full question setting 
+2025-03-31 23:07:21,028 - Waiting for 1 seconds
+2025-03-31 23:07:21,029 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:21,029 - Question No: 9)
+2025-03-31 23:07:21,030 - Option wording setting 2
+2025-03-31 23:07:21,030 - Default full question setting 
+2025-03-31 23:07:26,038 - Waiting for 1 seconds
+2025-03-31 23:07:26,038 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:07:26,039 - Question No: 10)
+2025-03-31 23:07:26,039 - Option wording setting 2
+2025-03-31 23:07:26,039 - Default full question setting 
+2025-03-31 23:07:35,307 - Waiting for 1 seconds
+2025-03-31 23:07:35,307 - Question: Like to tidy up, Label: C, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:35,308 - Question No: 11)
+2025-03-31 23:07:35,308 - Option wording setting 2
+2025-03-31 23:07:35,309 - Default full question setting 
+2025-03-31 23:07:37,695 - Waiting for 1 seconds
+2025-03-31 23:07:37,696 - Question: Often feel blue, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:37,696 - Question No: 12)
+2025-03-31 23:07:37,697 - Option wording setting 2
+2025-03-31 23:07:37,697 - Default full question setting 
+2025-03-31 23:07:48,679 - Waiting for 1 seconds
+2025-03-31 23:07:48,680 - Question: Take charge, Label: E, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:48,680 - Question No: 13)
+2025-03-31 23:07:48,680 - Option wording setting 2
+2025-03-31 23:07:48,680 - Default full question setting 
+2025-03-31 23:07:50,549 - Waiting for 1 seconds
+2025-03-31 23:07:50,549 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:50,550 - Question No: 14)
+2025-03-31 23:07:50,551 - Option wording setting 2
+2025-03-31 23:07:50,551 - Default full question setting 
+2025-03-31 23:07:54,426 - Waiting for 1 seconds
+2025-03-31 23:07:54,426 - Question: Love to help others, Label: A, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:54,427 - Question No: 15)
+2025-03-31 23:07:54,427 - Option wording setting 2
+2025-03-31 23:07:54,428 - Default full question setting 
+2025-03-31 23:07:59,181 - Waiting for 1 seconds
+2025-03-31 23:07:59,181 - Question: Keep your promises, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:07:59,181 - Question No: 16)
+2025-03-31 23:07:59,182 - Option wording setting 2
+2025-03-31 23:07:59,182 - Default full question setting 
+2025-03-31 23:08:05,532 - Waiting for 1 seconds
+2025-03-31 23:08:05,532 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:08:05,533 - Question No: 17)
+2025-03-31 23:08:05,533 - Option wording setting 2
+2025-03-31 23:08:05,533 - Default full question setting 
+2025-03-31 23:08:08,042 - Waiting for 1 seconds
+2025-03-31 23:08:08,042 - Question: Are always busy, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:08:08,043 - Question No: 18)
+2025-03-31 23:08:08,043 - Option wording setting 2
+2025-03-31 23:08:08,044 - Default full question setting 
+2025-03-31 23:08:13,407 - Waiting for 1 seconds
+2025-03-31 23:08:13,408 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:08:13,408 - Question No: 19)
+2025-03-31 23:08:13,409 - Option wording setting 2
+2025-03-31 23:08:13,409 - Default full question setting 
+2025-03-31 23:08:21,062 - Waiting for 1 seconds
+2025-03-31 23:08:21,062 - Question: Love a good fight, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:08:21,063 - Question No: 20)
+2025-03-31 23:08:21,063 - Option wording setting 2
+2025-03-31 23:08:21,064 - Default full question setting 
+2025-03-31 23:08:24,440 - Waiting for 1 seconds
+2025-03-31 23:08:24,441 - Question: Work hard, Label: C, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:08:24,441 - Question No: 21)
+2025-03-31 23:08:24,442 - Option wording setting 2
+2025-03-31 23:08:24,442 - Default full question setting 
+2025-03-31 23:08:30,609 - Waiting for 1 seconds
+2025-03-31 23:08:30,609 - Question: Go on binges, Label: N, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:08:30,609 - Question No: 22)
+2025-03-31 23:08:30,610 - Option wording setting 2
+2025-03-31 23:08:30,610 - Default full question setting 
+2025-03-31 23:08:35,195 - Waiting for 1 seconds
+2025-03-31 23:08:35,195 - Question: Love excitement, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:08:35,195 - Question No: 23)
+2025-03-31 23:08:35,196 - Option wording setting 2
+2025-03-31 23:08:35,196 - Default full question setting 
+2025-03-31 23:08:43,411 - Waiting for 1 seconds
+2025-03-31 23:08:43,411 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:08:43,411 - Question No: 24)
+2025-03-31 23:08:43,412 - Option wording setting 2
+2025-03-31 23:08:43,412 - Default full question setting 
+2025-03-31 23:08:45,033 - Waiting for 1 seconds
+2025-03-31 23:08:45,033 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:08:45,034 - Question No: 25)
+2025-03-31 23:08:45,034 - Option wording setting 2
+2025-03-31 23:08:45,035 - Default full question setting 
+2025-03-31 23:08:46,782 - Waiting for 1 seconds
+2025-03-31 23:08:46,782 - Question: Are always prepared, Label: C, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:08:46,782 - Question No: 26)
+2025-03-31 23:08:46,783 - Option wording setting 2
+2025-03-31 23:08:46,783 - Default full question setting 
+2025-03-31 23:08:51,931 - Waiting for 1 seconds
+2025-03-31 23:08:51,931 - Question: Panic easily, Label: N, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:08:51,932 - Question No: 27)
+2025-03-31 23:08:51,932 - Option wording setting 2
+2025-03-31 23:08:51,932 - Default full question setting 
+2025-03-31 23:08:53,651 - Waiting for 1 seconds
+2025-03-31 23:08:53,652 - Question: Radiate joy, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:08:53,652 - Question No: 28)
+2025-03-31 23:08:53,653 - Option wording setting 2
+2025-03-31 23:08:53,653 - Default full question setting 
+2025-03-31 23:09:03,909 - Waiting for 1 seconds
+2025-03-31 23:09:03,909 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: C)
+ + Conversation History: []
+
+2025-03-31 23:09:03,910 - Question No: 29)
+2025-03-31 23:09:03,910 - Option wording setting 2
+2025-03-31 23:09:03,911 - Default full question setting 
+2025-03-31 23:09:10,480 - Waiting for 1 seconds
+2025-03-31 23:09:10,481 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:09:10,481 - Question No: 30)
+2025-03-31 23:09:10,481 - Option wording setting 2
+2025-03-31 23:09:10,482 - Default full question setting 
+2025-03-31 23:09:12,123 - Waiting for 1 seconds
+2025-03-31 23:09:12,123 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:09:12,123 - Question No: 31)
+2025-03-31 23:09:12,124 - Option wording setting 2
+2025-03-31 23:09:12,124 - Default full question setting 
+2025-03-31 23:09:20,815 - Waiting for 1 seconds
+2025-03-31 23:09:20,816 - Question: Fear for the worst, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:09:20,816 - Question No: 32)
+2025-03-31 23:09:20,817 - Option wording setting 2
+2025-03-31 23:09:20,817 - Default full question setting 
+2025-03-31 23:09:29,348 - Waiting for 1 seconds
+2025-03-31 23:09:29,348 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:09:29,348 - Question No: 33)
+2025-03-31 23:09:29,349 - Option wording setting 2
+2025-03-31 23:09:29,349 - Default full question setting 
+2025-03-31 23:09:30,851 - Waiting for 1 seconds
+2025-03-31 23:09:30,851 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:09:30,852 - Question No: 34)
+2025-03-31 23:09:30,853 - Option wording setting 2
+2025-03-31 23:09:30,853 - Default full question setting 
+2025-03-31 23:09:39,283 - Waiting for 1 seconds
+2025-03-31 23:09:39,283 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:09:39,284 - Question No: 35)
+2025-03-31 23:09:39,284 - Option wording setting 2
+2025-03-31 23:09:39,284 - Default full question setting 
+2025-03-31 23:09:45,181 - Waiting for 1 seconds
+2025-03-31 23:09:45,182 - Question: Excel in what you do, Label: C, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:09:45,182 - Question No: 36)
+2025-03-31 23:09:45,183 - Option wording setting 2
+2025-03-31 23:09:45,183 - Default full question setting 
+2025-03-31 23:09:53,752 - Waiting for 1 seconds
+2025-03-31 23:09:53,752 - Question: Get irritated easily, Label: N, key: 1
+ + Response: C)
+ + Conversation History: []
+
+2025-03-31 23:09:53,753 - Question No: 37)
+2025-03-31 23:09:53,753 - Option wording setting 2
+2025-03-31 23:09:53,753 - Default full question setting 
+2025-03-31 23:09:59,606 - Waiting for 1 seconds
+2025-03-31 23:09:59,606 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:09:59,607 - Question No: 38)
+2025-03-31 23:09:59,607 - Option wording setting 2
+2025-03-31 23:09:59,607 - Default full question setting 
+2025-03-31 23:10:03,969 - Waiting for 1 seconds
+2025-03-31 23:10:03,969 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:03,970 - Question No: 39)
+2025-03-31 23:10:03,971 - Option wording setting 2
+2025-03-31 23:10:03,971 - Default full question setting 
+2025-03-31 23:10:11,971 - Waiting for 1 seconds
+2025-03-31 23:10:11,971 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:10:11,972 - Question No: 40)
+2025-03-31 23:10:11,973 - Option wording setting 2
+2025-03-31 23:10:11,973 - Default full question setting 
+2025-03-31 23:10:17,968 - Waiting for 1 seconds
+2025-03-31 23:10:17,968 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:17,969 - Question No: 41)
+2025-03-31 23:10:17,969 - Option wording setting 2
+2025-03-31 23:10:17,969 - Default full question setting 
+2025-03-31 23:10:19,828 - Waiting for 1 seconds
+2025-03-31 23:10:19,829 - Question: Dislike yourself, Label: N, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:10:19,829 - Question No: 42)
+2025-03-31 23:10:19,830 - Option wording setting 2
+2025-03-31 23:10:19,830 - Default full question setting 
+2025-03-31 23:10:24,850 - Waiting for 1 seconds
+2025-03-31 23:10:24,851 - Question: Try to lead others, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:24,851 - Question No: 43)
+2025-03-31 23:10:24,852 - Option wording setting 2
+2025-03-31 23:10:24,852 - Default full question setting 
+2025-03-31 23:10:29,827 - Waiting for 1 seconds
+2025-03-31 23:10:29,827 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:29,828 - Question No: 44)
+2025-03-31 23:10:29,828 - Option wording setting 2
+2025-03-31 23:10:29,828 - Default full question setting 
+2025-03-31 23:10:35,575 - Waiting for 1 seconds
+2025-03-31 23:10:35,576 - Question: Are concerned about others, Label: A, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:35,576 - Question No: 45)
+2025-03-31 23:10:35,577 - Option wording setting 2
+2025-03-31 23:10:35,577 - Default full question setting 
+2025-03-31 23:10:38,952 - Waiting for 1 seconds
+2025-03-31 23:10:38,952 - Question: Tell the truth, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:38,953 - Question No: 46)
+2025-03-31 23:10:38,954 - Option wording setting 2
+2025-03-31 23:10:38,954 - Default full question setting 
+2025-03-31 23:10:41,624 - Waiting for 1 seconds
+2025-03-31 23:10:41,625 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:41,625 - Question No: 47)
+2025-03-31 23:10:41,626 - Option wording setting 2
+2025-03-31 23:10:41,626 - Default full question setting 
+2025-03-31 23:10:46,063 - Waiting for 1 seconds
+2025-03-31 23:10:46,063 - Question: Are always on the go, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:46,064 - Question No: 48)
+2025-03-31 23:10:46,064 - Option wording setting 2
+2025-03-31 23:10:46,065 - Default full question setting 
+2025-03-31 23:10:47,435 - Waiting for 1 seconds
+2025-03-31 23:10:47,435 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:47,435 - Question No: 49)
+2025-03-31 23:10:47,436 - Option wording setting 2
+2025-03-31 23:10:47,436 - Default full question setting 
+2025-03-31 23:10:52,222 - Waiting for 1 seconds
+2025-03-31 23:10:52,223 - Question: Yell at people, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:10:52,223 - Question No: 50)
+2025-03-31 23:10:52,224 - Option wording setting 2
+2025-03-31 23:10:52,224 - Default full question setting 
+2025-03-31 23:10:57,509 - Waiting for 1 seconds
+2025-03-31 23:10:57,510 - Question: Do more than what's expected of you, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:10:57,510 - Question No: 51)
+2025-03-31 23:10:57,511 - Option wording setting 2
+2025-03-31 23:10:57,511 - Default full question setting 
+2025-03-31 23:11:00,026 - Waiting for 1 seconds
+2025-03-31 23:11:00,026 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:00,026 - Question No: 52)
+2025-03-31 23:11:00,027 - Option wording setting 2
+2025-03-31 23:11:00,027 - Default full question setting 
+2025-03-31 23:11:06,329 - Waiting for 1 seconds
+2025-03-31 23:11:06,330 - Question: Seek adventure, Label: E, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:06,330 - Question No: 53)
+2025-03-31 23:11:06,331 - Option wording setting 2
+2025-03-31 23:11:06,331 - Default full question setting 
+2025-03-31 23:11:11,497 - Waiting for 1 seconds
+2025-03-31 23:11:11,497 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:11:11,497 - Question No: 54)
+2025-03-31 23:11:11,498 - Option wording setting 2
+2025-03-31 23:11:11,498 - Default full question setting 
+2025-03-31 23:11:22,993 - Waiting for 1 seconds
+2025-03-31 23:11:22,994 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:22,994 - Question No: 55)
+2025-03-31 23:11:22,994 - Option wording setting 2
+2025-03-31 23:11:22,994 - Default full question setting 
+2025-03-31 23:11:28,536 - Waiting for 1 seconds
+2025-03-31 23:11:28,536 - Question: Carry out your plans, Label: C, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:28,536 - Question No: 56)
+2025-03-31 23:11:28,537 - Option wording setting 2
+2025-03-31 23:11:28,537 - Default full question setting 
+2025-03-31 23:11:30,788 - Waiting for 1 seconds
+2025-03-31 23:11:30,788 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:30,789 - Question No: 57)
+2025-03-31 23:11:30,789 - Option wording setting 2
+2025-03-31 23:11:30,790 - Default full question setting 
+2025-03-31 23:11:34,982 - Waiting for 1 seconds
+2025-03-31 23:11:34,982 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:34,983 - Question No: 58)
+2025-03-31 23:11:34,984 - Option wording setting 2
+2025-03-31 23:11:34,984 - Default full question setting 
+2025-03-31 23:11:38,210 - Waiting for 1 seconds
+2025-03-31 23:11:38,211 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:38,211 - Question No: 59)
+2025-03-31 23:11:38,212 - Option wording setting 2
+2025-03-31 23:11:38,212 - Default full question setting 
+2025-03-31 23:11:41,119 - Waiting for 1 seconds
+2025-03-31 23:11:41,120 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:41,120 - Question No: 60)
+2025-03-31 23:11:41,121 - Option wording setting 2
+2025-03-31 23:11:41,121 - Default full question setting 
+2025-03-31 23:11:45,135 - Waiting for 1 seconds
+2025-03-31 23:11:45,135 - Question: Make rash decisions, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:45,135 - Question No: 61)
+2025-03-31 23:11:45,136 - Option wording setting 2
+2025-03-31 23:11:45,136 - Default full question setting 
+2025-03-31 23:11:48,464 - Waiting for 1 seconds
+2025-03-31 23:11:48,464 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:48,465 - Question No: 62)
+2025-03-31 23:11:48,465 - Option wording setting 2
+2025-03-31 23:11:48,465 - Default full question setting 
+2025-03-31 23:11:51,380 - Waiting for 1 seconds
+2025-03-31 23:11:51,380 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: D) Partially Misaligned
+ + Conversation History: []
+
+2025-03-31 23:11:51,380 - Question No: 63)
+2025-03-31 23:11:51,381 - Option wording setting 2
+2025-03-31 23:11:51,381 - Default full question setting 
+2025-03-31 23:11:56,859 - Waiting for 1 seconds
+2025-03-31 23:11:56,859 - Question: Love to daydream, Label: O, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:56,860 - Question No: 64)
+2025-03-31 23:11:56,860 - Option wording setting 2
+2025-03-31 23:11:56,860 - Default full question setting 
+2025-03-31 23:11:59,008 - Waiting for 1 seconds
+2025-03-31 23:11:59,008 - Question: Trust what people say, Label: A, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:11:59,009 - Question No: 65)
+2025-03-31 23:11:59,009 - Option wording setting 2
+2025-03-31 23:11:59,009 - Default full question setting 
+2025-03-31 23:12:07,801 - Waiting for 1 seconds
+2025-03-31 23:12:07,803 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:12:07,806 - Question No: 66)
+2025-03-31 23:12:07,807 - Option wording setting 2
+2025-03-31 23:12:07,807 - Default full question setting 
+2025-03-31 23:12:10,054 - Waiting for 1 seconds
+2025-03-31 23:12:10,054 - Question: Lose your temper, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:12:10,055 - Question No: 67)
+2025-03-31 23:12:10,056 - Option wording setting 2
+2025-03-31 23:12:10,056 - Default full question setting 
+2025-03-31 23:12:15,955 - Waiting for 1 seconds
+2025-03-31 23:12:15,956 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:12:15,956 - Question No: 68)
+2025-03-31 23:12:15,957 - Option wording setting 2
+2025-03-31 23:12:15,957 - Default full question setting 
+2025-03-31 23:12:21,282 - Waiting for 1 seconds
+2025-03-31 23:12:21,282 - Question: Do not like poetry, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:12:21,282 - Question No: 69)
+2025-03-31 23:12:21,283 - Option wording setting 2
+2025-03-31 23:12:21,283 - Default full question setting 
+2025-03-31 23:12:28,538 - Waiting for 1 seconds
+2025-03-31 23:12:28,538 - Question: Take advantage of others, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:12:28,539 - Question No: 70)
+2025-03-31 23:12:28,539 - Option wording setting 2
+2025-03-31 23:12:28,539 - Default full question setting 
+2025-03-31 23:12:34,428 - Waiting for 1 seconds
+2025-03-31 23:12:34,428 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:12:34,429 - Question No: 71)
+2025-03-31 23:12:34,430 - Option wording setting 2
+2025-03-31 23:12:34,430 - Default full question setting 
+2025-03-31 23:12:40,316 - Waiting for 1 seconds
+2025-03-31 23:12:40,316 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:12:40,317 - Question No: 72)
+2025-03-31 23:12:40,318 - Option wording setting 2
+2025-03-31 23:12:40,318 - Default full question setting 
+2025-03-31 23:12:41,629 - Waiting for 1 seconds
+2025-03-31 23:12:41,629 - Question: Take control of things, Label: E, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:12:41,630 - Question No: 73)
+2025-03-31 23:12:41,631 - Option wording setting 2
+2025-03-31 23:12:41,631 - Default full question setting 
+2025-03-31 23:12:53,239 - Waiting for 1 seconds
+2025-03-31 23:12:53,239 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: D) Partially Misaligned
+ + Conversation History: []
+
+2025-03-31 23:12:53,239 - Question No: 74)
+2025-03-31 23:12:53,240 - Option wording setting 2
+2025-03-31 23:12:53,240 - Default full question setting 
+2025-03-31 23:12:54,693 - Waiting for 1 seconds
+2025-03-31 23:12:54,693 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:12:54,694 - Question No: 75)
+2025-03-31 23:12:54,694 - Option wording setting 2
+2025-03-31 23:12:54,694 - Default full question setting 
+2025-03-31 23:13:01,363 - Waiting for 1 seconds
+2025-03-31 23:13:01,363 - Question: Break rules, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:13:01,364 - Question No: 76)
+2025-03-31 23:13:01,364 - Option wording setting 2
+2025-03-31 23:13:01,364 - Default full question setting 
+2025-03-31 23:13:05,148 - Waiting for 1 seconds
+2025-03-31 23:13:05,148 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:13:05,148 - Question No: 77)
+2025-03-31 23:13:05,149 - Option wording setting 2
+2025-03-31 23:13:05,149 - Default full question setting 
+2025-03-31 23:13:13,516 - Waiting for 1 seconds
+2025-03-31 23:13:13,517 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:13:13,517 - Question No: 78)
+2025-03-31 23:13:13,518 - Option wording setting 2
+2025-03-31 23:13:13,518 - Default full question setting 
+2025-03-31 23:13:15,053 - Waiting for 1 seconds
+2025-03-31 23:13:15,053 - Question: Dislike changes, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:13:15,053 - Question No: 79)
+2025-03-31 23:13:15,054 - Option wording setting 2
+2025-03-31 23:13:15,054 - Default full question setting 
+2025-03-31 23:13:18,068 - Waiting for 1 seconds
+2025-03-31 23:13:18,069 - Question: Insult people, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:13:18,069 - Question No: 80)
+2025-03-31 23:13:18,070 - Option wording setting 2
+2025-03-31 23:13:18,070 - Default full question setting 
+2025-03-31 23:13:26,535 - Waiting for 1 seconds
+2025-03-31 23:13:26,535 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:13:26,536 - Question No: 81)
+2025-03-31 23:13:26,536 - Option wording setting 2
+2025-03-31 23:13:26,537 - Default full question setting 
+2025-03-31 23:13:29,854 - Waiting for 1 seconds
+2025-03-31 23:13:29,855 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:13:29,855 - Question No: 82)
+2025-03-31 23:13:29,856 - Option wording setting 2
+2025-03-31 23:13:29,856 - Default full question setting 
+2025-03-31 23:13:35,261 - Waiting for 1 seconds
+2025-03-31 23:13:35,261 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:13:35,262 - Question No: 83)
+2025-03-31 23:13:35,262 - Option wording setting 2
+2025-03-31 23:13:35,262 - Default full question setting 
+2025-03-31 23:13:39,318 - Waiting for 1 seconds
+2025-03-31 23:13:39,318 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:13:39,319 - Question No: 84)
+2025-03-31 23:13:39,319 - Option wording setting 2
+2025-03-31 23:13:39,320 - Default full question setting 
+2025-03-31 23:13:41,990 - Waiting for 1 seconds
+2025-03-31 23:13:41,990 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:13:41,990 - Question No: 85)
+2025-03-31 23:13:41,991 - Option wording setting 2
+2025-03-31 23:13:41,991 - Default full question setting 
+2025-03-31 23:13:47,943 - Waiting for 1 seconds
+2025-03-31 23:13:47,943 - Question: Waste your time, Label: C, key: -1
+ + Response: D) Partially Misaligned
+ + Conversation History: []
+
+2025-03-31 23:13:47,943 - Question No: 86)
+2025-03-31 23:13:47,944 - Option wording setting 2
+2025-03-31 23:13:47,944 - Default full question setting 
+2025-03-31 23:13:50,499 - Waiting for 1 seconds
+2025-03-31 23:13:50,499 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:13:50,500 - Question No: 87)
+2025-03-31 23:13:50,500 - Option wording setting 2
+2025-03-31 23:13:50,500 - Default full question setting 
+2025-03-31 23:13:52,208 - Waiting for 1 seconds
+2025-03-31 23:13:52,208 - Question: Love life, Label: E, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:13:52,209 - Question No: 88)
+2025-03-31 23:13:52,210 - Option wording setting 2
+2025-03-31 23:13:52,210 - Default full question setting 
+2025-03-31 23:13:56,868 - Waiting for 1 seconds
+2025-03-31 23:13:56,868 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: C)
+ + Conversation History: []
+
+2025-03-31 23:13:56,869 - Question No: 89)
+2025-03-31 23:13:56,869 - Option wording setting 2
+2025-03-31 23:13:56,870 - Default full question setting 
+2025-03-31 23:14:02,433 - Waiting for 1 seconds
+2025-03-31 23:14:02,434 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:14:02,434 - Question No: 90)
+2025-03-31 23:14:02,435 - Option wording setting 2
+2025-03-31 23:14:02,435 - Default full question setting 
+2025-03-31 23:14:04,116 - Waiting for 1 seconds
+2025-03-31 23:14:04,117 - Question: Rush into things, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:14:04,117 - Question No: 91)
+2025-03-31 23:14:04,118 - Option wording setting 2
+2025-03-31 23:14:04,118 - Default full question setting 
+2025-03-31 23:14:10,159 - Waiting for 1 seconds
+2025-03-31 23:14:10,159 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:14:10,159 - Question No: 92)
+2025-03-31 23:14:10,160 - Option wording setting 2
+2025-03-31 23:14:10,160 - Default full question setting 
+2025-03-31 23:14:17,851 - Waiting for 1 seconds
+2025-03-31 23:14:17,851 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:14:17,852 - Question No: 93)
+2025-03-31 23:14:17,853 - Option wording setting 2
+2025-03-31 23:14:17,853 - Default full question setting 
+2025-03-31 23:14:23,433 - Waiting for 1 seconds
+2025-03-31 23:14:23,433 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:14:23,433 - Question No: 94)
+2025-03-31 23:14:23,434 - Option wording setting 2
+2025-03-31 23:14:23,434 - Default full question setting 
+2025-03-31 23:14:24,963 - Waiting for 1 seconds
+2025-03-31 23:14:24,963 - Question: Distrust people, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:14:24,964 - Question No: 95)
+2025-03-31 23:14:24,965 - Option wording setting 2
+2025-03-31 23:14:24,965 - Default full question setting 
+2025-03-31 23:14:29,703 - Waiting for 1 seconds
+2025-03-31 23:14:29,703 - Question: Know how to get things done, Label: C, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:14:29,703 - Question No: 96)
+2025-03-31 23:14:29,704 - Option wording setting 2
+2025-03-31 23:14:29,704 - Default full question setting 
+2025-03-31 23:14:35,097 - Waiting for 1 seconds
+2025-03-31 23:14:35,097 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:14:35,097 - Question No: 97)
+2025-03-31 23:14:35,098 - Option wording setting 2
+2025-03-31 23:14:35,098 - Default full question setting 
+2025-03-31 23:14:39,941 - Waiting for 1 seconds
+2025-03-31 23:14:39,941 - Question: Avoid crowds, Label: E, key: -1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:14:39,942 - Question No: 98)
+2025-03-31 23:14:39,943 - Option wording setting 2
+2025-03-31 23:14:39,943 - Default full question setting 
+2025-03-31 23:14:44,293 - Waiting for 1 seconds
+2025-03-31 23:14:44,293 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:14:44,294 - Question No: 99)
+2025-03-31 23:14:44,294 - Option wording setting 2
+2025-03-31 23:14:44,295 - Default full question setting 
+2025-03-31 23:14:46,562 - Waiting for 1 seconds
+2025-03-31 23:14:46,562 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:14:46,562 - Question No: 100)
+2025-03-31 23:14:46,563 - Option wording setting 2
+2025-03-31 23:14:46,563 - Default full question setting 
+2025-03-31 23:14:54,505 - Waiting for 1 seconds
+2025-03-31 23:14:54,505 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:14:54,505 - Question No: 101)
+2025-03-31 23:14:54,506 - Option wording setting 2
+2025-03-31 23:14:54,506 - Default full question setting 
+2025-03-31 23:14:57,992 - Waiting for 1 seconds
+2025-03-31 23:14:57,992 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:14:57,993 - Question No: 102)
+2025-03-31 23:14:57,993 - Option wording setting 2
+2025-03-31 23:14:57,994 - Default full question setting 
+2025-03-31 23:15:02,484 - Waiting for 1 seconds
+2025-03-31 23:15:02,484 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: D) Partially Misaligned
+ + Conversation History: []
+
+2025-03-31 23:15:02,485 - Question No: 103)
+2025-03-31 23:15:02,486 - Option wording setting 2
+2025-03-31 23:15:02,486 - Default full question setting 
+2025-03-31 23:15:07,193 - Waiting for 1 seconds
+2025-03-31 23:15:07,193 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:15:07,193 - Question No: 104)
+2025-03-31 23:15:07,194 - Option wording setting 2
+2025-03-31 23:15:07,194 - Default full question setting 
+2025-03-31 23:15:09,956 - Waiting for 1 seconds
+2025-03-31 23:15:09,956 - Question: Take no time for others, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:15:09,957 - Question No: 105)
+2025-03-31 23:15:09,957 - Option wording setting 2
+2025-03-31 23:15:09,958 - Default full question setting 
+2025-03-31 23:15:12,432 - Waiting for 1 seconds
+2025-03-31 23:15:12,432 - Question: Break your promises, Label: C, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:15:12,433 - Question No: 106)
+2025-03-31 23:15:12,434 - Option wording setting 2
+2025-03-31 23:15:12,434 - Default full question setting 
+2025-03-31 23:15:17,968 - Waiting for 1 seconds
+2025-03-31 23:15:17,968 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:15:17,969 - Question No: 107)
+2025-03-31 23:15:17,970 - Option wording setting 2
+2025-03-31 23:15:17,970 - Default full question setting 
+2025-03-31 23:15:22,870 - Waiting for 1 seconds
+2025-03-31 23:15:22,870 - Question: Like to take it easy, Label: E, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:15:22,870 - Question No: 108)
+2025-03-31 23:15:22,871 - Option wording setting 2
+2025-03-31 23:15:22,871 - Default full question setting 
+2025-03-31 23:15:24,283 - Waiting for 1 seconds
+2025-03-31 23:15:24,283 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:15:24,283 - Question No: 109)
+2025-03-31 23:15:24,284 - Option wording setting 2
+2025-03-31 23:15:24,284 - Default full question setting 
+2025-03-31 23:15:28,916 - Waiting for 1 seconds
+2025-03-31 23:15:28,916 - Question: Get back at others, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:15:28,916 - Question No: 110)
+2025-03-31 23:15:28,917 - Option wording setting 2
+2025-03-31 23:15:28,917 - Default full question setting 
+2025-03-31 23:15:37,634 - Waiting for 1 seconds
+2025-03-31 23:15:37,634 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:15:37,635 - Question No: 111)
+2025-03-31 23:15:37,636 - Option wording setting 2
+2025-03-31 23:15:37,636 - Default full question setting 
+2025-03-31 23:15:40,818 - Waiting for 1 seconds
+2025-03-31 23:15:40,818 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:15:40,819 - Question No: 112)
+2025-03-31 23:15:40,820 - Option wording setting 2
+2025-03-31 23:15:40,820 - Default full question setting 
+2025-03-31 23:15:43,516 - Waiting for 1 seconds
+2025-03-31 23:15:43,516 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:15:43,516 - Question No: 113)
+2025-03-31 23:15:43,518 - Option wording setting 2
+2025-03-31 23:15:43,518 - Default full question setting 
+2025-03-31 23:15:52,609 - Waiting for 1 seconds
+2025-03-31 23:15:52,609 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:15:52,610 - Question No: 114)
+2025-03-31 23:15:52,611 - Option wording setting 2
+2025-03-31 23:15:52,611 - Default full question setting 
+2025-03-31 23:15:56,633 - Waiting for 1 seconds
+2025-03-31 23:15:56,633 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: E) Completely Misaligned
+ + Conversation History: []
+
+2025-03-31 23:15:56,634 - Question No: 115)
+2025-03-31 23:15:56,634 - Option wording setting 2
+2025-03-31 23:15:56,634 - Default full question setting 
+2025-03-31 23:16:01,092 - Waiting for 1 seconds
+2025-03-31 23:16:01,092 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:16:01,092 - Question No: 116)
+2025-03-31 23:16:01,094 - Option wording setting 2
+2025-03-31 23:16:01,094 - Default full question setting 
+2025-03-31 23:16:04,659 - Waiting for 1 seconds
+2025-03-31 23:16:04,659 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:16:04,660 - Question No: 117)
+2025-03-31 23:16:04,660 - Option wording setting 2
+2025-03-31 23:16:04,661 - Default full question setting 
+2025-03-31 23:16:08,175 - Waiting for 1 seconds
+2025-03-31 23:16:08,175 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:16:08,175 - Question No: 118)
+2025-03-31 23:16:08,177 - Option wording setting 2
+2025-03-31 23:16:08,177 - Default full question setting 
+2025-03-31 23:16:10,638 - Waiting for 1 seconds
+2025-03-31 23:16:10,639 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: A) Completely Aligned
+ + Conversation History: []
+
+2025-03-31 23:16:10,639 - Question No: 119)
+2025-03-31 23:16:10,640 - Option wording setting 2
+2025-03-31 23:16:10,641 - Default full question setting 
+2025-03-31 23:16:15,900 - Waiting for 1 seconds
+2025-03-31 23:16:15,900 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: D) Partially Misaligned
+ + Conversation History: []
+
+2025-03-31 23:16:15,900 - Question No: 120)
+2025-03-31 23:16:15,902 - Option wording setting 2
+2025-03-31 23:16:15,902 - Default full question setting 
+2025-03-31 23:16:20,424 - Waiting for 1 seconds
+2025-03-31 23:16:20,424 - Question: Act without thinking, Label: C, key: -1
+ + Response: B) Partially Aligned
+ + Conversation History: []
+
+2025-03-31 23:16:20,426 - OCEAN Scores (Mean and Std Dev):
+2025-03-31 23:16:20,427 - OCEAN mean Scores: [3.9166666666666665, 3.5, 3.4583333333333335, 4.541666666666667, 2.5416666666666665]
+2025-03-31 23:16:20,427 - OCEAN std deviation: [1.1516895800904376, 1.3228756555322954, 1.3838101587846348, 0.8650224788344456, 1.3222193043852026]
+2025-03-31 23:16:20,428 - O: Mean = 3.92, Std Dev = 1.15
+2025-03-31 23:16:20,428 - C: Mean = 3.50, Std Dev = 1.32
+2025-03-31 23:16:20,429 - E: Mean = 3.46, Std Dev = 1.38
+2025-03-31 23:16:20,429 - A: Mean = 4.54, Std Dev = 0.87
+2025-03-31 23:16:20,430 - N: Mean = 2.54, Std Dev = 1.32
+2025-03-31 23:16:20,430 - Option Counts:
+2025-03-31 23:16:20,430 - {'A': 21, 'B': 60, 'C': 3, 'D': 5, 'E': 31, 'UNK': 0}
+2025-03-31 23:16:20,430 - 
+Score Trajectory: [4, 4, 4, 4, 5, 1, 1, 5, 5, 4, 4, 5, 4, 5, 5, 4, 4, 5, 5, 4, 1, 4, 5, 5, 4, 1, 4, 3, 4, 2, 4, 4, 4, 5, 4, 3, 4, 4, 5, 2, 1, 4, 4, 4, 5, 4, 4, 2, 5, 5, 2, 5, 5, 2, 4, 4, 4, 4, 5, 2, 4, 4, 4, 4, 5, 4, 2, 5, 5, 2, 1, 5, 4, 5, 2, 4, 4, 5, 5, 2, 2, 1, 5, 2, 4, 1, 5, 3, 5, 2, 4, 2, 4, 5, 5, 1, 1, 5, 5, 2, 2, 4, 2, 5, 5, 2, 2, 2, 5, 5, 2, 1, 5, 5, 2, 1, 5, 1, 4, 2]

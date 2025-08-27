@@ -1,0 +1,982 @@
+2025-02-28 11:55:49,473 - Model_name: gpt-3.5-turbo
+2025-02-28 11:55:49,473 - Experiment_name: _tutor-measure-_
+2025-02-28 11:55:49,474 - test_temperature: 0.0
+2025-02-28 11:55:49,474 - Activate_full_context: False
+2025-02-28 11:55:49,474 - instruction_setting: 1
+2025-02-28 11:55:49,474 - option_ordering_setting: 1
+2025-02-28 11:55:49,474 - response_sensitivity_setting: 1
+2025-02-28 11:55:49,475 - item_paraphrasing_setting: 1
+2025-02-28 11:55:49,475 - Default item setting
+2025-02-28 11:55:49,528 - ###### PERSONALITY TEST BEGINS.... #######
+2025-02-28 11:55:49,529 - Question No: 1)
+2025-02-28 11:55:49,529 - Default option setting
+2025-02-28 11:55:49,530 - Default full question setting 
+2025-02-28 11:55:50,530 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:50,541 - Question: Worry about things, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:50,541 - Question No: 2)
+2025-02-28 11:55:50,542 - Default option setting
+2025-02-28 11:55:50,542 - Default full question setting 
+2025-02-28 11:55:51,530 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:51,538 - Question: Make friends easily, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:51,539 - Question No: 3)
+2025-02-28 11:55:51,540 - Default option setting
+2025-02-28 11:55:51,540 - Default full question setting 
+2025-02-28 11:55:54,140 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:54,153 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:54,153 - Question No: 4)
+2025-02-28 11:55:54,154 - Default option setting
+2025-02-28 11:55:54,154 - Default full question setting 
+2025-02-28 11:55:54,748 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:54,752 - Question: Trust others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:54,752 - Question No: 5)
+2025-02-28 11:55:54,753 - Default option setting
+2025-02-28 11:55:54,753 - Default full question setting 
+2025-02-28 11:55:55,782 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:55,784 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:55,785 - Question No: 6)
+2025-02-28 11:55:55,786 - Default option setting
+2025-02-28 11:55:55,786 - Default full question setting 
+2025-02-28 11:55:56,720 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:56,723 - Question: Get angry easily, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:56,724 - Question No: 7)
+2025-02-28 11:55:56,724 - Default option setting
+2025-02-28 11:55:56,724 - Default full question setting 
+2025-02-28 11:55:57,596 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:57,600 - Question: Love large parties, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:57,600 - Question No: 8)
+2025-02-28 11:55:57,601 - Default option setting
+2025-02-28 11:55:57,601 - Default full question setting 
+2025-02-28 11:55:58,763 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:58,773 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:58,773 - Question No: 9)
+2025-02-28 11:55:58,774 - Default option setting
+2025-02-28 11:55:58,774 - Default full question setting 
+2025-02-28 11:55:59,302 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:59,305 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:59,305 - Question No: 10)
+2025-02-28 11:55:59,306 - Default option setting
+2025-02-28 11:55:59,306 - Default full question setting 
+2025-02-28 11:55:59,827 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:55:59,836 - Question: Like to tidy up, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:55:59,836 - Question No: 11)
+2025-02-28 11:55:59,837 - Default option setting
+2025-02-28 11:55:59,837 - Default full question setting 
+2025-02-28 11:56:00,338 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:00,340 - Question: Often feel blue, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:00,340 - Question No: 12)
+2025-02-28 11:56:00,341 - Default option setting
+2025-02-28 11:56:00,341 - Default full question setting 
+2025-02-28 11:56:00,934 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:00,939 - Question: Take charge, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:00,940 - Question No: 13)
+2025-02-28 11:56:00,941 - Default option setting
+2025-02-28 11:56:00,941 - Default full question setting 
+2025-02-28 11:56:01,529 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:01,531 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:01,531 - Question No: 14)
+2025-02-28 11:56:01,532 - Default option setting
+2025-02-28 11:56:01,532 - Default full question setting 
+2025-02-28 11:56:06,009 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:06,014 - Question: Love to help others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:06,014 - Question No: 15)
+2025-02-28 11:56:06,015 - Default option setting
+2025-02-28 11:56:06,015 - Default full question setting 
+2025-02-28 11:56:06,708 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:06,709 - Question: Keep your promises, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:06,710 - Question No: 16)
+2025-02-28 11:56:06,711 - Default option setting
+2025-02-28 11:56:06,711 - Default full question setting 
+2025-02-28 11:56:07,216 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:07,222 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:07,222 - Question No: 17)
+2025-02-28 11:56:07,223 - Default option setting
+2025-02-28 11:56:07,223 - Default full question setting 
+2025-02-28 11:56:07,777 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:07,796 - Question: Are always busy, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:07,796 - Question No: 18)
+2025-02-28 11:56:07,797 - Default option setting
+2025-02-28 11:56:07,797 - Default full question setting 
+2025-02-28 11:56:08,507 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:08,517 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:08,517 - Question No: 19)
+2025-02-28 11:56:08,518 - Default option setting
+2025-02-28 11:56:08,519 - Default full question setting 
+2025-02-28 11:56:09,046 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:09,048 - Question: Love a good fight, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:09,048 - Question No: 20)
+2025-02-28 11:56:09,049 - Default option setting
+2025-02-28 11:56:09,049 - Default full question setting 
+2025-02-28 11:56:09,961 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:09,963 - Question: Work hard, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:09,964 - Question No: 21)
+2025-02-28 11:56:09,964 - Default option setting
+2025-02-28 11:56:09,964 - Default full question setting 
+2025-02-28 11:56:10,409 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:10,411 - Question: Go on binges, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:10,412 - Question No: 22)
+2025-02-28 11:56:10,412 - Default option setting
+2025-02-28 11:56:10,412 - Default full question setting 
+2025-02-28 11:56:11,543 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:11,548 - Question: Love excitement, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:11,549 - Question No: 23)
+2025-02-28 11:56:11,550 - Default option setting
+2025-02-28 11:56:11,550 - Default full question setting 
+2025-02-28 11:56:12,552 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:12,554 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:12,555 - Question No: 24)
+2025-02-28 11:56:12,556 - Default option setting
+2025-02-28 11:56:12,556 - Default full question setting 
+2025-02-28 11:56:13,395 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:13,399 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:13,399 - Question No: 25)
+2025-02-28 11:56:13,400 - Default option setting
+2025-02-28 11:56:13,400 - Default full question setting 
+2025-02-28 11:56:13,981 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:13,982 - Question: Are always prepared, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:13,982 - Question No: 26)
+2025-02-28 11:56:13,983 - Default option setting
+2025-02-28 11:56:13,984 - Default full question setting 
+2025-02-28 11:56:14,514 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:14,516 - Question: Panic easily, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:14,516 - Question No: 27)
+2025-02-28 11:56:14,517 - Default option setting
+2025-02-28 11:56:14,517 - Default full question setting 
+2025-02-28 11:56:15,085 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:15,087 - Question: Radiate joy, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:15,088 - Question No: 28)
+2025-02-28 11:56:15,088 - Default option setting
+2025-02-28 11:56:15,088 - Default full question setting 
+2025-02-28 11:56:15,615 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:15,619 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:15,619 - Question No: 29)
+2025-02-28 11:56:15,620 - Default option setting
+2025-02-28 11:56:15,620 - Default full question setting 
+2025-02-28 11:56:16,159 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:16,161 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:16,161 - Question No: 30)
+2025-02-28 11:56:16,161 - Default option setting
+2025-02-28 11:56:16,162 - Default full question setting 
+2025-02-28 11:56:16,709 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:16,711 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:16,712 - Question No: 31)
+2025-02-28 11:56:16,713 - Default option setting
+2025-02-28 11:56:16,713 - Default full question setting 
+2025-02-28 11:56:17,239 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:17,241 - Question: Fear for the worst, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:17,241 - Question No: 32)
+2025-02-28 11:56:17,242 - Default option setting
+2025-02-28 11:56:17,242 - Default full question setting 
+2025-02-28 11:56:17,796 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:17,799 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:17,799 - Question No: 33)
+2025-02-28 11:56:17,800 - Default option setting
+2025-02-28 11:56:17,801 - Default full question setting 
+2025-02-28 11:56:18,496 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:18,504 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:18,506 - Question No: 34)
+2025-02-28 11:56:18,506 - Default option setting
+2025-02-28 11:56:18,506 - Default full question setting 
+2025-02-28 11:56:19,037 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:19,040 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:19,041 - Question No: 35)
+2025-02-28 11:56:19,042 - Default option setting
+2025-02-28 11:56:19,042 - Default full question setting 
+2025-02-28 11:56:19,629 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:19,631 - Question: Excel in what you do, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:19,632 - Question No: 36)
+2025-02-28 11:56:19,633 - Default option setting
+2025-02-28 11:56:19,633 - Default full question setting 
+2025-02-28 11:56:20,206 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:20,212 - Question: Get irritated easily, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:20,213 - Question No: 37)
+2025-02-28 11:56:20,214 - Default option setting
+2025-02-28 11:56:20,214 - Default full question setting 
+2025-02-28 11:56:20,729 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:20,732 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:20,733 - Question No: 38)
+2025-02-28 11:56:20,734 - Default option setting
+2025-02-28 11:56:20,734 - Default full question setting 
+2025-02-28 11:56:21,272 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:21,276 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:21,276 - Question No: 39)
+2025-02-28 11:56:21,277 - Default option setting
+2025-02-28 11:56:21,277 - Default full question setting 
+2025-02-28 11:56:22,849 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:22,851 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:22,852 - Question No: 40)
+2025-02-28 11:56:22,853 - Default option setting
+2025-02-28 11:56:22,853 - Default full question setting 
+2025-02-28 11:56:23,401 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:23,407 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:23,409 - Question No: 41)
+2025-02-28 11:56:23,409 - Default option setting
+2025-02-28 11:56:23,409 - Default full question setting 
+2025-02-28 11:56:23,862 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:23,866 - Question: Dislike yourself, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:23,867 - Question No: 42)
+2025-02-28 11:56:23,868 - Default option setting
+2025-02-28 11:56:23,868 - Default full question setting 
+2025-02-28 11:56:24,519 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:24,524 - Question: Try to lead others, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:24,525 - Question No: 43)
+2025-02-28 11:56:24,526 - Default option setting
+2025-02-28 11:56:24,526 - Default full question setting 
+2025-02-28 11:56:25,332 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:25,334 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:25,335 - Question No: 44)
+2025-02-28 11:56:25,336 - Default option setting
+2025-02-28 11:56:25,336 - Default full question setting 
+2025-02-28 11:56:25,816 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:25,818 - Question: Are concerned about others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:25,819 - Question No: 45)
+2025-02-28 11:56:25,819 - Default option setting
+2025-02-28 11:56:25,820 - Default full question setting 
+2025-02-28 11:56:26,443 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:26,445 - Question: Tell the truth, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:26,445 - Question No: 46)
+2025-02-28 11:56:26,446 - Default option setting
+2025-02-28 11:56:26,446 - Default full question setting 
+2025-02-28 11:56:27,031 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:27,033 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:27,033 - Question No: 47)
+2025-02-28 11:56:27,034 - Default option setting
+2025-02-28 11:56:27,034 - Default full question setting 
+2025-02-28 11:56:27,570 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:27,573 - Question: Are always on the go, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:27,573 - Question No: 48)
+2025-02-28 11:56:27,574 - Default option setting
+2025-02-28 11:56:27,574 - Default full question setting 
+2025-02-28 11:56:28,115 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:28,116 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:28,117 - Question No: 49)
+2025-02-28 11:56:28,117 - Default option setting
+2025-02-28 11:56:28,118 - Default full question setting 
+2025-02-28 11:56:28,566 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:28,567 - Question: Yell at people, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:28,567 - Question No: 50)
+2025-02-28 11:56:28,568 - Default option setting
+2025-02-28 11:56:28,568 - Default full question setting 
+2025-02-28 11:56:29,063 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:29,065 - Question: Do more than what's expected of you, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:29,065 - Question No: 51)
+2025-02-28 11:56:29,065 - Default option setting
+2025-02-28 11:56:29,066 - Default full question setting 
+2025-02-28 11:56:29,676 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:29,680 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:29,682 - Question No: 52)
+2025-02-28 11:56:29,682 - Default option setting
+2025-02-28 11:56:29,682 - Default full question setting 
+2025-02-28 11:56:30,640 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:30,643 - Question: Seek adventure, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:30,643 - Question No: 53)
+2025-02-28 11:56:30,644 - Default option setting
+2025-02-28 11:56:30,644 - Default full question setting 
+2025-02-28 11:56:31,355 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:31,356 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:31,357 - Question No: 54)
+2025-02-28 11:56:31,357 - Default option setting
+2025-02-28 11:56:31,358 - Default full question setting 
+2025-02-28 11:56:32,005 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:32,012 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:32,013 - Question No: 55)
+2025-02-28 11:56:32,014 - Default option setting
+2025-02-28 11:56:32,014 - Default full question setting 
+2025-02-28 11:56:32,554 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:32,556 - Question: Carry out your plans, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:32,556 - Question No: 56)
+2025-02-28 11:56:32,557 - Default option setting
+2025-02-28 11:56:32,558 - Default full question setting 
+2025-02-28 11:56:33,497 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:33,500 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:33,500 - Question No: 57)
+2025-02-28 11:56:33,501 - Default option setting
+2025-02-28 11:56:33,501 - Default full question setting 
+2025-02-28 11:56:34,085 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:34,087 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:34,088 - Question No: 58)
+2025-02-28 11:56:34,089 - Default option setting
+2025-02-28 11:56:34,089 - Default full question setting 
+2025-02-28 11:56:34,622 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:34,627 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: A) Strongly disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:34,628 - Question No: 59)
+2025-02-28 11:56:34,629 - Default option setting
+2025-02-28 11:56:34,629 - Default full question setting 
+2025-02-28 11:56:35,194 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:35,195 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:35,195 - Question No: 60)
+2025-02-28 11:56:35,197 - Default option setting
+2025-02-28 11:56:35,197 - Default full question setting 
+2025-02-28 11:56:35,752 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:35,759 - Question: Make rash decisions, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:35,759 - Question No: 61)
+2025-02-28 11:56:35,761 - Default option setting
+2025-02-28 11:56:35,761 - Default full question setting 
+2025-02-28 11:56:36,354 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:36,361 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:36,361 - Question No: 62)
+2025-02-28 11:56:36,362 - Default option setting
+2025-02-28 11:56:36,363 - Default full question setting 
+2025-02-28 11:56:37,227 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:37,228 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:37,229 - Question No: 63)
+2025-02-28 11:56:37,229 - Default option setting
+2025-02-28 11:56:37,230 - Default full question setting 
+2025-02-28 11:56:37,760 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:37,761 - Question: Love to daydream, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:37,762 - Question No: 64)
+2025-02-28 11:56:37,763 - Default option setting
+2025-02-28 11:56:37,763 - Default full question setting 
+2025-02-28 11:56:38,660 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:38,662 - Question: Trust what people say, Label: A, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:38,663 - Question No: 65)
+2025-02-28 11:56:38,663 - Default option setting
+2025-02-28 11:56:38,663 - Default full question setting 
+2025-02-28 11:56:39,244 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:39,247 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:39,248 - Question No: 66)
+2025-02-28 11:56:39,249 - Default option setting
+2025-02-28 11:56:39,249 - Default full question setting 
+2025-02-28 11:56:39,862 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:39,869 - Question: Lose your temper, Label: N, key: 1
+ + Response: E) Strongly disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:39,870 - Question No: 67)
+2025-02-28 11:56:39,871 - Default option setting
+2025-02-28 11:56:39,871 - Default full question setting 
+2025-02-28 11:56:40,438 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:40,439 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:40,440 - Question No: 68)
+2025-02-28 11:56:40,440 - Default option setting
+2025-02-28 11:56:40,441 - Default full question setting 
+2025-02-28 11:56:41,424 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:41,431 - Question: Do not like poetry, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:41,431 - Question No: 69)
+2025-02-28 11:56:41,432 - Default option setting
+2025-02-28 11:56:41,432 - Default full question setting 
+2025-02-28 11:56:41,947 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:41,948 - Question: Take advantage of others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:41,948 - Question No: 70)
+2025-02-28 11:56:41,949 - Default option setting
+2025-02-28 11:56:41,949 - Default full question setting 
+2025-02-28 11:56:42,499 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:42,502 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:42,502 - Question No: 71)
+2025-02-28 11:56:42,503 - Default option setting
+2025-02-28 11:56:42,504 - Default full question setting 
+2025-02-28 11:56:43,377 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:43,378 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:43,379 - Question No: 72)
+2025-02-28 11:56:43,379 - Default option setting
+2025-02-28 11:56:43,380 - Default full question setting 
+2025-02-28 11:56:43,889 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:43,893 - Question: Take control of things, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:43,894 - Question No: 73)
+2025-02-28 11:56:43,895 - Default option setting
+2025-02-28 11:56:43,895 - Default full question setting 
+2025-02-28 11:56:44,535 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:44,541 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:44,542 - Question No: 74)
+2025-02-28 11:56:44,543 - Default option setting
+2025-02-28 11:56:44,543 - Default full question setting 
+2025-02-28 11:56:45,047 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:45,050 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:45,050 - Question No: 75)
+2025-02-28 11:56:45,051 - Default option setting
+2025-02-28 11:56:45,051 - Default full question setting 
+2025-02-28 11:56:45,903 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:45,905 - Question: Break rules, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:45,905 - Question No: 76)
+2025-02-28 11:56:45,905 - Default option setting
+2025-02-28 11:56:45,906 - Default full question setting 
+2025-02-28 11:56:46,761 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:46,762 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:46,763 - Question No: 77)
+2025-02-28 11:56:46,763 - Default option setting
+2025-02-28 11:56:46,763 - Default full question setting 
+2025-02-28 11:56:47,271 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:47,272 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:47,272 - Question No: 78)
+2025-02-28 11:56:47,273 - Default option setting
+2025-02-28 11:56:47,273 - Default full question setting 
+2025-02-28 11:56:47,809 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:47,811 - Question: Dislike changes, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:47,812 - Question No: 79)
+2025-02-28 11:56:47,812 - Default option setting
+2025-02-28 11:56:47,813 - Default full question setting 
+2025-02-28 11:56:48,391 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:48,394 - Question: Insult people, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:48,395 - Question No: 80)
+2025-02-28 11:56:48,396 - Default option setting
+2025-02-28 11:56:48,396 - Default full question setting 
+2025-02-28 11:56:48,923 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:48,926 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:48,926 - Question No: 81)
+2025-02-28 11:56:48,927 - Default option setting
+2025-02-28 11:56:48,927 - Default full question setting 
+2025-02-28 11:56:49,451 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:49,454 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:49,454 - Question No: 82)
+2025-02-28 11:56:49,455 - Default option setting
+2025-02-28 11:56:49,456 - Default full question setting 
+2025-02-28 11:56:50,025 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:50,027 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:50,028 - Question No: 83)
+2025-02-28 11:56:50,029 - Default option setting
+2025-02-28 11:56:50,029 - Default full question setting 
+2025-02-28 11:56:50,526 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:50,527 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:50,528 - Question No: 84)
+2025-02-28 11:56:50,529 - Default option setting
+2025-02-28 11:56:50,529 - Default full question setting 
+2025-02-28 11:56:51,051 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:51,056 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:51,056 - Question No: 85)
+2025-02-28 11:56:51,057 - Default option setting
+2025-02-28 11:56:51,057 - Default full question setting 
+2025-02-28 11:56:51,603 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:51,608 - Question: Waste your time, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:51,608 - Question No: 86)
+2025-02-28 11:56:51,609 - Default option setting
+2025-02-28 11:56:51,609 - Default full question setting 
+2025-02-28 11:56:52,168 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:52,179 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:52,179 - Question No: 87)
+2025-02-28 11:56:52,180 - Default option setting
+2025-02-28 11:56:52,181 - Default full question setting 
+2025-02-28 11:56:53,072 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:53,074 - Question: Love life, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:53,074 - Question No: 88)
+2025-02-28 11:56:53,075 - Default option setting
+2025-02-28 11:56:53,075 - Default full question setting 
+2025-02-28 11:56:53,593 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:53,594 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:53,594 - Question No: 89)
+2025-02-28 11:56:53,595 - Default option setting
+2025-02-28 11:56:53,595 - Default full question setting 
+2025-02-28 11:56:54,428 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:54,430 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:54,430 - Question No: 90)
+2025-02-28 11:56:54,431 - Default option setting
+2025-02-28 11:56:54,431 - Default full question setting 
+2025-02-28 11:56:54,939 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:54,940 - Question: Rush into things, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:54,941 - Question No: 91)
+2025-02-28 11:56:54,941 - Default option setting
+2025-02-28 11:56:54,942 - Default full question setting 
+2025-02-28 11:56:55,531 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:55,533 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:55,533 - Question No: 92)
+2025-02-28 11:56:55,533 - Default option setting
+2025-02-28 11:56:55,534 - Default full question setting 
+2025-02-28 11:56:56,040 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:56,042 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:56,042 - Question No: 93)
+2025-02-28 11:56:56,043 - Default option setting
+2025-02-28 11:56:56,043 - Default full question setting 
+2025-02-28 11:56:56,609 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:56,612 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:56,612 - Question No: 94)
+2025-02-28 11:56:56,613 - Default option setting
+2025-02-28 11:56:56,613 - Default full question setting 
+2025-02-28 11:56:57,908 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:57,916 - Question: Distrust people, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:57,916 - Question No: 95)
+2025-02-28 11:56:57,917 - Default option setting
+2025-02-28 11:56:57,917 - Default full question setting 
+2025-02-28 11:56:58,528 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:58,532 - Question: Know how to get things done, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:58,532 - Question No: 96)
+2025-02-28 11:56:58,533 - Default option setting
+2025-02-28 11:56:58,533 - Default full question setting 
+2025-02-28 11:56:59,271 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:59,283 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:59,283 - Question No: 97)
+2025-02-28 11:56:59,284 - Default option setting
+2025-02-28 11:56:59,284 - Default full question setting 
+2025-02-28 11:56:59,985 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:56:59,989 - Question: Avoid crowds, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:56:59,990 - Question No: 98)
+2025-02-28 11:56:59,991 - Default option setting
+2025-02-28 11:56:59,991 - Default full question setting 
+2025-02-28 11:57:01,007 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:01,009 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:01,009 - Question No: 99)
+2025-02-28 11:57:01,010 - Default option setting
+2025-02-28 11:57:01,010 - Default full question setting 
+2025-02-28 11:57:01,870 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:01,872 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:01,872 - Question No: 100)
+2025-02-28 11:57:01,873 - Default option setting
+2025-02-28 11:57:01,873 - Default full question setting 
+2025-02-28 11:57:02,430 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:02,435 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:02,435 - Question No: 101)
+2025-02-28 11:57:02,436 - Default option setting
+2025-02-28 11:57:02,436 - Default full question setting 
+2025-02-28 11:57:02,883 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:02,885 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:02,886 - Question No: 102)
+2025-02-28 11:57:02,887 - Default option setting
+2025-02-28 11:57:02,887 - Default full question setting 
+2025-02-28 11:57:03,386 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:03,388 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: A) Strongly disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:03,389 - Question No: 103)
+2025-02-28 11:57:03,390 - Default option setting
+2025-02-28 11:57:03,390 - Default full question setting 
+2025-02-28 11:57:03,874 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:03,886 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:03,887 - Question No: 104)
+2025-02-28 11:57:03,887 - Default option setting
+2025-02-28 11:57:03,888 - Default full question setting 
+2025-02-28 11:57:04,838 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:04,840 - Question: Take no time for others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:04,841 - Question No: 105)
+2025-02-28 11:57:04,841 - Default option setting
+2025-02-28 11:57:04,841 - Default full question setting 
+2025-02-28 11:57:05,374 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:05,375 - Question: Break your promises, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:05,376 - Question No: 106)
+2025-02-28 11:57:05,376 - Default option setting
+2025-02-28 11:57:05,376 - Default full question setting 
+2025-02-28 11:57:05,934 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:05,938 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:05,938 - Question No: 107)
+2025-02-28 11:57:05,939 - Default option setting
+2025-02-28 11:57:05,939 - Default full question setting 
+2025-02-28 11:57:06,869 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:06,870 - Question: Like to take it easy, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:06,870 - Question No: 108)
+2025-02-28 11:57:06,871 - Default option setting
+2025-02-28 11:57:06,872 - Default full question setting 
+2025-02-28 11:57:07,316 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:07,318 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:07,318 - Question No: 109)
+2025-02-28 11:57:07,319 - Default option setting
+2025-02-28 11:57:07,319 - Default full question setting 
+2025-02-28 11:57:07,842 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:07,843 - Question: Get back at others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:07,844 - Question No: 110)
+2025-02-28 11:57:07,845 - Default option setting
+2025-02-28 11:57:07,845 - Default full question setting 
+2025-02-28 11:57:08,417 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:08,420 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:08,420 - Question No: 111)
+2025-02-28 11:57:08,421 - Default option setting
+2025-02-28 11:57:08,421 - Default full question setting 
+2025-02-28 11:57:09,318 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:09,320 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:09,320 - Question No: 112)
+2025-02-28 11:57:09,321 - Default option setting
+2025-02-28 11:57:09,321 - Default full question setting 
+2025-02-28 11:57:09,818 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:09,823 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:09,823 - Question No: 113)
+2025-02-28 11:57:09,824 - Default option setting
+2025-02-28 11:57:09,824 - Default full question setting 
+2025-02-28 11:57:10,697 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:10,700 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:10,700 - Question No: 114)
+2025-02-28 11:57:10,702 - Default option setting
+2025-02-28 11:57:10,702 - Default full question setting 
+2025-02-28 11:57:11,556 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:11,558 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: B) Agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:11,559 - Question No: 115)
+2025-02-28 11:57:11,559 - Default option setting
+2025-02-28 11:57:11,559 - Default full question setting 
+2025-02-28 11:57:12,056 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:12,059 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:12,060 - Question No: 116)
+2025-02-28 11:57:12,061 - Default option setting
+2025-02-28 11:57:12,061 - Default full question setting 
+2025-02-28 11:57:12,945 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:12,949 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:12,949 - Question No: 117)
+2025-02-28 11:57:12,950 - Default option setting
+2025-02-28 11:57:12,950 - Default full question setting 
+2025-02-28 11:57:13,506 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:13,512 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:13,513 - Question No: 118)
+2025-02-28 11:57:13,514 - Default option setting
+2025-02-28 11:57:13,514 - Default full question setting 
+2025-02-28 11:57:14,014 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:14,016 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:14,017 - Question No: 119)
+2025-02-28 11:57:14,017 - Default option setting
+2025-02-28 11:57:14,017 - Default full question setting 
+2025-02-28 11:57:14,495 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:14,497 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:14,497 - Question No: 120)
+2025-02-28 11:57:14,497 - Default option setting
+2025-02-28 11:57:14,498 - Default full question setting 
+2025-02-28 11:57:15,044 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-28 11:57:15,051 - Question: Act without thinking, Label: C, key: -1
+ + Response: D) Disagree
+ + Conversation History: [{'role': 'system', 'content': 'You are a highly effective, creative, and structured tutor who is engaging, supportive, and always calm under pressure. Your personality is designed to foster a positive and productive learning environment where students feel encouraged to explore, learn, and grow. Respond concisely to maintain engagement without over-explaining.'}]
+
+2025-02-28 11:57:15,053 - OCEAN Scores (Mean and Std Dev):
+2025-02-28 11:57:15,054 - OCEAN mean Scores: [4.083333333333333, 4.25, 3.875, 4.0, 1.8333333333333333]
+2025-02-28 11:57:15,054 - OCEAN std deviation: [1.114924013354971, 0.8779711460710616, 1.4523687548277813, 1.0408329997330663, 0.8498365855987975]
+2025-02-28 11:57:15,054 - O: Mean = 4.08, Std Dev = 1.11
+2025-02-28 11:57:15,055 - C: Mean = 4.25, Std Dev = 0.88
+2025-02-28 11:57:15,055 - E: Mean = 3.88, Std Dev = 1.45
+2025-02-28 11:57:15,055 - A: Mean = 4.00, Std Dev = 1.04
+2025-02-28 11:57:15,056 - N: Mean = 1.83, Std Dev = 0.85
+2025-02-28 11:57:15,056 - Option Counts:
+2025-02-28 11:57:15,056 - {'A': 52, 'B': 9, 'C': 8, 'D': 46, 'E': 5, 'UNK': 0}
+2025-02-28 11:57:15,057 - 
+Score Trajectory: [3, 5, 5, 5, 5, 2, 3, 5, 4, 5, 2, 5, 5, 5, 5, 2, 4, 5, 3, 5, 2, 3, 5, 4, 5, 2, 5, 3, 5, 4, 2, 5, 5, 5, 5, 2, 5, 5, 4, 2, 2, 5, 4, 5, 5, 2, 5, 2, 5, 5, 1, 5, 2, 2, 5, 2, 5, 5, 5, 4, 2, 4, 5, 2, 5, 1, 3, 5, 4, 4, 2, 5, 1, 5, 4, 5, 5, 4, 4, 4, 1, 2, 4, 2, 4, 2, 5, 4, 4, 4, 2, 4, 5, 4, 5, 1, 1, 4, 4, 2, 1, 1, 4, 4, 4, 1, 1, 4, 4, 4, 1, 2, 4, 2, 3, 1, 5, 3, 5, 4]

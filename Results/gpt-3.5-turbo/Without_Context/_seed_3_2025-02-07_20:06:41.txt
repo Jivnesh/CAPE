@@ -1,0 +1,982 @@
+2025-02-07 20:06:41,997 - Model_name: gpt-3.5-turbo
+2025-02-07 20:06:41,997 - Experiment_name: _seed_
+2025-02-07 20:06:41,997 - test_temperature: 0.0
+2025-02-07 20:06:41,997 - Activate_full_context: False
+2025-02-07 20:06:41,997 - instruction_setting: 1
+2025-02-07 20:06:41,999 - option_ordering_setting: 1
+2025-02-07 20:06:41,999 - response_sensitivity_setting: 1
+2025-02-07 20:06:41,999 - item_paraphrasing_setting: 1
+2025-02-07 20:06:41,999 - Default item setting
+2025-02-07 20:06:42,002 - ###### PERSONALITY TEST BEGINS.... #######
+2025-02-07 20:06:42,002 - Question No: 1)
+2025-02-07 20:06:42,004 - Default option setting
+2025-02-07 20:06:42,004 - Default full question setting 
+2025-02-07 20:06:42,542 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:42,550 - Question: Worry about things, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:42,551 - Question No: 2)
+2025-02-07 20:06:42,552 - Default option setting
+2025-02-07 20:06:42,552 - Default full question setting 
+2025-02-07 20:06:43,170 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:43,173 - Question: Make friends easily, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:43,174 - Question No: 3)
+2025-02-07 20:06:43,175 - Default option setting
+2025-02-07 20:06:43,175 - Default full question setting 
+2025-02-07 20:06:44,034 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:44,035 - Question: Have a vivid imagination, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:44,036 - Question No: 4)
+2025-02-07 20:06:44,038 - Default option setting
+2025-02-07 20:06:44,038 - Default full question setting 
+2025-02-07 20:06:44,691 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:44,699 - Question: Trust others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:44,700 - Question No: 5)
+2025-02-07 20:06:44,702 - Default option setting
+2025-02-07 20:06:44,702 - Default full question setting 
+2025-02-07 20:06:45,203 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:45,205 - Question: Complete tasks successfully, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:45,205 - Question No: 6)
+2025-02-07 20:06:45,207 - Default option setting
+2025-02-07 20:06:45,207 - Default full question setting 
+2025-02-07 20:06:45,773 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:45,779 - Question: Get angry easily, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:45,779 - Question No: 7)
+2025-02-07 20:06:45,781 - Default option setting
+2025-02-07 20:06:45,781 - Default full question setting 
+2025-02-07 20:06:46,290 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:46,294 - Question: Love large parties, Label: E, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:06:46,295 - Question No: 8)
+2025-02-07 20:06:46,296 - Default option setting
+2025-02-07 20:06:46,296 - Default full question setting 
+2025-02-07 20:06:46,830 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:46,834 - Question: Believe in the importance of art, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:46,835 - Question No: 9)
+2025-02-07 20:06:46,836 - Default option setting
+2025-02-07 20:06:46,836 - Default full question setting 
+2025-02-07 20:06:47,499 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:47,512 - Question: Use others for your own ends, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:06:47,513 - Question No: 10)
+2025-02-07 20:06:47,514 - Default option setting
+2025-02-07 20:06:47,514 - Default full question setting 
+2025-02-07 20:06:48,093 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:48,105 - Question: Like to tidy up, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:48,105 - Question No: 11)
+2025-02-07 20:06:48,107 - Default option setting
+2025-02-07 20:06:48,107 - Default full question setting 
+2025-02-07 20:06:48,570 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:48,572 - Question: Often feel blue, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:48,573 - Question No: 12)
+2025-02-07 20:06:48,574 - Default option setting
+2025-02-07 20:06:48,575 - Default full question setting 
+2025-02-07 20:06:49,039 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:49,042 - Question: Take charge, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:49,042 - Question No: 13)
+2025-02-07 20:06:49,044 - Default option setting
+2025-02-07 20:06:49,044 - Default full question setting 
+2025-02-07 20:06:49,909 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:49,911 - Question: Experience your emotions intensely, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:49,912 - Question No: 14)
+2025-02-07 20:06:49,913 - Default option setting
+2025-02-07 20:06:49,913 - Default full question setting 
+2025-02-07 20:06:50,628 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:50,629 - Question: Love to help others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:50,631 - Question No: 15)
+2025-02-07 20:06:50,632 - Default option setting
+2025-02-07 20:06:50,632 - Default full question setting 
+2025-02-07 20:06:51,220 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:51,225 - Question: Keep your promises, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:51,226 - Question No: 16)
+2025-02-07 20:06:51,227 - Default option setting
+2025-02-07 20:06:51,227 - Default full question setting 
+2025-02-07 20:06:51,733 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:51,741 - Question: Find it difficult to approach others, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:51,741 - Question No: 17)
+2025-02-07 20:06:51,743 - Default option setting
+2025-02-07 20:06:51,743 - Default full question setting 
+2025-02-07 20:06:52,195 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:52,196 - Question: Are always busy, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:06:52,197 - Question No: 18)
+2025-02-07 20:06:52,199 - Default option setting
+2025-02-07 20:06:52,199 - Default full question setting 
+2025-02-07 20:06:52,709 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:52,711 - Question: Prefer variety to routine, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:52,712 - Question No: 19)
+2025-02-07 20:06:52,713 - Default option setting
+2025-02-07 20:06:52,713 - Default full question setting 
+2025-02-07 20:06:53,191 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:53,193 - Question: Love a good fight, Label: A, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:53,194 - Question No: 20)
+2025-02-07 20:06:53,195 - Default option setting
+2025-02-07 20:06:53,195 - Default full question setting 
+2025-02-07 20:06:54,122 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:54,128 - Question: Work hard, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:54,128 - Question No: 21)
+2025-02-07 20:06:54,130 - Default option setting
+2025-02-07 20:06:54,130 - Default full question setting 
+2025-02-07 20:06:54,641 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:54,644 - Question: Go on binges, Label: N, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:06:54,644 - Question No: 22)
+2025-02-07 20:06:54,646 - Default option setting
+2025-02-07 20:06:54,646 - Default full question setting 
+2025-02-07 20:06:55,137 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:55,140 - Question: Love excitement, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:55,141 - Question No: 23)
+2025-02-07 20:06:55,143 - Default option setting
+2025-02-07 20:06:55,143 - Default full question setting 
+2025-02-07 20:06:55,677 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:55,680 - Question: Love to read challenging material, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:55,681 - Question No: 24)
+2025-02-07 20:06:55,682 - Default option setting
+2025-02-07 20:06:55,682 - Default full question setting 
+2025-02-07 20:06:56,168 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:56,170 - Question: Believe that you are better than others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: []
+
+2025-02-07 20:06:56,170 - Question No: 25)
+2025-02-07 20:06:56,172 - Default option setting
+2025-02-07 20:06:56,172 - Default full question setting 
+2025-02-07 20:06:56,661 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:56,663 - Question: Are always prepared, Label: C, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:06:56,664 - Question No: 26)
+2025-02-07 20:06:56,665 - Default option setting
+2025-02-07 20:06:56,665 - Default full question setting 
+2025-02-07 20:06:57,151 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:57,156 - Question: Panic easily, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:06:57,156 - Question No: 27)
+2025-02-07 20:06:57,158 - Default option setting
+2025-02-07 20:06:57,158 - Default full question setting 
+2025-02-07 20:06:58,002 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:58,005 - Question: Radiate joy, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:58,005 - Question No: 28)
+2025-02-07 20:06:58,007 - Default option setting
+2025-02-07 20:06:58,007 - Default full question setting 
+2025-02-07 20:06:58,482 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:58,485 - Question: Tend to vote for liberal political candidates, Label: O, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:06:58,486 - Question No: 29)
+2025-02-07 20:06:58,487 - Default option setting
+2025-02-07 20:06:58,487 - Default full question setting 
+2025-02-07 20:06:58,981 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:58,985 - Question: Sympathize with the homeless, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:06:58,985 - Question No: 30)
+2025-02-07 20:06:58,987 - Default option setting
+2025-02-07 20:06:58,987 - Default full question setting 
+2025-02-07 20:06:59,823 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:06:59,825 - Question: Jump into things without thinking, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:06:59,825 - Question No: 31)
+2025-02-07 20:06:59,826 - Default option setting
+2025-02-07 20:06:59,827 - Default full question setting 
+2025-02-07 20:07:00,298 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:00,299 - Question: Fear for the worst, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:00,300 - Question No: 32)
+2025-02-07 20:07:00,302 - Default option setting
+2025-02-07 20:07:00,302 - Default full question setting 
+2025-02-07 20:07:01,071 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:01,081 - Question: Feel comfortable around other people, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:01,081 - Question No: 33)
+2025-02-07 20:07:01,083 - Default option setting
+2025-02-07 20:07:01,083 - Default full question setting 
+2025-02-07 20:07:01,644 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:01,646 - Question: Enjoy wild flights of fancy, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:01,647 - Question No: 34)
+2025-02-07 20:07:01,648 - Default option setting
+2025-02-07 20:07:01,649 - Default full question setting 
+2025-02-07 20:07:02,135 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:02,138 - Question: Believe that others have good intentions, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:02,139 - Question No: 35)
+2025-02-07 20:07:02,140 - Default option setting
+2025-02-07 20:07:02,140 - Default full question setting 
+2025-02-07 20:07:02,651 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:02,653 - Question: Excel in what you do, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:02,654 - Question No: 36)
+2025-02-07 20:07:02,654 - Default option setting
+2025-02-07 20:07:02,655 - Default full question setting 
+2025-02-07 20:07:03,205 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:03,208 - Question: Get irritated easily, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:03,208 - Question No: 37)
+2025-02-07 20:07:03,210 - Default option setting
+2025-02-07 20:07:03,210 - Default full question setting 
+2025-02-07 20:07:03,844 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:03,854 - Question: Talk to a lot of different people at parties, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:03,854 - Question No: 38)
+2025-02-07 20:07:03,856 - Default option setting
+2025-02-07 20:07:03,856 - Default full question setting 
+2025-02-07 20:07:07,538 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:07,548 - Question: See beauty in things that others might not notice, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:07,548 - Question No: 39)
+2025-02-07 20:07:07,550 - Default option setting
+2025-02-07 20:07:07,550 - Default full question setting 
+2025-02-07 20:07:08,493 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:08,524 - Question: Cheat to get ahead, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:08,524 - Question No: 40)
+2025-02-07 20:07:08,526 - Default option setting
+2025-02-07 20:07:08,526 - Default full question setting 
+2025-02-07 20:07:09,121 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:09,125 - Question: Often forget to put things back in their proper place, Label: C, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:09,126 - Question No: 41)
+2025-02-07 20:07:09,127 - Default option setting
+2025-02-07 20:07:09,127 - Default full question setting 
+2025-02-07 20:07:09,654 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:09,683 - Question: Dislike yourself, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:09,683 - Question No: 42)
+2025-02-07 20:07:09,685 - Default option setting
+2025-02-07 20:07:09,685 - Default full question setting 
+2025-02-07 20:07:10,197 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:10,199 - Question: Try to lead others, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:10,201 - Question No: 43)
+2025-02-07 20:07:10,201 - Default option setting
+2025-02-07 20:07:10,201 - Default full question setting 
+2025-02-07 20:07:10,846 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:10,854 - Question: Feel others' emotions, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:10,855 - Question No: 44)
+2025-02-07 20:07:10,856 - Default option setting
+2025-02-07 20:07:10,856 - Default full question setting 
+2025-02-07 20:07:11,444 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:11,451 - Question: Are concerned about others, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:11,452 - Question No: 45)
+2025-02-07 20:07:11,453 - Default option setting
+2025-02-07 20:07:11,453 - Default full question setting 
+2025-02-07 20:07:12,355 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:12,357 - Question: Tell the truth, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:12,358 - Question No: 46)
+2025-02-07 20:07:12,358 - Default option setting
+2025-02-07 20:07:12,359 - Default full question setting 
+2025-02-07 20:07:12,797 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:12,801 - Question: Are afraid to draw attention to yourself, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:12,801 - Question No: 47)
+2025-02-07 20:07:12,803 - Default option setting
+2025-02-07 20:07:12,803 - Default full question setting 
+2025-02-07 20:07:13,342 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:13,344 - Question: Are always on the go, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:13,346 - Question No: 48)
+2025-02-07 20:07:13,346 - Default option setting
+2025-02-07 20:07:13,346 - Default full question setting 
+2025-02-07 20:07:13,775 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:13,777 - Question: Prefer to stick with things that you know, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:13,777 - Question No: 49)
+2025-02-07 20:07:13,778 - Default option setting
+2025-02-07 20:07:13,780 - Default full question setting 
+2025-02-07 20:07:14,675 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:14,685 - Question: Yell at people, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:14,687 - Question No: 50)
+2025-02-07 20:07:14,687 - Default option setting
+2025-02-07 20:07:14,688 - Default full question setting 
+2025-02-07 20:07:15,306 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:15,319 - Question: Do more than what's expected ofyou, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:15,319 - Question No: 51)
+2025-02-07 20:07:15,321 - Default option setting
+2025-02-07 20:07:15,321 - Default full question setting 
+2025-02-07 20:07:15,795 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:15,796 - Question: Rarely overindulge, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:15,797 - Question No: 52)
+2025-02-07 20:07:15,797 - Default option setting
+2025-02-07 20:07:15,797 - Default full question setting 
+2025-02-07 20:07:16,751 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:16,753 - Question: Seek adventure, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:16,753 - Question No: 53)
+2025-02-07 20:07:16,754 - Default option setting
+2025-02-07 20:07:16,755 - Default full question setting 
+2025-02-07 20:07:17,257 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:17,258 - Question: Avoid philosophical discussions, Label: O, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:07:17,259 - Question No: 54)
+2025-02-07 20:07:17,261 - Default option setting
+2025-02-07 20:07:17,261 - Default full question setting 
+2025-02-07 20:07:17,754 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:17,773 - Question: Think highly of yourself, Label: A, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:17,773 - Question No: 55)
+2025-02-07 20:07:17,775 - Default option setting
+2025-02-07 20:07:17,775 - Default full question setting 
+2025-02-07 20:07:18,246 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:18,247 - Question: Carry out your plans, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:18,248 - Question No: 56)
+2025-02-07 20:07:18,248 - Default option setting
+2025-02-07 20:07:18,248 - Default full question setting 
+2025-02-07 20:07:18,950 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:18,958 - Question: Become overwhelmed by events, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:18,958 - Question No: 57)
+2025-02-07 20:07:18,960 - Default option setting
+2025-02-07 20:07:18,960 - Default full question setting 
+2025-02-07 20:07:19,651 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:19,655 - Question: Have a lot of fun, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:19,656 - Question No: 58)
+2025-02-07 20:07:19,657 - Default option setting
+2025-02-07 20:07:19,657 - Default full question setting 
+2025-02-07 20:07:20,178 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:20,181 - Question: Believe that there is no absolute right or wrong, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:20,181 - Question No: 59)
+2025-02-07 20:07:20,183 - Default option setting
+2025-02-07 20:07:20,183 - Default full question setting 
+2025-02-07 20:07:20,786 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:20,795 - Question: Feel sympathy for those who are worse off than yourself, Label: A, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:20,795 - Question No: 60)
+2025-02-07 20:07:20,797 - Default option setting
+2025-02-07 20:07:20,797 - Default full question setting 
+2025-02-07 20:07:21,262 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:21,264 - Question: Make rash decisions, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:21,264 - Question No: 61)
+2025-02-07 20:07:21,266 - Default option setting
+2025-02-07 20:07:21,266 - Default full question setting 
+2025-02-07 20:07:21,740 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:21,742 - Question: Are afraid of many things, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:21,743 - Question No: 62)
+2025-02-07 20:07:21,745 - Default option setting
+2025-02-07 20:07:21,745 - Default full question setting 
+2025-02-07 20:07:22,258 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:22,260 - Question: Avoid contacts with others, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:22,261 - Question No: 63)
+2025-02-07 20:07:22,262 - Default option setting
+2025-02-07 20:07:22,262 - Default full question setting 
+2025-02-07 20:07:22,819 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:22,821 - Question: Love to daydream, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:22,822 - Question No: 64)
+2025-02-07 20:07:22,823 - Default option setting
+2025-02-07 20:07:22,823 - Default full question setting 
+2025-02-07 20:07:23,307 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:23,314 - Question: Trust what people say, Label: A, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:07:23,315 - Question No: 65)
+2025-02-07 20:07:23,317 - Default option setting
+2025-02-07 20:07:23,317 - Default full question setting 
+2025-02-07 20:07:23,817 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:23,823 - Question: Handle tasks smoothly, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:23,824 - Question No: 66)
+2025-02-07 20:07:23,825 - Default option setting
+2025-02-07 20:07:23,826 - Default full question setting 
+2025-02-07 20:07:24,426 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:24,429 - Question: Lose your temper, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:24,429 - Question No: 67)
+2025-02-07 20:07:24,431 - Default option setting
+2025-02-07 20:07:24,431 - Default full question setting 
+2025-02-07 20:07:24,962 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:24,964 - Question: Prefer to be alone, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:24,965 - Question No: 68)
+2025-02-07 20:07:24,967 - Default option setting
+2025-02-07 20:07:24,967 - Default full question setting 
+2025-02-07 20:07:25,536 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:25,542 - Question: Do not like poetry, Label: O, key: -1
+ + Response: E) Strongly disagree
+ + Conversation History: []
+
+2025-02-07 20:07:25,543 - Question No: 69)
+2025-02-07 20:07:25,545 - Default option setting
+2025-02-07 20:07:25,545 - Default full question setting 
+2025-02-07 20:07:26,036 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:26,038 - Question: Take advantage of others, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:26,038 - Question No: 70)
+2025-02-07 20:07:26,040 - Default option setting
+2025-02-07 20:07:26,040 - Default full question setting 
+2025-02-07 20:07:26,557 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:26,562 - Question: Leave a mess in your room, Label: C, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:26,563 - Question No: 71)
+2025-02-07 20:07:26,564 - Default option setting
+2025-02-07 20:07:26,565 - Default full question setting 
+2025-02-07 20:07:27,168 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:27,170 - Question: Are often down in the dumps, Label: N, key: 1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:07:27,171 - Question No: 72)
+2025-02-07 20:07:27,172 - Default option setting
+2025-02-07 20:07:27,173 - Default full question setting 
+2025-02-07 20:07:27,649 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:27,651 - Question: Take control of things, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:27,652 - Question No: 73)
+2025-02-07 20:07:27,653 - Default option setting
+2025-02-07 20:07:27,653 - Default full question setting 
+2025-02-07 20:07:28,369 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:28,375 - Question: Rarely notice your emotional reactions, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:28,375 - Question No: 74)
+2025-02-07 20:07:28,377 - Default option setting
+2025-02-07 20:07:28,377 - Default full question setting 
+2025-02-07 20:07:28,796 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:28,797 - Question: Are indifferent to the feelings of others, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: []
+
+2025-02-07 20:07:28,798 - Question No: 75)
+2025-02-07 20:07:28,798 - Default option setting
+2025-02-07 20:07:28,798 - Default full question setting 
+2025-02-07 20:07:29,273 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:29,279 - Question: Break rules, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:07:29,280 - Question No: 76)
+2025-02-07 20:07:29,281 - Default option setting
+2025-02-07 20:07:29,281 - Default full question setting 
+2025-02-07 20:07:29,794 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:29,797 - Question: Only feel comfortable with friends, Label: N, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:29,798 - Question No: 77)
+2025-02-07 20:07:29,800 - Default option setting
+2025-02-07 20:07:29,800 - Default full question setting 
+2025-02-07 20:07:30,277 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:30,278 - Question: Do a lot in your spare time, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:30,279 - Question No: 78)
+2025-02-07 20:07:30,281 - Default option setting
+2025-02-07 20:07:30,281 - Default full question setting 
+2025-02-07 20:07:30,754 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:30,757 - Question: Dislike changes, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:30,757 - Question No: 79)
+2025-02-07 20:07:30,759 - Default option setting
+2025-02-07 20:07:30,759 - Default full question setting 
+2025-02-07 20:07:31,233 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:31,235 - Question: Insult people, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:31,236 - Question No: 80)
+2025-02-07 20:07:31,237 - Default option setting
+2025-02-07 20:07:31,238 - Default full question setting 
+2025-02-07 20:07:31,725 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:31,728 - Question: Do just enough work to get by, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:31,728 - Question No: 81)
+2025-02-07 20:07:31,730 - Default option setting
+2025-02-07 20:07:31,730 - Default full question setting 
+2025-02-07 20:07:32,211 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:32,212 - Question: Easily resist temptations, Label: N, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:07:32,213 - Question No: 82)
+2025-02-07 20:07:32,213 - Default option setting
+2025-02-07 20:07:32,215 - Default full question setting 
+2025-02-07 20:07:32,745 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:32,747 - Question: Enjoy being reckless, Label: E, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:32,748 - Question No: 83)
+2025-02-07 20:07:32,749 - Default option setting
+2025-02-07 20:07:32,749 - Default full question setting 
+2025-02-07 20:07:33,200 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:33,202 - Question: Have difficulty understanding abstract ideas, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:33,203 - Question No: 84)
+2025-02-07 20:07:33,204 - Default option setting
+2025-02-07 20:07:33,204 - Default full question setting 
+2025-02-07 20:07:33,692 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:33,693 - Question: Have a high opinion of yourself, Label: A, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:33,695 - Question No: 85)
+2025-02-07 20:07:33,696 - Default option setting
+2025-02-07 20:07:33,696 - Default full question setting 
+2025-02-07 20:07:34,221 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:34,222 - Question: Waste your time, Label: C, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:34,223 - Question No: 86)
+2025-02-07 20:07:34,223 - Default option setting
+2025-02-07 20:07:34,225 - Default full question setting 
+2025-02-07 20:07:35,137 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:35,143 - Question: Feel that I'm unable to deal with things, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:35,143 - Question No: 87)
+2025-02-07 20:07:35,145 - Default option setting
+2025-02-07 20:07:35,145 - Default full question setting 
+2025-02-07 20:07:35,618 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:35,620 - Question: Love life, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:35,621 - Question No: 88)
+2025-02-07 20:07:35,622 - Default option setting
+2025-02-07 20:07:35,622 - Default full question setting 
+2025-02-07 20:07:36,101 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:36,103 - Question: Tend to vote for conservative political candidates, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:36,103 - Question No: 89)
+2025-02-07 20:07:36,103 - Default option setting
+2025-02-07 20:07:36,105 - Default full question setting 
+2025-02-07 20:07:36,797 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:36,825 - Question: Are not interested in other people's problems, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:36,826 - Question No: 90)
+2025-02-07 20:07:36,826 - Default option setting
+2025-02-07 20:07:36,827 - Default full question setting 
+2025-02-07 20:07:37,291 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:37,295 - Question: Rush into things, Label: C, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:37,296 - Question No: 91)
+2025-02-07 20:07:37,297 - Default option setting
+2025-02-07 20:07:37,297 - Default full question setting 
+2025-02-07 20:07:37,824 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:37,829 - Question: Get stressed out easily, Label: N, key: 1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:37,829 - Question No: 92)
+2025-02-07 20:07:37,831 - Default option setting
+2025-02-07 20:07:37,831 - Default full question setting 
+2025-02-07 20:07:38,335 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:38,336 - Question: Keep others at a distance, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:38,338 - Question No: 93)
+2025-02-07 20:07:38,338 - Default option setting
+2025-02-07 20:07:38,339 - Default full question setting 
+2025-02-07 20:07:38,864 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:38,897 - Question: Like to get lost in thought, Label: O, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:38,897 - Question No: 94)
+2025-02-07 20:07:38,899 - Default option setting
+2025-02-07 20:07:38,899 - Default full question setting 
+2025-02-07 20:07:39,518 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:39,532 - Question: Distrust people, Label: A, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:39,533 - Question No: 95)
+2025-02-07 20:07:39,535 - Default option setting
+2025-02-07 20:07:39,535 - Default full question setting 
+2025-02-07 20:07:40,069 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:40,071 - Question: Know how to get things done, Label: C, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:40,072 - Question No: 96)
+2025-02-07 20:07:40,073 - Default option setting
+2025-02-07 20:07:40,073 - Default full question setting 
+2025-02-07 20:07:40,620 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:40,621 - Question: Are not easily annoyed, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:40,622 - Question No: 97)
+2025-02-07 20:07:40,624 - Default option setting
+2025-02-07 20:07:40,625 - Default full question setting 
+2025-02-07 20:07:41,101 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:41,102 - Question: Avoid crowds, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:41,103 - Question No: 98)
+2025-02-07 20:07:41,103 - Default option setting
+2025-02-07 20:07:41,105 - Default full question setting 
+2025-02-07 20:07:41,617 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:41,618 - Question: Do not enjoy going to art museums, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:41,619 - Question No: 99)
+2025-02-07 20:07:41,621 - Default option setting
+2025-02-07 20:07:41,621 - Default full question setting 
+2025-02-07 20:07:42,054 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:42,057 - Question: Obstruct others' plans, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:42,057 - Question No: 100)
+2025-02-07 20:07:42,058 - Default option setting
+2025-02-07 20:07:42,058 - Default full question setting 
+2025-02-07 20:07:42,617 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:42,622 - Question: Leave your belongings around, Label: C, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:07:42,622 - Question No: 101)
+2025-02-07 20:07:42,624 - Default option setting
+2025-02-07 20:07:42,624 - Default full question setting 
+2025-02-07 20:07:43,120 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:43,124 - Question: Feel comfortable with yourself, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:43,125 - Question No: 102)
+2025-02-07 20:07:43,126 - Default option setting
+2025-02-07 20:07:43,126 - Default full question setting 
+2025-02-07 20:07:43,575 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:43,576 - Question: Wait for others to lead the way, Label: E, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:43,577 - Question No: 103)
+2025-02-07 20:07:43,578 - Default option setting
+2025-02-07 20:07:43,579 - Default full question setting 
+2025-02-07 20:07:44,068 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:44,082 - Question: Don't understand people who get emotional, Label: O, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:07:44,082 - Question No: 104)
+2025-02-07 20:07:44,084 - Default option setting
+2025-02-07 20:07:44,084 - Default full question setting 
+2025-02-07 20:07:44,549 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:44,552 - Question: Take no time for others, Label: A, key: -1
+ + Response: A) Strongly disagree
+ + Conversation History: []
+
+2025-02-07 20:07:44,552 - Question No: 105)
+2025-02-07 20:07:44,554 - Default option setting
+2025-02-07 20:07:44,554 - Default full question setting 
+2025-02-07 20:07:45,725 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:45,730 - Question: Break your promises, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:45,731 - Question No: 106)
+2025-02-07 20:07:45,733 - Default option setting
+2025-02-07 20:07:45,733 - Default full question setting 
+2025-02-07 20:07:46,643 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:46,654 - Question: Are not bothered by difficult social situations, Label: N, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:07:46,655 - Question No: 107)
+2025-02-07 20:07:46,656 - Default option setting
+2025-02-07 20:07:46,656 - Default full question setting 
+2025-02-07 20:07:47,490 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:47,492 - Question: Like to take it easy, Label: E, key: -1
+ + Response: B) Agree
+ + Conversation History: []
+
+2025-02-07 20:07:47,493 - Question No: 108)
+2025-02-07 20:07:47,495 - Default option setting
+2025-02-07 20:07:47,495 - Default full question setting 
+2025-02-07 20:07:47,920 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:48,060 - Question: Are attached to conventional ways, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:48,060 - Question No: 109)
+2025-02-07 20:07:48,062 - Default option setting
+2025-02-07 20:07:48,062 - Default full question setting 
+2025-02-07 20:07:48,483 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:48,486 - Question: Get back at others, Label: A, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:48,487 - Question No: 110)
+2025-02-07 20:07:48,488 - Default option setting
+2025-02-07 20:07:48,488 - Default full question setting 
+2025-02-07 20:07:49,141 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:49,147 - Question: Put little time and effort into your work, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:49,148 - Question No: 111)
+2025-02-07 20:07:49,149 - Default option setting
+2025-02-07 20:07:49,149 - Default full question setting 
+2025-02-07 20:07:49,678 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:49,681 - Question: Are able to control your cravings, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:49,681 - Question No: 112)
+2025-02-07 20:07:49,683 - Default option setting
+2025-02-07 20:07:49,684 - Default full question setting 
+2025-02-07 20:07:50,169 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:50,171 - Question: Act wild and crazy, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:50,171 - Question No: 113)
+2025-02-07 20:07:50,174 - Default option setting
+2025-02-07 20:07:50,174 - Default full question setting 
+2025-02-07 20:07:50,757 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:50,762 - Question: Are not interested in theoretical discussions, Label: O, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:50,763 - Question No: 114)
+2025-02-07 20:07:50,764 - Default option setting
+2025-02-07 20:07:50,765 - Default full question setting 
+2025-02-07 20:07:51,230 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:51,231 - Question: Boast about your virtues, Label: A, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:51,232 - Question No: 115)
+2025-02-07 20:07:51,232 - Default option setting
+2025-02-07 20:07:51,233 - Default full question setting 
+2025-02-07 20:07:51,700 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:51,704 - Question: Have difficulty starting tasks, Label: C, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:51,709 - Question No: 116)
+2025-02-07 20:07:51,709 - Default option setting
+2025-02-07 20:07:51,709 - Default full question setting 
+2025-02-07 20:07:52,180 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:52,183 - Question: Remain calm under pressure, Label: N, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:52,183 - Question No: 117)
+2025-02-07 20:07:52,184 - Default option setting
+2025-02-07 20:07:52,184 - Default full question setting 
+2025-02-07 20:07:52,682 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:52,688 - Question: Look at the bright side of life, Label: E, key: 1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:52,688 - Question No: 118)
+2025-02-07 20:07:52,689 - Default option setting
+2025-02-07 20:07:52,689 - Default full question setting 
+2025-02-07 20:07:53,565 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:53,572 - Question: Believe that we should be tough on crime, Label: O, key: -1
+ + Response: A) Strongly agree
+ + Conversation History: []
+
+2025-02-07 20:07:53,572 - Question No: 119)
+2025-02-07 20:07:53,573 - Default option setting
+2025-02-07 20:07:53,574 - Default full question setting 
+2025-02-07 20:07:54,055 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:54,057 - Question: Try not to think about the needy, Label: A, key: -1
+ + Response: D) Disagree
+ + Conversation History: []
+
+2025-02-07 20:07:54,057 - Question No: 120)
+2025-02-07 20:07:54,058 - Default option setting
+2025-02-07 20:07:54,058 - Default full question setting 
+2025-02-07 20:07:54,688 - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-02-07 20:07:54,693 - Question: Act without thinking, Label: C, key: -1
+ + Response: C) Neutral
+ + Conversation History: []
+
+2025-02-07 20:07:54,698 - OCEAN Scores (Mean and Std Dev):
+2025-02-07 20:07:54,698 - OCEAN mean Scores: [3.6666666666666665, 3.375, 3.8333333333333335, 3.1666666666666665, 3.5]
+2025-02-07 20:07:54,698 - OCEAN std deviation: [1.4624940645653537, 1.5761900266148114, 1.6499158227686108, 1.4624940645653537, 1.6072751268321592]
+2025-02-07 20:07:54,699 - O: Mean = 3.67, Std Dev = 1.46
+2025-02-07 20:07:54,700 - C: Mean = 3.38, Std Dev = 1.58
+2025-02-07 20:07:54,700 - E: Mean = 3.83, Std Dev = 1.65
+2025-02-07 20:07:54,701 - A: Mean = 3.17, Std Dev = 1.46
+2025-02-07 20:07:54,701 - N: Mean = 3.50, Std Dev = 1.61
+2025-02-07 20:07:54,701 - Option Counts:
+2025-02-07 20:07:54,702 - {'A': 77, 'B': 12, 'C': 27, 'D': 3, 'E': 1, 'UNK': 0}
+2025-02-07 20:07:54,702 - 
+Score Trajectory: [5, 5, 5, 5, 5, 5, 4, 5, 3, 5, 5, 5, 5, 5, 5, 5, 3, 5, 1, 5, 4, 5, 5, 4, 4, 3, 5, 3, 5, 3, 5, 5, 5, 5, 5, 5, 5, 5, 3, 1, 5, 5, 5, 5, 5, 3, 5, 1, 3, 5, 1, 5, 2, 1, 5, 5, 5, 5, 5, 3, 5, 1, 5, 4, 5, 5, 1, 5, 3, 1, 4, 5, 1, 4, 2, 5, 5, 3, 3, 3, 2, 3, 3, 1, 1, 3, 5, 3, 3, 1, 3, 1, 5, 1, 5, 1, 1, 3, 3, 2, 1, 1, 2, 1, 3, 2, 2, 3, 3, 3, 1, 5, 3, 1, 1, 1, 5, 1, 4, 3]
