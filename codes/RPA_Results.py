@@ -10,7 +10,8 @@ from sklearn.gaussian_process.kernels import RBF, ConstantKernel as C
 import argparse
 ## Load the settings from the command line
 ## Commmand to run this file
-## python character_MAE.py --print 0 --With_Context 0
+## python RPA_Results.py --With_CAPE 0 --GPT "3.5"
+
 folder_path = '../Results/Character-BFI/'
 characters = os.listdir(folder_path)
 characters = [file for file in characters if not file.lower().endswith('.png') and not file.lower().endswith('.pdf')]
@@ -18,16 +19,22 @@ def get_flag():
     parser = argparse.ArgumentParser(description="Configurable settings via command line.")
     # Add arguments with choices
     parser.add_argument(
-        "--With_Context",
+        "--With_CAPE",
         type=int,
         required=True,
-        help="File id"
+        help="This flag is whether to activate CAPE frameowrk or not (1/0)"
     )
     parser.add_argument(
           "--print",
         type=int,
-        required=True,
-        help="File id"
+        default=0,
+        help="This flag indicates whether to print detailed results for each character (1/0)"
+    )
+    parser.add_argument(
+          "--GPT",
+        type=str,
+        default="3.5",
+        help="Whether to produce results for GPT-3.5 or GPT-4 (3.5/4)"
     )
 
     return parser
@@ -35,8 +42,11 @@ def get_flag():
 
 parser = get_flag()
 args = parser.parse_args()
-With_Context = args.With_Context
+With_Context = args.With_CAPE
 print_flag = args.print
+GPT_version = args.GPT
+
+
 if With_Context:
     Experiment_topic = 'With_Context'
 else:
@@ -59,10 +69,10 @@ setting_name_caption = ['Run1', 'Run2', 'Run3']
 
 for character in characters:
     print(character+ "...")
-    # if character != 'Gaston':
-    #     continue
+    if character == '.DS_Store':
+        continue
     files = os.listdir(folder_path+character+'/'+Experiment_topic)
-    files = [file for file in files if not file.lower().endswith('.png') and not file.lower().endswith('.pdf') and '3.5' not in file]
+    files = [file for file in files if not file.lower().endswith('.png') and not file.lower().endswith('.pdf') and GPT_version in file]
    
     filtered_files = [file for file in files if character in file and ':' in file]
     print(filtered_files)
@@ -207,15 +217,14 @@ for character in characters:
 
 print("---------------------")
 print(Experiment_topic)
-# print(f"Total Euclied Distance: {total_euclidean_distance}")
+
+
+print(f"Total OCEAN Alignment (OA): {total_OCEAN_distance/len(characters)}")
 print(f"Total MAE Distance: {total_MAE_distance/5}")
-print(f"Total OCEAN Alignment: {total_OCEAN_distance/len(characters)}")
-# print(f"Total Manhattan Distance: {total_manhattan_distance}")
-print(f"Total partial accuracy: {total_dimensionwise_accuracy*100/total_dimension_count}")
-print(f"Total full accuracy: {total_full_accuracy*100/len(characters)}")
+# print(f"Total partial accuracy: {total_dimensionwise_accuracy*100/total_dimension_count}")
+# print(f"Total full accuracy: {total_full_accuracy*100/len(characters)}")
 print()
 print(f"Total TAR: {total_TAR/len(characters)}")
-print(f"Total IoU: {total_iou/len(characters)}")
-print(f"Total OCEAN Consistency: {total_OCEAN_consistency/len(characters)}")
-print(f"Total Trajectory Consistency: {total_Trajectory_consistency/len(characters)}")
-print(f"Total Overall Average Pairwise Euclidean Distance: {total_overall_average_pairwise_euclidean_distance/len(characters)}")
+print(f"Total Euclied Distance (ED): {total_overall_average_pairwise_euclidean_distance/len(characters)}")
+print(f"Total Trajectory Consistency (TC): {total_Trajectory_consistency/len(characters)}")
+print(f"Total OCEAN Consistency (OC): {total_OCEAN_consistency/len(characters)}")

@@ -224,7 +224,7 @@ def chat_with_groq(model_name, history, question, temperature):
 def chat_with_anthropic(model_name, history, question, temperature):
     client = anthropic.Anthropic(
         # defaults to os.environ.get("ANTHROPIC_API_KEY")
-        api_key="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",
+        api_key="",
     )
     message = client.messages.create(
         model=model_name,
@@ -238,7 +238,7 @@ def chat_with_anthropic(model_name, history, question, temperature):
 
 def chat_with_togethreAI(model_name, history, question, temperature):
 
-    client = Together(api_key="tgp_v1_SI6mPdW0fIICV4tikpwp2M1sQDHlA2FWsEBSNXYEcPM")
+    client = Together(api_key="")
 
     response = client.chat.completions.create(
         model=model_name,

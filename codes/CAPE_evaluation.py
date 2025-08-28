@@ -6,7 +6,7 @@ from sklearn.gaussian_process import GaussianProcessRegressor
 from sklearn.gaussian_process.kernels import WhiteKernel
 from sklearn.gaussian_process.kernels import RBF, ConstantKernel as C
 ## Command to run this code
-## python Gaussian.py --model_name gpt-4-turbo --With_Context True --Experiment_name _stability_ 
+## python CAPE_evaluation.py --model_name gpt-3.5-turbo --With_Context False --Experiment_name _stability_ --setting_name_caption "Setting 1" "Setting 2" "Setting 3"
 
 # Step 1: Generate sample data
 np.random.seed(42)

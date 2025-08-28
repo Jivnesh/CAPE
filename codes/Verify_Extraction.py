@@ -6,6 +6,7 @@ responses = []
 ct = 0
 ## Commnad to run this file
 ## python Verify_Extraction.py --run_id 1 --print_errors 1
+## This file is to verify the extraction of responses from the chat history files if there are any discrepancies.
 def get_file_id():
     parser = argparse.ArgumentParser(description="Configurable settings via command line.")
     # Add arguments with choices
